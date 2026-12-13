@@ -1,0 +1,62 @@
+[
+  {
+    "id": "pool_chance_t1_001",
+    "tier": 1,
+    "durationSec": 6,
+    "layerIndex": 1,
+    "layerName": "beanie",
+    "question": "Which planet is famously known as the \"Red Planet\"?",
+    "options": [
+      "Venus",
+      "Mars",
+      "Jupiter",
+      "Saturn"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "pool_chance_t2_001",
+    "tier": 2,
+    "durationSec": 8,
+    "layerIndex": 3,
+    "layerName": "gloves",
+    "question": "Which ocean is the largest and deepest on Earth?",
+    "options": [
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Pacific Ocean",
+      "Arctic Ocean"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "pool_chance_t3_001",
+    "tier": 3,
+    "durationSec": 10,
+    "layerIndex": 5,
+    "layerName": "boots",
+    "question": "Which chemical element is represented by the symbol \"Au\" on the periodic table?",
+    "options": [
+      "Silver",
+      "Gold",
+      "Aluminum",
+      "Argon"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "pool_chance_t4_001",
+    "tier": 4,
+    "durationSec": 12,
+    "layerIndex": 8,
+    "layerName": "thermal_top",
+    "question": "Which ancient Mesopotamian king is credited with compiling one of the earliest legal codes, featuring the principle of lex talionis?",
+    "options": [
+      "Nebuchadnezzar II",
+      "Hammurabi",
+      "Ashurbanipal",
+      "Sargon of Akkad"
+    ],
+    "correctIndex": 1
+  }
+]
