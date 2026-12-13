@@ -1,11 +1,11 @@
 import 'dart:async';
 import 'package:flutter/material.dart';
-import 'package:video_player/video_player.dart';
 import 'models/question_model.dart';
 import 'services/question_loader.dart';
 import 'services/sound_service.dart';
 
 void main() {
+  WidgetsFlutterBinding.ensureInitialized();
   runApp(const PoolChanceApp());
 }
 
@@ -18,228 +18,246 @@ class PoolChanceApp extends StatelessWidget {
       title: 'Pool Chance',
       debugShowCheckedModeBanner: false,
       theme: ThemeData.dark().copyWith(
-        scaffoldBackgroundColor: const Color(0xFF0E0E14),
+        scaffoldBackgroundColor: const Color(0xFF121017),
       ),
-      home: const PoolChanceGameScreen(),
+      home: const QuizStageScreen(),
     );
   }
 }
 
-class PoolChanceGameScreen extends StatefulWidget {
-  const PoolChanceGameScreen({super.key});
+class QuizStageScreen extends StatefulWidget {
+  const QuizStageScreen({super.key});
 
   @override
-  State<PoolChanceGameScreen> createState() => _PoolChanceGameScreenState();
+  State<QuizStageScreen> createState() => _QuizStageScreenState();
 }
 
-class _PoolChanceGameScreenState extends State<PoolChanceGameScreen> {
+class _QuizStageScreenState extends State<QuizStageScreen> {
   final QuestionLoader _loader = QuestionLoader();
-  final SoundService _sound = SoundService();
+  final SoundService _soundService = SoundService();
 
-  VideoPlayerController? _videoController;
   List<QuizQuestion> _questions = [];
   int _currentIndex = 0;
-  int _unlockedLayers = 0;
-  int _secondsLeft = 6;
+  int _currentLayer = 0;
+  int _remainingSec = 6;
+  int? _selectedOption;
+  bool _isLoading = true;
+  String? _errorText;
   Timer? _timer;
-  bool _loading = true;
-  String? _statusMessage;
 
   @override
   void initState() {
     super.initState();
-    _initGame();
+    _initQuiz();
   }
 
-  Future<void> _initGame() async {
+  Future<void> _initQuiz() async {
     try {
-      _questions = await _loader.loadQuestions();
-    } catch (_) {
-      _questions = [
-        QuizQuestion(
-          id: 'fallback_1',
-          tier: 1,
-          durationSec: 6,
-          layerIndex: 1,
-          layerName: 'beanie',
-          question: 'Which planet is known as the Red Planet?',
-          options: ['Venus', 'Mars', 'Jupiter', 'Saturn'],
-          correctIndex: 1,
-        ),
-      ];
-    }
-    await _loadVideoForLayer(0);
-    setState(() {
-      _loading = false;
-    });
-    _startQuestionTimer();
-  }
-
-  Future<void> _loadVideoForLayer(int layer) async {
-    final String path = layer <= 0
-        ? 'assets/videos/layer_0_idle.mp4'
-        : layer >= 9
-            ? 'assets/videos/final_reveal.mp4'
-            : 'assets/videos/layer_${layer}_strip.mp4';
-
-    final VideoPlayerController controller = VideoPlayerController.asset(path);
-    try {
-      await controller.initialize();
-      await controller.setLooping(true);
-      await controller.play();
-      final VideoPlayerController? old = _videoController;
+      final loaded = await _loader.loadQuestions();
+      if (!mounted) return;
+      if (loaded.isEmpty) {
+        setState(() {
+          _errorText = 'questions_200.json içinde soru bulunamadı.';
+          _isLoading = false;
+        });
+        return;
+      }
       setState(() {
-        _videoController = controller;
+        _questions = loaded;
+        _currentIndex = 0;
+        _currentLayer = 0;
+        _isLoading = false;
       });
-      await old?.dispose();
-    } catch (_) {
-      await controller.dispose();
+      _startQuestionTimer();
+    } catch (e) {
+      if (!mounted) return;
+      setState(() {
+        _errorText = 'Sorular yüklenemedi: $e';
+        _isLoading = false;
+      });
     }
   }
 
   void _startQuestionTimer() {
     _timer?.cancel();
-    final QuizQuestion q = _questions[_currentIndex % _questions.length];
+    final q = _questions[_currentIndex];
     setState(() {
-      _secondsLeft = q.durationSec;
-      _statusMessage = null;
+      _selectedOption = null;
+      _remainingSec = q.durationSec;
     });
 
-    _timer = Timer.periodic(const Duration(seconds: 1), (Timer t) {
-      if (_secondsLeft <= 1) {
-        t.cancel();
-        _handleWrongAnswer('Time is up!');
-      } else {
+    _timer = Timer.periodic(const Duration(seconds: 1), (timer) {
+      if (!mounted) return;
+      if (_selectedOption != null) {
+        timer.cancel();
+        return;
+      }
+      if (_remainingSec > 1) {
         setState(() {
-          _secondsLeft -= 1;
+          _remainingSec -= 1;
         });
+      } else {
+        timer.cancel();
+        _handleAnswer(-1); // Süre doldu
       }
     });
   }
 
-  Future<void> _onOptionSelected(int index) async {
-    _timer?.cancel();
-    await _sound.playSuspense();
-    await Future<void>.delayed(const Duration(milliseconds: 450));
-
-    final QuizQuestion q = _questions[_currentIndex % _questions.length];
-    if (index == q.correctIndex) {
-      await _sound.playCorrectBong();
-      final int nextLayer = (_unlockedLayers + 1).clamp(0, 9);
-      setState(() {
-        _unlockedLayers = nextLayer;
-        _statusMessage = 'Correct! Layer $nextLayer/9 unlocked';
-      });
-      await _loadVideoForLayer(nextLayer);
-      await Future<void>.delayed(const Duration(seconds: 1));
-      setState(() {
-        _currentIndex += 1;
-      });
-      _startQuestionTimer();
-    } else {
-      await _handleWrongAnswer('Wrong answer! Try next question.');
+  Future<void> _playSoundSafe(Future<void> Function() action) async {
+    try {
+      await action();
+    } catch (_) {
+      // Ses dosyaları henüz eklenmediyse uygulamayı durdurma
     }
   }
 
-  Future<void> _handleWrongAnswer(String msg) async {
+  Future<void> _handleAnswer(int optionIndex) async {
+    if (_selectedOption != null || _questions.isEmpty) return;
     _timer?.cancel();
-    await _sound.playWrongBuzz();
+
+    final q = _questions[_currentIndex];
+    final bool isCorrect = optionIndex == q.correctIndex;
+
     setState(() {
-      _statusMessage = msg;
+      _selectedOption = optionIndex;
+      if (isCorrect && _currentLayer < 9) {
+        _currentLayer += 1;
+      }
     });
-    await Future<void>.delayed(const Duration(seconds: 1));
+
+    if (isCorrect) {
+      await _playSoundSafe(_soundService.playCorrectBong);
+    } else {
+      await _playSoundSafe(_soundService.playWrongBuzz);
+    }
+
+    await Future.delayed(const Duration(milliseconds: 900));
+    if (!mounted) return;
+
+    final nextIndex = (_currentIndex + 1) % _questions.length;
     setState(() {
-      _currentIndex += 1;
+      _currentIndex = nextIndex;
     });
     _startQuestionTimer();
+  }
+
+  Color _optionColor(int index, QuizQuestion q) {
+    if (_selectedOption == null) {
+      return const Color(0xFF1F1B29);
+    }
+    if (index == q.correctIndex) {
+      return const Color(0xFF1E5631);
+    }
+    if (index == _selectedOption && index != q.correctIndex) {
+      return const Color(0xFF6B1D28);
+    }
+    return const Color(0xFF1A1622);
   }
 
   @override
   void dispose() {
     _timer?.cancel();
-    _videoController?.dispose();
-    _sound.dispose();
+    _soundService.dispose();
     super.dispose();
   }
 
   @override
   Widget build(BuildContext context) {
-    if (_loading) {
-      return const Scaffold(
-        body: Center(child: CircularProgressIndicator()),
-      );
-    }
-
-    final QuizQuestion q = _questions[_currentIndex % _questions.length];
-
     return Scaffold(
       appBar: AppBar(
+        backgroundColor: Colors.transparent,
+        elevation: 0,
         title: const Text('Pool Chance'),
         actions: [
           Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 14),
-            child: Text(
-              'Layer $_unlockedLayers/9  |  ${_secondsLeft}s',
-              style: const TextStyle(fontWeight: FontWeight.bold),
+            padding: const EdgeInsets.only(right: 16),
+            child: Center(
+              child: Text(
+                'Layer $_currentLayer/9 | ${_remainingSec}s',
+                style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w600),
+              ),
             ),
           ),
         ],
       ),
-      body: Padding(
-        padding: const EdgeInsets.all(16),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            Expanded(
-              flex: 4,
-              child: Container(
-                decoration: BoxDecoration(
-                  color: Colors.black,
-                  borderRadius: BorderRadius.circular(14),
-                ),
-                clipBehavior: Clip.antiAlias,
-                child: _videoController != null &&
-                        _videoController!.value.isInitialized
-                    ? FittedBox(
-                        fit: BoxFit.cover,
-                        child: SizedBox(
-                          width: _videoController!.value.size.width,
-                          height: _videoController!.value.size.height,
-                          child: VideoPlayer(_videoController!),
-                        ),
-                      )
-                    : const Center(
-                        child: Text(
-                          'Pool Chance Stage',
-                          style: TextStyle(fontSize: 18, color: Colors.white70),
-                        ),
-                      ),
+      body: _isLoading
+          ? const Center(child: CircularProgressIndicator())
+          : _errorText != null
+              ? Center(
+                  child: Padding(
+                    padding: const EdgeInsets.all(24),
+                    child: Text(_errorText!, textAlign: TextAlign.center),
+                  ),
+                )
+              : _buildQuizBody(),
+    );
+  }
+
+  Widget _buildQuizBody() {
+    final q = _questions[_currentIndex];
+    final String feedbackText = _selectedOption == null
+        ? 'Pool Chance Stage'
+        : (_selectedOption == q.correctIndex
+            ? 'Doğru! Katman: $_currentLayer/9'
+            : 'Yanlış veya süre doldu! Doğru: ${q.options[q.correctIndex]}');
+
+    return Padding(
+      padding: const EdgeInsets.all(16),
+      child: Column(
+        children: [
+          Expanded(
+            flex: 5,
+            child: Container(
+              width: double.infinity,
+              decoration: BoxDecoration(
+                color: Colors.black,
+                borderRadius: BorderRadius.circular(16),
+              ),
+              alignment: Alignment.center,
+              padding: const EdgeInsets.all(16),
+              child: Text(
+                feedbackText,
+                textAlign: TextAlign.center,
+                style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w500),
               ),
             ),
-            const SizedBox(height: 14),
-            Text(
+          ),
+          const SizedBox(height: 16),
+          Align(
+            alignment: Alignment.centerLeft,
+            child: Text(
               q.question,
-              style: const TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+              style: const TextStyle(fontSize: 19, fontWeight: FontWeight.bold),
             ),
-            if (_statusMessage != null) ...[
-              const SizedBox(height: 6),
-              Text(
-                _statusMessage!,
-                style: const TextStyle(color: Colors.amber),
-              ),
-            ],
-            const SizedBox(height: 12),
-            ...List<Widget>.generate(q.options.length, (int i) {
-              return Padding(
-                padding: const EdgeInsets.only(bottom: 8),
-                child: ElevatedButton(
-                  onPressed: () => _onOptionSelected(i),
-                  child: Text(q.options[i]),
-                ),
-              );
-            }),
-          ],
-        ),
+          ),
+          const SizedBox(height: 14),
+          Expanded(
+            flex: 5,
+            child: ListView.separated(
+              itemCount: q.options.length,
+              separatorBuilder: (_, __) => const SizedBox(height: 10),
+              itemBuilder: (context, index) {
+                return InkWell(
+                  borderRadius: BorderRadius.circular(12),
+                  onTap: () => _handleAnswer(index),
+                  child: Container(
+                    padding: const EdgeInsets.symmetric(vertical: 14, horizontal: 16),
+                    decoration: BoxDecoration(
+                      color: _optionColor(index, q),
+                      borderRadius: BorderRadius.circular(12),
+                      border: Border.all(color: Colors.white12),
+                    ),
+                    child: Text(
+                      q.options[index],
+                      textAlign: TextAlign.center,
+                      style: const TextStyle(fontSize: 16),
+                    ),
+                  ),
+                );
+              },
+            ),
+          ),
+        ],
       ),
     );
   }
