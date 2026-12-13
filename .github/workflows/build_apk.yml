@@ -29,6 +29,12 @@ jobs:
       - name: Ensure Android project files exist
         run: flutter create --platforms=android --org com.arsever.poolchance .
 
+      - name: Set compileSdk to 35 for audioplayers
+        run: |
+          sed -i 's/compileSdk = flutter.compileSdkVersion/compileSdk = 35/' android/app/build.gradle
+          sed -i 's/compileSdkVersion flutter.compileSdkVersion/compileSdkVersion 35/' android/app/build.gradle
+          sed -i 's/compileSdk flutter.compileSdkVersion/compileSdk 35/' android/app/build.gradle
+
       - name: Install dependencies
         run: flutter pub get
 
