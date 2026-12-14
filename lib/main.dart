@@ -157,7 +157,7 @@ class _QuizStageScreenState extends State<QuizStageScreen> {
     _startQuestionTimer();
   }
 
-  Future<void> _showAdOrResetDialog(QuizQuestion q) async {
+  Future<void> _showAdOrResetDialog() async {
     if (!mounted) return;
 
     final bool? savedByAd = await showDialog<bool>(
@@ -189,6 +189,8 @@ class _QuizStageScreenState extends State<QuizStageScreen> {
     if (_selectedOption != null || _isResolvingTurn || _questions.isEmpty || _stageCompleted) {
       return;
     }
+
+    // Cevap verildiği an süreyi anında durdur ve sıfırla
     _timer?.cancel();
 
     final q = _questions[_currentIndex];
@@ -197,6 +199,7 @@ class _QuizStageScreenState extends State<QuizStageScreen> {
     setState(() {
       _selectedOption = optionIndex;
       _isResolvingTurn = true;
+      _remainingSec = 0;
     });
 
     if (isCorrect) {
@@ -210,14 +213,14 @@ class _QuizStageScreenState extends State<QuizStageScreen> {
           _statusBanner = 'Doğru! Katman $nextLayer/$_maxLayer';
         });
 
-        await Future.delayed(const Duration(milliseconds: 850));
+        await Future.delayed(const Duration(milliseconds: 500));
         if (!mounted) return;
         _advanceToNextQuestion(reshuffleIfWrapped: true);
       } else {
         setState(() {
           _stageCompleted = true;
           _isResolvingTurn = false;
-          _statusBanner = 'Tebrikler! 9/9 Katmanı tamamladın!';
+          _statusBanner = '9/9 Katman tamamlandı!';
         });
       }
     } else {
@@ -230,9 +233,9 @@ class _QuizStageScreenState extends State<QuizStageScreen> {
             : 'Yanlış! Doğru cevap: ${q.options[q.correctIndex]}';
       });
 
-      await Future.delayed(const Duration(milliseconds: 850));
+      await Future.delayed(const Duration(milliseconds: 600));
       if (!mounted) return;
-      await _showAdOrResetDialog(q);
+      await _showAdOrResetDialog();
     }
   }
 
@@ -304,16 +307,16 @@ class _QuizStageScreenState extends State<QuizStageScreen> {
             ),
             const SizedBox(height: 12),
             const Text(
-              'Zirveye ulaştın Arsi! Yeni bir turla devam etmek ister misin?',
+              'Yeniden oynamak ister misin?',
               textAlign: TextAlign.center,
-              style: TextStyle(fontSize: 16, color: Colors.white70),
+              style: TextStyle(fontSize: 18, color: Colors.white70),
             ),
             const SizedBox(height: 24),
             ElevatedButton(
               onPressed: () => _resetToStart(
                 message: 'Yeni tur başladı! Katman 1/$_maxLayer',
               ),
-              child: const Text('Yeniden Başla'),
+              child: const Text('Yeniden Oyna'),
             ),
           ],
         ),
