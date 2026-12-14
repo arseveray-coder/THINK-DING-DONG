@@ -301,7 +301,7 @@ class _QuizStageScreenState extends State<QuizStageScreen> {
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             const Text(
-              '9/9 KATMAN TAMAMLANDI!',
+              'Sonunda başbaşa kaldık!',
               textAlign: TextAlign.center,
               style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
             ),
