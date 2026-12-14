@@ -969,9 +969,8 @@
     "question": "Who painted \"The Starry Night\"?",
     "options": [
       "Claude Monet",
-      "Vincent van
- Gogh",
-      "Salvador DalÃ­",
+      "Vincent van Gogh",
+      "Salvador Dalí",
       "Pierre-Auguste Renoir"
     ],
     "correctIndex": 1
