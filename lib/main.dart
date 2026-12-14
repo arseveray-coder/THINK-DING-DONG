@@ -41,8 +41,10 @@ class _QuizStageScreenState extends State<QuizStageScreen> {
   final SoundService _soundService = SoundService();
   final Random _random = Random();
 
-  List<QuizQuestion> _questions = [];
-  int _currentIndex = 0;
+  final Map<int, List<QuizQuestion>> _tierPools = {1: [], 2: [], 3: []};
+  final Map<int, int> _tierCursors = {1: 0, 2: 0, 3: 0};
+
+  QuizQuestion? _activeQuestion;
   int _currentLayer = 1;
   int _remainingSec = 6;
   int? _selectedOption;
@@ -52,6 +54,12 @@ class _QuizStageScreenState extends State<QuizStageScreen> {
   String? _errorText;
   String _statusBanner = 'Layer 1/9 — Get ready!';
   Timer? _timer;
+
+  int _tierForLayer(int layer) {
+    if (layer <= 3) return 1;
+    if (layer <= 6) return 2;
+    return 3;
+  }
 
   @override
   void initState() {
@@ -71,16 +79,30 @@ class _QuizStageScreenState extends State<QuizStageScreen> {
         return;
       }
 
-      final shuffled = List<QuizQuestion>.from(loaded)..shuffle(_random);
+      for (final t in [1, 2, 3]) {
+        _tierPools[t] = loaded.where((q) => q.tier == t).toList()
+          ..shuffle(_random);
+        _tierCursors[t] = 0;
+      }
+
+      // Fallback if custom questions lack tier 2 or 3
+      if (_tierPools[1]!.isEmpty) {
+        _tierPools[1] = List<QuizQuestion>.from(loaded)..shuffle(_random);
+      }
+      if (_tierPools[2]!.isEmpty) {
+        _tierPools[2] = List<QuizQuestion>.from(_tierPools[1]!)..shuffle(_random);
+      }
+      if (_tierPools[3]!.isEmpty) {
+        _tierPools[3] = List<QuizQuestion>.from(_tierPools[2]!)..shuffle(_random);
+      }
+
       setState(() {
-        _questions = shuffled;
-        _currentIndex = 0;
         _currentLayer = 1;
         _stageCompleted = false;
         _statusBanner = 'Layer 1/9 — New round started!';
         _isLoading = false;
       });
-      _startQuestionTimer();
+      _pickNextQuestionForCurrentLayer();
     } catch (e) {
       if (!mounted) return;
       setState(() {
@@ -90,15 +112,37 @@ class _QuizStageScreenState extends State<QuizStageScreen> {
     }
   }
 
+  void _pickNextQuestionForCurrentLayer() {
+    final tier = _tierForLayer(_currentLayer);
+    final pool = _tierPools[tier]!;
+    int cursor = _tierCursors[tier] ?? 0;
+
+    if (cursor >= pool.length) {
+      pool.shuffle(_random);
+      cursor = 0;
+    }
+
+    final nextQ = pool[cursor];
+    _tierCursors[tier] = cursor + 1;
+
+    setState(() {
+      _activeQuestion = nextQ;
+    });
+    _startQuestionTimer();
+  }
+
   void _startQuestionTimer() {
     _timer?.cancel();
-    if (_questions.isEmpty || _stageCompleted) return;
+    final q = _activeQuestion;
+    if (q == null || _stageCompleted) return;
 
-    final q = _questions[_currentIndex];
+    final tier = _tierForLayer(_currentLayer);
+    final defaultDuration = QuizQuestion.durationForTier(tier);
+
     setState(() {
       _selectedOption = null;
       _isResolvingTurn = false;
-      _remainingSec = q.durationSec > 0 ? q.durationSec : 6;
+      _remainingSec = q.durationSec > 0 ? q.durationSec : defaultDuration;
     });
 
     _timer = Timer.periodic(const Duration(seconds: 1), (timer) {
@@ -129,32 +173,16 @@ class _QuizStageScreenState extends State<QuizStageScreen> {
     }
   }
 
-  void _advanceToNextQuestion({bool reshuffleIfWrapped = false}) {
-    if (_questions.isEmpty) return;
-    final nextIndex = (_currentIndex + 1) % _questions.length;
-    if (nextIndex == 0 && reshuffleIfWrapped) {
-      _questions.shuffle(_random);
-    }
-    setState(() {
-      _currentIndex = nextIndex;
-    });
-    _startQuestionTimer();
-  }
-
   void _resetToStart({String message = 'Wrong answer! Back to Layer 1/9.'}) {
     _timer?.cancel();
-    if (_questions.isNotEmpty) {
-      _questions.shuffle(_random);
-    }
     setState(() {
       _currentLayer = 1;
-      _currentIndex = 0;
       _stageCompleted = false;
       _selectedOption = null;
       _isResolvingTurn = false;
       _statusBanner = message;
     });
-    _startQuestionTimer();
+    _pickNextQuestionForCurrentLayer();
   }
 
   Future<void> _showAdOrResetDialog() async {
@@ -177,7 +205,7 @@ class _QuizStageScreenState extends State<QuizStageScreen> {
         _isResolvingTurn = false;
         _statusBanner = 'Ad complete! Layer $_currentLayer/$_maxLayer saved.';
       });
-      _advanceToNextQuestion(reshuffleIfWrapped: true);
+      _pickNextQuestionForCurrentLayer();
     } else {
       _resetToStart(
         message: 'Back to the start! Begin again at Layer 1/$_maxLayer.',
@@ -186,13 +214,13 @@ class _QuizStageScreenState extends State<QuizStageScreen> {
   }
 
   Future<void> _handleAnswer(int optionIndex) async {
-    if (_selectedOption != null || _isResolvingTurn || _questions.isEmpty || _stageCompleted) {
+    final q = _activeQuestion;
+    if (_selectedOption != null || _isResolvingTurn || q == null || _stageCompleted) {
       return;
     }
 
     _timer?.cancel();
 
-    final q = _questions[_currentIndex];
     final bool isCorrect = optionIndex == q.correctIndex;
 
     setState(() {
@@ -214,7 +242,7 @@ class _QuizStageScreenState extends State<QuizStageScreen> {
 
         await Future.delayed(const Duration(milliseconds: 500));
         if (!mounted) return;
-        _advanceToNextQuestion(reshuffleIfWrapped: true);
+        _pickNextQuestionForCurrentLayer();
       } else {
         setState(() {
           _stageCompleted = true;
@@ -324,7 +352,7 @@ class _QuizStageScreenState extends State<QuizStageScreen> {
   }
 
   Widget _buildQuizBody() {
-    final q = _questions[_currentIndex];
+    final q = _activeQuestion!;
 
     return Padding(
       padding: const EdgeInsets.all(16),
