@@ -50,7 +50,7 @@ class _QuizStageScreenState extends State<QuizStageScreen> {
   bool _isResolvingTurn = false;
   bool _stageCompleted = false;
   String? _errorText;
-  String _statusBanner = 'Katman 1/9 — Hazırsan başla!';
+  String _statusBanner = 'Layer 1/9 — Get ready!';
   Timer? _timer;
 
   @override
@@ -65,7 +65,7 @@ class _QuizStageScreenState extends State<QuizStageScreen> {
       if (!mounted) return;
       if (loaded.isEmpty) {
         setState(() {
-          _errorText = 'questions_200.json içinde soru bulunamadı.';
+          _errorText = 'No questions found in questions_200.json.';
           _isLoading = false;
         });
         return;
@@ -77,14 +77,14 @@ class _QuizStageScreenState extends State<QuizStageScreen> {
         _currentIndex = 0;
         _currentLayer = 1;
         _stageCompleted = false;
-        _statusBanner = 'Katman 1/9 — Yeni tur başladı!';
+        _statusBanner = 'Layer 1/9 — New round started!';
         _isLoading = false;
       });
       _startQuestionTimer();
     } catch (e) {
       if (!mounted) return;
       setState(() {
-        _errorText = 'Sorular yüklenemedi: $e';
+        _errorText = 'Failed to load questions: $e';
         _isLoading = false;
       });
     }
@@ -116,7 +116,7 @@ class _QuizStageScreenState extends State<QuizStageScreen> {
         });
       } else {
         timer.cancel();
-        _handleAnswer(-1); // Süre doldu -> yanlış sayılır
+        _handleAnswer(-1);
       }
     });
   }
@@ -125,7 +125,7 @@ class _QuizStageScreenState extends State<QuizStageScreen> {
     try {
       await action();
     } catch (_) {
-      // Ses dosyaları henüz eklenmediyse uygulamayı durdurma
+      // Do not interrupt the game if sound files are not added yet
     }
   }
 
@@ -141,7 +141,7 @@ class _QuizStageScreenState extends State<QuizStageScreen> {
     _startQuestionTimer();
   }
 
-  void _resetToStart({String message = 'Yanlış cevap! Katman 1/9\'a döndün.'}) {
+  void _resetToStart({String message = 'Wrong answer! Back to Layer 1/9.'}) {
     _timer?.cancel();
     if (_questions.isNotEmpty) {
       _questions.shuffle(_random);
@@ -175,12 +175,12 @@ class _QuizStageScreenState extends State<QuizStageScreen> {
     if (savedByAd == true) {
       setState(() {
         _isResolvingTurn = false;
-        _statusBanner = 'Reklam tamamlandı! Katman $_currentLayer/$_maxLayer korunuyor.';
+        _statusBanner = 'Ad complete! Layer $_currentLayer/$_maxLayer saved.';
       });
       _advanceToNextQuestion(reshuffleIfWrapped: true);
     } else {
       _resetToStart(
-        message: 'Başa döndün! Katman 1/$_maxLayer ile yeniden başla.',
+        message: 'Back to the start! Begin again at Layer 1/$_maxLayer.',
       );
     }
   }
@@ -190,7 +190,6 @@ class _QuizStageScreenState extends State<QuizStageScreen> {
       return;
     }
 
-    // Cevap verildiği an süreyi anında durdur ve sıfırla
     _timer?.cancel();
 
     final q = _questions[_currentIndex];
@@ -210,7 +209,7 @@ class _QuizStageScreenState extends State<QuizStageScreen> {
         final nextLayer = _currentLayer + 1;
         setState(() {
           _currentLayer = nextLayer;
-          _statusBanner = 'Doğru! Katman $nextLayer/$_maxLayer';
+          _statusBanner = 'Correct! Layer $nextLayer/$_maxLayer';
         });
 
         await Future.delayed(const Duration(milliseconds: 500));
@@ -220,7 +219,7 @@ class _QuizStageScreenState extends State<QuizStageScreen> {
         setState(() {
           _stageCompleted = true;
           _isResolvingTurn = false;
-          _statusBanner = '9/9 Katman tamamlandı!';
+          _statusBanner = 'Layer 9/9 completed!';
         });
       }
     } else {
@@ -229,8 +228,8 @@ class _QuizStageScreenState extends State<QuizStageScreen> {
 
       setState(() {
         _statusBanner = optionIndex == -1
-            ? 'Süre doldu! Doğru cevap: ${q.options[q.correctIndex]}'
-            : 'Yanlış! Doğru cevap: ${q.options[q.correctIndex]}';
+            ? "Time's up! Correct answer: ${q.options[q.correctIndex]}"
+            : 'Wrong! Correct answer: ${q.options[q.correctIndex]}';
       });
 
       await Future.delayed(const Duration(milliseconds: 600));
@@ -301,22 +300,22 @@ class _QuizStageScreenState extends State<QuizStageScreen> {
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             const Text(
-              'Sonunda başbaşa kaldık!',
+              'Finally alone!',
               textAlign: TextAlign.center,
               style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
             ),
             const SizedBox(height: 12),
             const Text(
-              'Yeniden oynamak ister misin?',
+              'Would you like to play again?',
               textAlign: TextAlign.center,
               style: TextStyle(fontSize: 18, color: Colors.white70),
             ),
             const SizedBox(height: 24),
             ElevatedButton(
               onPressed: () => _resetToStart(
-                message: 'Yeni tur başladı! Katman 1/$_maxLayer',
+                message: 'New round started! Layer 1/$_maxLayer',
               ),
-              child: const Text('Yeniden Oyna'),
+              child: const Text('Play Again'),
             ),
           ],
         ),
@@ -448,13 +447,13 @@ class _AdRescueDialogState extends State<_AdRescueDialog> {
   Widget build(BuildContext context) {
     return AlertDialog(
       backgroundColor: const Color(0xFF1A1622),
-      title: const Text('Katman Kaybı Riski!'),
+      title: const Text('Layer at Risk!'),
       content: _watchingAd
           ? Column(
               mainAxisSize: MainAxisSize.min,
               children: [
                 const Text(
-                  'Sponsor / Reklam Alanı (En fazla 30 sn)',
+                  'Sponsor / Ad Break (Up to 30s)',
                   textAlign: TextAlign.center,
                   style: TextStyle(fontWeight: FontWeight.w600),
                 ),
@@ -465,26 +464,26 @@ class _AdRescueDialogState extends State<_AdRescueDialog> {
                 ),
                 const SizedBox(height: 8),
                 const Text(
-                  'Süre bitince katmanın korunacak.',
+                  'Your layer will be saved when the timer ends.',
                   textAlign: TextAlign.center,
                   style: TextStyle(fontSize: 13, color: Colors.white70),
                 ),
               ],
             )
           : Text(
-              'Şu an Katman ${widget.currentLayer}/${widget.maxLayer} seviyesindesin. '
-              'İstersen en fazla ${widget.maxAdSeconds} saniyelik reklam izleyip yerini koruyabilir ya da başa dönebilirsin.',
+              'You are at Layer ${widget.currentLayer}/${widget.maxLayer}. '
+              'Watch an ad up to ${widget.maxAdSeconds}s to keep your spot or start over.',
             ),
       actions: _watchingAd
           ? []
           : [
               TextButton(
                 onPressed: () => Navigator.of(context).pop(false),
-                child: const Text('Başa Dön'),
+                child: const Text('Start Over'),
               ),
               ElevatedButton(
                 onPressed: _startAdCountdown,
-                child: Text('${widget.maxAdSeconds} sn Reklam İzle'),
+                child: Text('Watch Ad (up to ${widget.maxAdSeconds}s)'),
               ),
             ],
     );
