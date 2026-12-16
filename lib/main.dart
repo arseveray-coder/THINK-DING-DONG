@@ -411,7 +411,7 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
   }
 
   void _openTop10Dialog() {
-    final leaderboard = >[
+    final leaderboard = [
       {'name': 'Elena_TR', 'score': 24800},
       {'name': 'MarcoPolo', 'score': 19500},
       {'name': 'AtlasHunter', 'score': 15200},
