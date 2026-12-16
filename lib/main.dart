@@ -730,8 +730,25 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
         Image.asset(
           _currentPuzzle.assetPath,
           fit: BoxFit.cover,
+          errorBuilder: (context, error, stackTrace) {
+            return Container(
+              color: const Color(0xFF231829),
+              alignment: Alignment.center,
+              padding: const EdgeInsets.all(14),
+              child: Text(
+                'Asset Error:\n${_currentPuzzle.assetPath}\n$error',
+                textAlign: TextAlign.center,
+                style: const TextStyle(
+                  color: Colors.amberAccent,
+                  fontSize: 12,
+                  fontWeight: FontWeight.w600,
+                ),
+              ),
+            );
+          },
         ),
         GridView.builder(
+          shrinkWrap: true,
           physics: const NeverScrollableScrollPhysics(),
           padding: EdgeInsets.zero,
           gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
