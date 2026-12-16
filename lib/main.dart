@@ -54,7 +54,6 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
   static const int _earlyPenaltyMultiplier = 5;
   static const int _maxAdSeconds = 30;
 
-  // Test için ilk puzzle görselimiz (ileride buraya yenileri eklenecek)
   static const List<PuzzleItem> _puzzles = [
     PuzzleItem(
       title: 'Colosseum',
@@ -89,7 +88,7 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
   String _statusBanner = 'Answer questions to reveal puzzle pieces!';
   Timer? _timer;
 
-  int _totalScore = 1000; // Başlangıç bakiyesi (ceza testini görebilmek için)
+  int _totalScore = 1000;
   int _lastRoundDelta = 0;
 
   int get _revealedCount => _revealedTiles.where((e) => e).length;
@@ -412,7 +411,7 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
   }
 
   void _openTop10Dialog() {
-    final List> board = [
+    final List> leaderboard = [
       {'name': 'Elena_TR', 'score': 24800},
       {'name': 'MarcoPolo', 'score': 19500},
       {'name': 'AtlasHunter', 'score': 15200},
@@ -425,8 +424,8 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
       {'name': 'Rookie_01', 'score': 500},
     ];
 
-    board.sort((a, b) => (b['score'] as int).compareTo(a['score'] as int));
-    final top10 = board.take(10).toList();
+    leaderboard.sort((a, b) => (b['score'] as int).compareTo(a['score'] as int));
+    final top10 = leaderboard.take(10).toList();
 
     showDialog<void>(
       context: context,
@@ -533,7 +532,6 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
       padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
       child: Column(
         children: [
-          // 1. ÜST SKOR & SÜRE ŞERİDİ
           Row(
             children: [
               Container(
@@ -602,8 +600,6 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
             ],
           ),
           const SizedBox(height: 8),
-
-          // 2. 1:1 KARE 3x3 PUZZLE ALANI
           Expanded(
             flex: 5,
             child: Center(
@@ -612,7 +608,10 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
                 child: Container(
                   decoration: BoxDecoration(
                     borderRadius: BorderRadius.circular(14),
-                    border: Border.all(color: Colors.amber.withOpacity(0.5), width: 2),
+                    border: Border.all(
+                      color: Colors.amber.withOpacity(0.5),
+                      width: 2,
+                    ),
                     boxShadow: const [
                       BoxShadow(
                         color: Colors.black54,
@@ -630,8 +629,6 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
             ),
           ),
           const SizedBox(height: 8),
-
-          // 3. ORTA DURUM BANDI
           Container(
             width: double.infinity,
             padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 7),
@@ -653,8 +650,6 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
             ),
           ),
           const SizedBox(height: 8),
-
-          // 4. ALT SORU VE 2x2 ŞIKLAR
           Expanded(
             flex: 4,
             child: _roundCompleted
@@ -664,7 +659,9 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
                       Container(
                         width: double.infinity,
                         padding: const EdgeInsets.symmetric(
-                            horizontal: 12, vertical: 10),
+                          horizontal: 12,
+                          vertical: 10,
+                        ),
                         decoration: BoxDecoration(
                           color: const Color(0xFF151C2C),
                           borderRadius: BorderRadius.circular(12),
@@ -691,9 +688,13 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
                             Expanded(
                               child: Row(
                                 children: [
-                                  Expanded(child: _buildOptionButton(0, labels[0], q)),
+                                  Expanded(
+                                    child: _buildOptionButton(0, labels[0], q),
+                                  ),
                                   const SizedBox(width: 8),
-                                  Expanded(child: _buildOptionButton(1, labels[1], q)),
+                                  Expanded(
+                                    child: _buildOptionButton(1, labels[1], q),
+                                  ),
                                 ],
                               ),
                             ),
@@ -701,9 +702,13 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
                             Expanded(
                               child: Row(
                                 children: [
-                                  Expanded(child: _buildOptionButton(2, labels[2], q)),
+                                  Expanded(
+                                    child: _buildOptionButton(2, labels[2], q),
+                                  ),
                                   const SizedBox(width: 8),
-                                  Expanded(child: _buildOptionButton(3, labels[3], q)),
+                                  Expanded(
+                                    child: _buildOptionButton(3, labels[3], q),
+                                  ),
                                 ],
                               ),
                             ),
@@ -925,7 +930,9 @@ class _AdRescueDialogState extends State<_AdRescueDialog> {
                 Text(
                   '${_secondsLeft}s',
                   style: const TextStyle(
-                      fontSize: 28, fontWeight: FontWeight.bold),
+                    fontSize: 28,
+                    fontWeight: FontWeight.bold,
+                  ),
                 ),
                 const SizedBox(height: 8),
                 const Text(
