@@ -301,12 +301,11 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
     });
 
     if (isCorrect) {
-      await _playSoundSafe(_soundService.playCorrectBong);
-      if (!mounted) return;
-
       _revealRandomPiece();
 
       if (_hiddenCount == 0) {
+        await _playSoundSafe(_soundService.playWinFanfare);
+        if (!mounted) return;
         final earned = _gridCount * _pointsPerPiece;
         setState(() {
           _totalScore += earned;
@@ -316,6 +315,8 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
           _statusBanner = '9/9 Pieces Revealed! +$earned pts';
         });
       } else {
+        await _playSoundSafe(_soundService.playCorrectBong);
+        if (!mounted) return;
         setState(() {
           _statusBanner =
               'Correct! Piece $_revealedCount/9 revealed (+$_pointsPerPiece pts)';
@@ -462,7 +463,7 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
     }
 
     if (_isMatchingGuess(cleanGuess, _currentPuzzle)) {
-      await _playSoundSafe(_soundService.playCorrectBong);
+      await _playSoundSafe(_soundService.playWinFanfare);
       if (!mounted) return;
       setState(() {
         _revealedTiles = List<bool>.filled(_gridCount, true);
