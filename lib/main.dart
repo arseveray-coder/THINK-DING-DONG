@@ -16,7 +16,7 @@ class WorldPuzzleQuizApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'World Puzzle Quiz',
+      title: 'THINK DING DONG',
       debugShowCheckedModeBanner: false,
       theme: ThemeData.dark().copyWith(
         scaffoldBackgroundColor: const Color(0xFF0E121B),
