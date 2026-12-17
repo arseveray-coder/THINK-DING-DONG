@@ -43,41 +43,17 @@ jobs:
           manifest.write_text(text, encoding="utf-8")
           '
 
-      - name: Apply custom app icon from assets/think_ding_dong_logo.png
-        run: |
-          python3 -c '
-          from pathlib import Path
-          from PIL import Image
-          src = Path("assets/think_ding_dong_logo.png")
-          if src.exists():
-              img = Image.open(src).convert("RGBA")
-              sizes = {
-                  "mipmap-mdpi": 48,
-                  "mipmap-hdpi": 72,
-                  "mipmap-xhdpi": 96,
-                  "mipmap-xxhdpi": 144,
-                  "mipmap-xxxhdpi": 192,
-              }
-              for folder, px in sizes.items():
-                  out_dir = Path("android/app/src/main/res") / folder
-                  out_dir.mkdir(parents=True, exist_ok=True)
-                  resized = img.resize((px, px), Image.Resampling.LANCZOS)
-                  resized.save(out_dir / "ic_launcher.png", format="PNG")
-              print("Custom icons generated successfully.")
-          else:
-              print("Logo file not found at assets/think_ding_dong_logo.png, skipping.")
-          '
-
       - name: Set compileSdk to 35 for audioplayers
         run: |
           sed -i 's/compileSdk = flutter.compileSdkVersion/compileSdk = 35/' android/app/build.gradle
           sed -i 's/compileSdkVersion flutter.compileSdkVersion/compileSdkVersion 35/' android/app/build.gradle
           sed -i 's/compileSdk flutter.compileSdkVersion/compileSdk 35/' android/app/build.gradle
 
-      - name: Install dependencies
+      - name: Install dependencies and generate launcher icons
         run: |
           flutter clean
           flutter pub get
+          dart run flutter_launcher_icons
 
       - name: Build release APK
         run: flutter build apk --release
