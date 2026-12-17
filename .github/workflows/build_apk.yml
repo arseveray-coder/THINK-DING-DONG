@@ -1,4 +1,4 @@
-name: Pool Chance - Build Android APK
+name: THINK DING DONG - Build Android APK
 
 on:
   push:
@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout pool_chance
+      - name: Checkout repository
         uses: actions/checkout@v4
 
       - name: Set up Java
@@ -27,7 +27,7 @@ jobs:
           cache: true
 
       - name: Ensure Android project files exist
-        run: flutter create --platforms=android --org com.arsever.poolchance .
+        run: flutter create --platforms=android --project-name think_ding_dong --org com.arsever.thinkdingdong .
 
       - name: Set compileSdk to 35 for audioplayers
         run: |
@@ -43,8 +43,8 @@ jobs:
       - name: Build release APK
         run: flutter build apk --release
 
-      - name: Upload Pool Chance APK artifact
+      - name: Upload THINK DING DONG APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: pool-chance-release-apk
+          name: think-ding-dong-release-apk
           path: build/app/outputs/flutter-apk/app-release.apk
