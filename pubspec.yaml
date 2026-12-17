@@ -1,5 +1,5 @@
-name: pool_chance
-description: Pool Chance game.
+name: think_ding_dong
+description: THINK DING DONG puzzle quiz game.
 publish_to: "none"
 version: 1.0.0+1
 
@@ -12,8 +12,19 @@ dependencies:
   video_player: ^2.9.2
   audioplayers: ^6.1.0
 
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.14.3
+
 flutter:
   uses-material-design: true
   assets:
     - assets/data/
     - assets/puzzles/
+    - assets/think_ding_dong_logo.png
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/think_ding_dong_logo.png"
