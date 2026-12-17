@@ -115,11 +115,19 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
     final decoded = jsonDecode(rawJson);
     if (decoded is! List) return [];
 
-    return decoded
-        .whereType>()
-        .map(PuzzleItem.fromJson)
-        .where((p) => p.title.isNotEmpty && p.assetPath.isNotEmpty)
-        .toList();
+    final List<PuzzleItem> items = [];
+    for (final entry in decoded.cast<dynamic>()) {
+      if (entry is Map) {
+        final mapped = entry.map(
+          (key, value) => MapEntry(key.toString(), value),
+        );
+        final item = PuzzleItem.fromJson(mapped);
+        if (item.title.isNotEmpty && item.assetPath.isNotEmpty) {
+          items.add(item);
+        }
+      }
+    }
+    return items;
   }
 
   Future<void> _initQuiz() async {
