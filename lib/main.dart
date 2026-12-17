@@ -1,17 +1,19 @@
 import 'dart:async';
+import 'dart:convert';
 import 'dart:math';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'models/question_model.dart';
 import 'services/question_loader.dart';
 import 'services/sound_service.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
-  runApp(const WorldPuzzleQuizApp());
+  runApp(const ThinkDingDongApp());
 }
 
-class WorldPuzzleQuizApp extends StatelessWidget {
-  const WorldPuzzleQuizApp({super.key});
+class ThinkDingDongApp extends StatelessWidget {
+  const ThinkDingDongApp({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -30,14 +32,28 @@ class PuzzleItem {
   final String title;
   final String countryHint;
   final String assetPath;
-  final List<String> guessChoices;
+  final List<String> aliases;
 
   const PuzzleItem({
     required this.title,
     required this.countryHint,
     required this.assetPath,
-    required this.guessChoices,
+    this.aliases = const [],
   });
+
+  factory PuzzleItem.fromJson(Map<String, dynamic> json) {
+    final rawAliases = json['aliases'];
+    final parsedAliases = rawAliases is List
+        ? rawAliases.map((e) => e.toString()).toList()
+        : <String>[];
+
+    return PuzzleItem(
+      title: (json['title'] ?? '').toString().trim(),
+      countryHint: (json['countryHint'] ?? '').toString().trim(),
+      assetPath: (json['assetPath'] ?? '').toString().trim(),
+      aliases: parsedAliases,
+    );
+  }
 }
 
 class PuzzleQuizScreen extends StatefulWidget {
@@ -54,20 +70,6 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
   static const int _earlyPenaltyMultiplier = 5;
   static const int _maxAdSeconds = 30;
 
-  static const List<PuzzleItem> _puzzles = [
-    PuzzleItem(
-      title: 'Colosseum',
-      countryHint: 'Italy',
-      assetPath: 'assets/puzzles/colosseum.jpg',
-      guessChoices: [
-        'Colosseum',
-        'Parthenon',
-        'Taj Mahal',
-        'Eiffel Tower',
-      ],
-    ),
-  ];
-
   final QuestionLoader _loader = QuestionLoader();
   final SoundService _soundService = SoundService();
   final Random _random = Random();
@@ -75,6 +77,7 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
   final Map<int, List<QuizQuestion>> _tierPools = {1: [], 2: [], 3: []};
   final Map<int, int> _tierCursors = {1: 0, 2: 0, 3: 0};
 
+  List<PuzzleItem> _puzzles = [];
   late PuzzleItem _currentPuzzle;
   List<bool> _revealedTiles = List<bool>.filled(_gridCount, false);
 
@@ -104,15 +107,33 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
   @override
   void initState() {
     super.initState();
-    _currentPuzzle = _puzzles.first;
     _initQuiz();
+  }
+
+  Future<List<PuzzleItem>> _loadPuzzles() async {
+    final rawJson = await rootBundle.loadString('assets/data/puzzles.json');
+    final decoded = jsonDecode(rawJson);
+    if (decoded is! List) return [];
+
+    return decoded
+        .whereType>()
+        .map(PuzzleItem.fromJson)
+        .where((p) => p.title.isNotEmpty && p.assetPath.isNotEmpty)
+        .toList();
   }
 
   Future<void> _initQuiz() async {
     try {
-      final loaded = await _loader.loadQuestions();
+      final results = await Future.wait([
+        _loader.loadQuestions(),
+        _loadPuzzles(),
+      ]);
       if (!mounted) return;
-      if (loaded.isEmpty) {
+
+      final loadedQuestions = results[0] as List<QuizQuestion>;
+      final loadedPuzzles = results[1] as List<PuzzleItem>;
+
+      if (loadedQuestions.isEmpty) {
         setState(() {
           _errorText = 'No questions found in questions_200.json.';
           _isLoading = false;
@@ -120,30 +141,46 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
         return;
       }
 
+      if (loadedPuzzles.isEmpty) {
+        setState(() {
+          _errorText = 'No puzzles found in assets/data/puzzles.json.';
+          _isLoading = false;
+        });
+        return;
+      }
+
       for (final t in [1, 2, 3]) {
-        _tierPools[t] = loaded.where((q) => q.tier == t).toList()
+        _tierPools[t] = loadedQuestions.where((q) => q.tier == t).toList()
           ..shuffle(_random);
         _tierCursors[t] = 0;
       }
 
       if (_tierPools[1]!.isEmpty) {
-        _tierPools[1] = List<QuizQuestion>.from(loaded)..shuffle(_random);
+        _tierPools[1] = List<QuizQuestion>.from(loadedQuestions)
+          ..shuffle(_random);
       }
       if (_tierPools[2]!.isEmpty) {
-        _tierPools[2] = List<QuizQuestion>.from(_tierPools[1]!)..shuffle(_random);
+        _tierPools[2] = List<QuizQuestion>.from(_tierPools[1]!)
+          ..shuffle(_random);
       }
       if (_tierPools[3]!.isEmpty) {
-        _tierPools[3] = List<QuizQuestion>.from(_tierPools[2]!)..shuffle(_random);
+        _tierPools[3] = List<QuizQuestion>.from(_tierPools[2]!)
+          ..shuffle(_random);
       }
+
+      _puzzles = loadedPuzzles..shuffle(_random);
+      _currentPuzzle = _puzzles.first;
 
       setState(() {
         _isLoading = false;
       });
-      _startNewPuzzleRound(banner: 'New puzzle started! Reveal pieces or guess early.');
+      _startNewPuzzleRound(
+        banner: 'New puzzle started! Reveal pieces or guess early.',
+      );
     } catch (e) {
       if (!mounted) return;
       setState(() {
-        _errorText = 'Failed to load questions: $e';
+        _errorText = 'Failed to load game data: $e';
         _isLoading = false;
       });
     }
@@ -316,14 +353,16 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
     }
   }
 
+  String _normalizeText(String text) {
+    return text.trim().toLowerCase().replaceAll(RegExp(r'\s+'), ' ');
+  }
+
   bool _isMatchingGuess(String input, PuzzleItem puzzle) {
-    final normalizedInput =
-        input.trim().toLowerCase().replaceAll(RegExp(r'\s+'), ' ');
+    final normalizedInput = _normalizeText(input);
     if (normalizedInput.isEmpty) return false;
 
-    final normalizedTitle =
-        puzzle.title.trim().toLowerCase().replaceAll(RegExp(r'\s+'), ' ');
-    return normalizedInput == normalizedTitle;
+    final candidates = <String>[puzzle.title, ...puzzle.aliases];
+    return candidates.any((c) => _normalizeText(c) == normalizedInput);
   }
 
   Future<void> _openEarlyGuessDialog() async {
