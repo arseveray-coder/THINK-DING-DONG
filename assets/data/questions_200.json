@@ -4498,5 +4498,1026 @@
       "Tatar Strait"
     ],
     "correctIndex": 1
-  }
-]
+  },
+  {
+    "id": "easy_101",
+    "tier": 1,
+    "durationSec": 6,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which Italian city is famous for the leaning bell tower known as the Tower of Pisa?",
+    "options": [
+      "Pisa",
+      "Naples",
+      "Bologna",
+      "Verona"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "easy_102",
+    "tier": 1,
+    "durationSec": 6,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many days are in a leap year?",
+    "options": [
+      "364",
+      "365",
+      "366",
+      "367"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_103",
+    "tier": 1,
+    "durationSec": 6,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which animal is famous for carrying its house on its back?",
+    "options": [
+      "Hedgehog",
+      "Snail",
+      "Meerkat",
+      "Ferret"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_104",
+    "tier": 1,
+    "durationSec": 6,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital city of Greece?",
+    "options": [
+      "Thessaloniki",
+      "Athens",
+      "Sparta",
+      "Patras"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_105",
+    "tier": 1,
+    "durationSec": 6,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which musical instrument has black and white keys and is played by pressing pedals and keys?",
+    "options": [
+      "Flute",
+      "Cello",
+      "Piano",
+      "Trumpet"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_106",
+    "tier": 1,
+    "durationSec": 6,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which fruit is dried to make raisins?",
+    "options": [
+      "Plum",
+      "Grape",
+      "Fig",
+      "Apricot"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_107",
+    "tier": 1,
+    "durationSec": 6,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What color are the stars on the flag of the United States?",
+    "options": [
+      "Gold",
+      "White",
+      "Blue",
+      "Silver"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_108",
+    "tier": 1,
+    "durationSec": 6,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which season comes immediately after summer in the Northern Hemisphere?",
+    "options": [
+      "Spring",
+      "Autumn",
+      "Winter",
+      "Monsoon"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_109",
+    "tier": 1,
+    "durationSec": 6,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which clock tower is located at the north end of the Palace of Westminster in London?",
+    "options": [
+      "Big Ben",
+      "Astronomical Clock",
+      "Zytglogge",
+      "Spittelberg Tower"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "easy_110",
+    "tier": 1,
+    "durationSec": 6,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What do caterpillars turn into during metamorphosis?",
+    "options": [
+      "Dragonflies",
+      "Butterflies",
+      "Beetles",
+      "Ladybugs"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_111",
+    "tier": 1,
+    "durationSec": 6,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which country is home to the Taj Mahal?",
+    "options": [
+      "Nepal",
+      "India",
+      "Sri Lanka",
+      "Pakistan"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_112",
+    "tier": 1,
+    "durationSec": 6,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many legs does a spider have?",
+    "options": [
+      "Six",
+      "Eight",
+      "Ten",
+      "Twelve"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_113",
+    "tier": 1,
+    "durationSec": 6,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which liquid is essential for all known forms of life?",
+    "options": [
+      "Mercury",
+      "Water",
+      "Ethanol",
+      "Glycerol"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_114",
+    "tier": 1,
+    "durationSec": 6,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital city of Portugal?",
+    "options": [
+      "Porto",
+      "Lisbon",
+      "Braga",
+      "Faro"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_115",
+    "tier": 1,
+    "durationSec": 6,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which shape has three sides?",
+    "options": [
+      "Square",
+      "Triangle",
+      "Rhombus",
+      "Pentagon"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_116",
+    "tier": 1,
+    "durationSec": 6,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which ocean borders the eastern coast of the United States?",
+    "options": [
+      "Pacific Ocean",
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Southern Ocean"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_117",
+    "tier": 1,
+    "durationSec": 6,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which dairy product is traditionally used to make tiramisu?",
+    "options": [
+      "Cheddar",
+      "Mascarpone",
+      "Feta",
+      "Gouda"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_118",
+    "tier": 1,
+    "durationSec": 6,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital city of Norway?",
+    "options": [
+      "Bergen",
+      "Oslo",
+      "Trondheim",
+      "Stavanger"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_119",
+    "tier": 1,
+    "durationSec": 6,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which celestial body orbits the Earth naturally?",
+    "options": [
+      "Phobos",
+      "The Moon",
+      "Europa",
+      "Io"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_120",
+    "tier": 1,
+    "durationSec": 6,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which sport is played on ice using brooms and heavy granite stones?",
+    "options": [
+      "Curling",
+      "Bobsleigh",
+      "Skeleton",
+      "Biathlon"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "easy_121",
+    "tier": 1,
+    "durationSec": 6,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital city of Sweden?",
+    "options": [
+      "Gothenburg",
+      "Stockholm",
+      "Malmö",
+      "Uppsala"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_122",
+    "tier": 1,
+    "durationSec": 6,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which gas do humans breathe in to support cellular respiration?",
+    "options": [
+      "Helium",
+      "Oxygen",
+      "Neon",
+      "Argon"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_123",
+    "tier": 1,
+    "durationSec": 6,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which animal is known as the \"ship of the desert\"?",
+    "options": [
+      "Camel",
+      "Llama",
+      "Alpaca",
+      "Donkey"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "easy_124",
+    "tier": 1,
+    "durationSec": 6,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital city of Austria?",
+    "options": [
+      "Salzburg",
+      "Vienna",
+      "Graz",
+      "Innsbruck"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_125",
+    "tier": 1,
+    "durationSec": 6,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many months of the year have exactly 28 days in a common year?",
+    "options": [
+      "One",
+      "All twelve",
+      "Two",
+      "Six"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_126",
+    "tier": 1,
+    "durationSec": 6,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which country has a maple leaf on its national flag?",
+    "options": [
+      "Ireland",
+      "Canada",
+      "Denmark",
+      "Finland"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_127",
+    "tier": 1,
+    "durationSec": 6,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which instrument is played by blowing across a mouthpiece or reed in a brass tube?",
+    "options": [
+      "Viola",
+      "Saxophone",
+      "Harp",
+      "Marimba"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_128",
+    "tier": 1,
+    "durationSec": 6,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital city of Denmark?",
+    "options": [
+      "Aarhus",
+      "Copenhagen",
+      "Odense",
+      "Aalborg"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_129",
+    "tier": 1,
+    "durationSec": 6,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which fruit is known for having seeds on the outside of its skin?",
+    "options": [
+      "Strawberry",
+      "Peach",
+      "Kiwi",
+      "Pear"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "easy_130",
+    "tier": 1,
+    "durationSec": 6,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which ancient Roman stadium hosted gladiator contests in Rome?",
+    "options": [
+      "The Colosseum",
+      "The Parthenon",
+      "The Acropolis",
+      "Hagia Sophia"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "easy_131",
+    "tier": 1,
+    "durationSec": 6,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital city of Ireland?",
+    "options": [
+      "Cork",
+      "Dublin",
+      "Galway",
+      "Limerick"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_132",
+    "tier": 1,
+    "durationSec": 6,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which bird cannot fly and lives primarily in the Southern Hemisphere?",
+    "options": [
+      "Penguin",
+      "Albatross",
+      "Flamingo",
+      "Pelican"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "easy_133",
+    "tier": 1,
+    "durationSec": 6,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many sides does an octagon have?",
+    "options": [
+      "Six",
+      "Eight",
+      "Ten",
+      "Twelve"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_134",
+    "tier": 1,
+    "durationSec": 6,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital city of Belgium?",
+    "options": [
+      "Antwerp",
+      "Brussels",
+      "Ghent",
+      "Bruges"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_101",
+    "tier": 2,
+    "durationSec": 8,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which Spanish architect designed the Sagrada Família basilica in Barcelona?",
+    "options": [
+      "Antoni Gaudí",
+      "Santiago Calatrava",
+      "Lluís Domènech",
+      "Rafael Moneo"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "med_102",
+    "tier": 2,
+    "durationSec": 8,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which river flows through London?",
+    "options": [
+      "River Severn",
+      "River Thames",
+      "River Clyde",
+      "River Trent"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_103",
+    "tier": 2,
+    "durationSec": 8,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which Norwegian playwright wrote \"A Doll's House\"?",
+    "options": [
+      "Henrik Ibsen",
+      "Knut Hamsun",
+      "Sigrid Undset",
+      "Jon Fosse"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "med_104",
+    "tier": 2,
+    "durationSec": 8,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the currency of South Korea?",
+    "options": [
+      "Yen",
+      "South Korean Won",
+      "Renminbi",
+      "New Taiwan Dollar"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_105",
+    "tier": 2,
+    "durationSec": 8,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which mountain range runs along the western edge of South America?",
+    "options": [
+      "Rockies",
+      "The Andes",
+      "Appalachians",
+      "Drakensberg"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_106",
+    "tier": 2,
+    "durationSec": 8,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which instrument is used to view distant stars and planets?",
+    "options": [
+      "Microscope",
+      "Telescope",
+      "Periscope",
+      "Kaleidoscope"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_107",
+    "tier": 2,
+    "durationSec": 8,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which city is home to the Louvre Museum?",
+    "options": [
+      "Lyon",
+      "Paris",
+      "Marseille",
+      "Nice"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_108",
+    "tier": 2,
+    "durationSec": 8,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the capital city of Poland?",
+    "options": [
+      "Kraków",
+      "Warsaw",
+      "Gdańsk",
+      "Wrocław"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_109",
+    "tier": 2,
+    "durationSec": 8,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which gas gives carbonated beverages their fizz?",
+    "options": [
+      "Nitrogen",
+      "Carbon dioxide",
+      "Argon",
+      "Methane"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_110",
+    "tier": 2,
+    "durationSec": 8,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which famous monument in Washington, D.C. honors the first U.S. president?",
+    "options": [
+      "Lincoln Memorial",
+      "Washington Monument",
+      "Jefferson Memorial",
+      "Grant Memorial"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_111",
+    "tier": 2,
+    "durationSec": 8,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In which country is Angkor Wat located?",
+    "options": [
+      "Laos",
+      "Cambodia",
+      "Myanmar",
+      "Vietnam"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_112",
+    "tier": 2,
+    "durationSec": 8,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which metal is combined with copper to make bronze?",
+    "options": [
+      "Zinc",
+      "Tin",
+      "Nickel",
+      "Cobalt"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_113",
+    "tier": 2,
+    "durationSec": 8,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the capital city of Chile?",
+    "options": [
+      "Valparaíso",
+      "Santiago",
+      "Concepción",
+      "Antofagasta"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_114",
+    "tier": 2,
+    "durationSec": 8,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which organ produces bile to help digest fats?",
+    "options": [
+      "Spleen",
+      "Liver",
+      "Pancreas",
+      "Gallbladder"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_115",
+    "tier": 2,
+    "durationSec": 8,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which famous bridge spans the Golden Gate strait in San Francisco?",
+    "options": [
+      "Brooklyn Bridge",
+      "Golden Gate Bridge",
+      "Tower Bridge",
+      "Millau Viaduct"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_116",
+    "tier": 2,
+    "durationSec": 8,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who wrote \"The Little Prince\"?",
+    "options": [
+      "Jules Verne",
+      "Antoine de Saint-Exupéry",
+      "Albert Camus",
+      "Victor Hugo"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_117",
+    "tier": 2,
+    "durationSec": 8,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the capital city of Czechia (the Czech Republic)?",
+    "options": [
+      "Brno",
+      "Prague",
+      "Ostrava",
+      "Plzeň"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_118",
+    "tier": 2,
+    "durationSec": 8,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which planet has two small moons named Phobos and Deimos?",
+    "options": [
+      "Venus",
+      "Mars",
+      "Mercury",
+      "Jupiter"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_119",
+    "tier": 2,
+    "durationSec": 8,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which canal connects the Atlantic and Pacific Oceans across Central America?",
+    "options": [
+      "Suez Canal",
+      "Panama Canal",
+      "Kiel Canal",
+      "Corinth Canal"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_120",
+    "tier": 2,
+    "durationSec": 8,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the capital city of Finland?",
+    "options": [
+      "Turku",
+      "Helsinki",
+      "Tampere",
+      "Oulu"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_121",
+    "tier": 2,
+    "durationSec": 8,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which Austrian composer wrote \"The Blue Danube\" waltz?",
+    "options": [
+      "Johann Strauss II",
+      "Franz Schubert",
+      "Gustav Mahler",
+      "Anton Bruckner"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "med_122",
+    "tier": 2,
+    "durationSec": 8,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which salty lake lies between Jordan and Israel?",
+    "options": [
+      "Lake Van",
+      "The Dead Sea",
+      "Lake Urmia",
+      "Lake Nasser"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_123",
+    "tier": 2,
+    "durationSec": 8,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the chemical symbol for sodium?",
+    "options": [
+      "So",
+      "Na",
+      "Sd",
+      "Sn"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_124",
+    "tier": 2,
+    "durationSec": 8,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which country is home to the ancient stone circle of Stonehenge?",
+    "options": [
+      "Scotland",
+      "England",
+      "Wales",
+      "Ireland"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_125",
+    "tier": 2,
+    "durationSec": 8,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the capital city of Colombia?",
+    "options": [
+      "Medellín",
+      "Bogotá",
+      "Cali",
+      "Cartagena"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_126",
+    "tier": 2,
+    "durationSec": 8,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which type of energy is stored in a stretched spring or compressed gas?",
+    "options": [
+      "Thermal energy",
+      "Elastic potential energy",
+      "Nuclear energy",
+      "Acoustic energy"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_127",
+    "tier": 2,
+    "durationSec": 8,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which Scottish writer created the adventure novel \"Treasure Island\"?",
+    "options": [
+      "Walter Scott",
+      "Robert Louis Stevenson",
+      "J.M. Barrie",
+      "Arthur Conan Doyle"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_128",
+    "tier": 2,
+    "durationSec": 8,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which waterfall lies on the border of Zambia and Zimbabwe and is known locally as Mosi-oa-Tunya?",
+    "options": [
+      "Niagara Falls",
+      "Victoria Falls",
+      "Angel Falls",
+      "Iguazu Falls"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_129",
+    "tier": 2,
+    "durationSec": 8,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the capital city of Romania?",
+    "options": [
+      "Cluj-Napoca",
+      "Bucharest",
+      "Brașov",
+      "Timișoara"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_130",
+    "tier": 2,
+    "durationSec": 8,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which cell structure contains genetic material (DNA) in eukaryotic cells?",
+    "options": [
+      "Ribosome",
+      "Nucleus",
+      "Vacuole",
+      "Golgi body"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_131",
+    "tier": 2,
+    "durationSec": 8,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which country is home to the Serengeti plains?",
+    "options": [
+      "Uganda",
+      "Tanzania",
+      "Zambia",
+      "Botswana"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_132",
+    "tier": 2,
+    "durationSec": 8,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the capital city of Croatia?",
+    "options": [
+      "Split",
+      "Zagreb",
+      "Dubrovnik",
+      "Rijeka"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_133",
+    "tier": 2,
+    "durationSec": 8,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which device converts mechanical energy into electrical energy?",
+    "options": [
+      "Transformer",
+      "Generator",
+      "Rectifier",
+      "Capacitor"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_101",
+    "tier": 3,
+    "durationSec": 10,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which French chemist and microbiologist developed pasteurization and vaccines for rabies and anthrax?",
+    "options": [
+      "Louis Pasteur",
+      "Antoine Lavoisier",
+      "Claude Bernard",
+      "Henri Becquerel"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "hard_102",
