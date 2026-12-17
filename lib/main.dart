@@ -82,7 +82,7 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
   List<bool> _revealedTiles = List<bool>.filled(_gridCount, false);
 
   QuizQuestion? _activeQuestion;
-  int _remainingSec = 6;
+  int _remainingSec = 30;
   int? _selectedOption;
   bool _isLoading = true;
   bool _isResolvingTurn = false;
@@ -102,6 +102,12 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
     if (revealed < 3) return 1;
     if (revealed < 6) return 2;
     return 3;
+  }
+
+  int _durationForTier(int tier) {
+    if (tier == 1) return 30;
+    if (tier == 2) return 40;
+    return 50;
   }
 
   @override
@@ -232,12 +238,12 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
     if (q == null || _roundCompleted) return;
 
     final tier = _tierForRevealedCount(_revealedCount);
-    final defaultDuration = QuizQuestion.durationForTier(tier);
+    final targetDuration = _durationForTier(tier);
 
     setState(() {
       _selectedOption = null;
       _isResolvingTurn = false;
-      _remainingSec = q.durationSec > 0 ? q.durationSec : defaultDuration;
+      _remainingSec = targetDuration;
     });
 
     _timer = Timer.periodic(const Duration(seconds: 1), (timer) {
@@ -633,7 +639,7 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
                 padding:
                     const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
                 decoration: BoxDecoration(
-                  color: _remainingSec <= 3
+                  color: _remainingSec <= 5
                       ? const Color(0xFF7A1C24)
                       : const Color(0xFF1C2438),
                   borderRadius: BorderRadius.circular(10),
