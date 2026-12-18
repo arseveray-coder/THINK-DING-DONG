@@ -1,0 +1,4502 @@
+[
+  {
+    "id": "med_001",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which river is the longest in Europe?",
+    "options": [
+      "Danube",
+      "Volga",
+      "Rhine",
+      "Dnieper"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_002",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which strait separates Spain from Morocco?",
+    "options": [
+      "Strait of Hormuz",
+      "Strait of Gibraltar",
+      "Bosphorus",
+      "Strait of Malacca"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_003",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the capital city of Kazakhstan?",
+    "options": [
+      "Almaty",
+      "Astana",
+      "Tashkent",
+      "Bishkek"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_004",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which African country has the highest population?",
+    "options": [
+      "Egypt",
+      "Ethiopia",
+      "Nigeria",
+      "South Africa"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_005",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In which mountain range is Mount Kilimanjaro located?",
+    "options": [
+      "Atlas",
+      "It is a freestanding volcano",
+      "Drakensberg",
+      "Rwenzori"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_006",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which country is known as the 'Land of Fire and Ice'?",
+    "options": [
+      "Norway",
+      "Iceland",
+      "New Zealand",
+      "Chile"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_007",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the deepest known point in Earth's oceans?",
+    "options": [
+      "Tonga Trench",
+      "Puerto Rico Trench",
+      "Mariana Trench",
+      "Java Trench"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_008",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which two countries share the longest international land border?",
+    "options": [
+      "Russia & China",
+      "USA & Canada",
+      "Argentina & Chile",
+      "Brazil & Peru"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_009",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the smallest independent state in the Americas?",
+    "options": [
+      "Barbados",
+      "Saint Kitts and Nevis",
+      "Grenada",
+      "Dominica"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_010",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which desert covers much of northern China and southern Mongolia?",
+    "options": [
+      "Taklamakan",
+      "Gobi",
+      "Kyzylkum",
+      "Thar"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_011",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which European capital is known as the 'City of a Hundred Spires'?",
+    "options": [
+      "Vienna",
+      "Prague",
+      "Budapest",
+      "Krakow"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_012",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the largest freshwater lake in the world by surface area?",
+    "options": [
+      "Lake Victoria",
+      "Lake Superior",
+      "Lake Baikal",
+      "Lake Huron"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_013",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which country has the most time zones (including overseas territories)?",
+    "options": [
+      "Russia",
+      "USA",
+      "France",
+      "United Kingdom"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_014",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the capital of Ecuador?",
+    "options": [
+      "Guayaquil",
+      "Quito",
+      "Cuenca",
+      "Lima"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_015",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which island country lies just south of India?",
+    "options": [
+      "Maldives",
+      "Sri Lanka",
+      "Madagascar",
+      "Mauritius"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_016",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the longest river in Asia?",
+    "options": [
+      "Mekong",
+      "Ganges",
+      "Yangtze",
+      "Yellow River"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_017",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which U.S. state has the longest coastline?",
+    "options": [
+      "California",
+      "Florida",
+      "Alaska",
+      "Hawaii"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_018",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which country is completely surrounded by South Africa?",
+    "options": [
+      "Eswatini",
+      "Lesotho",
+      "Botswana",
+      "Namibia"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_019",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the capital of Myanmar?",
+    "options": [
+      "Yangon",
+      "Mandalay",
+      "Naypyidaw",
+      "Bagan"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_020",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which sea lies between the Korean Peninsula and China?",
+    "options": [
+      "Sea of Japan",
+      "Yellow Sea",
+      "East China Sea",
+      "South China Sea"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_021",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which South American country is landlocked along with Paraguay?",
+    "options": [
+      "Uruguay",
+      "Bolivia",
+      "Ecuador",
+      "Suriname"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_022",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the highest waterfall in the world?",
+    "options": [
+      "Victoria Falls",
+      "Niagara Falls",
+      "Angel Falls",
+      "Iguazu Falls"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_023",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which city sits on two continents, Europe and Asia?",
+    "options": [
+      "Cairo",
+      "Istanbul",
+      "Baku",
+      "Tbilisi"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_024",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the capital of Sri Lanka (legislative)?",
+    "options": [
+      "Colombo",
+      "Kandy",
+      "Sri Jayawardenepura Kotte",
+      "Galle"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_025",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which African lake is the world's longest freshwater lake?",
+    "options": [
+      "Lake Victoria",
+      "Lake Tanganyika",
+      "Lake Malawi",
+      "Lake Chad"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_026",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which country is home to the ancient city of Petra?",
+    "options": [
+      "Syria",
+      "Jordan",
+      "Lebanon",
+      "Egypt"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_027",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the capital of Bhutan?",
+    "options": [
+      "Paro",
+      "Thimphu",
+      "Punakha",
+      "Phuentsholing"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_028",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which peninsula is shared by Spain and Portugal?",
+    "options": [
+      "Balkan",
+      "Iberian",
+      "Apennine",
+      "Scandinavian"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_029",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which river flows through Vienna, Budapest, and Belgrade?",
+    "options": [
+      "Rhine",
+      "Danube",
+      "Elbe",
+      "Oder"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_030",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the capital of Albania?",
+    "options": [
+      "Durres",
+      "Tirana",
+      "Vlore",
+      "Shkoder"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_031",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which country has the city of Casablanca?",
+    "options": [
+      "Tunisia",
+      "Algeria",
+      "Morocco",
+      "Libya"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_032",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the largest country in Africa by land area?",
+    "options": [
+      "DR Congo",
+      "Sudan",
+      "Algeria",
+      "Libya"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_033",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which island belongs to Denmark and is geographically part of North America?",
+    "options": [
+      "Iceland",
+      "Greenland",
+      "Faroe Islands",
+      "Svalbard"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_034",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the capital of Georgia?",
+    "options": [
+      "Batumi",
+      "Tbilisi",
+      "Kutaisi",
+      "Yerevan"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_035",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which mountain range runs along the western coast of South America?",
+    "options": [
+      "Rockies",
+      "Andes",
+      "Sierra Madre",
+      "Alps"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_036",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which country is known for the Angkor Wat temple complex?",
+    "options": [
+      "Thailand",
+      "Vietnam",
+      "Cambodia",
+      "Laos"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_037",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the capital of Ethiopia?",
+    "options": [
+      "Addis Ababa",
+      "Nairobi",
+      "Khartoum",
+      "Kampala"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "med_038",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which sea is actually the world's largest enclosed inland body of water?",
+    "options": [
+      "Black Sea",
+      "Red Sea",
+      "Caspian Sea",
+      "Aral Sea"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_039",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which city is the capital of the Australian state of Victoria?",
+    "options": [
+      "Sydney",
+      "Melbourne",
+      "Brisbane",
+      "Adelaide"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_040",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which African country was formerly known as Abyssinia?",
+    "options": [
+      "Sudan",
+      "Ethiopia",
+      "Somalia",
+      "Eritrea"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_041",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the capital of Ghana?",
+    "options": [
+      "Lagos",
+      "Accra",
+      "Dakar",
+      "Abidjan"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_042",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which European country is famous for its fjords?",
+    "options": [
+      "Sweden",
+      "Finland",
+      "Norway",
+      "Denmark"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_043",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the name of the narrow strip of land connecting North and South America?",
+    "options": [
+      "Isthmus of Suez",
+      "Isthmus of Panama",
+      "Strait of Magellan",
+      "Bering Strait"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_044",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which country is home to the Serengeti National Park?",
+    "options": [
+      "Kenya",
+      "Tanzania",
+      "South Africa",
+      "Botswana"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_045",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the capital of North Macedonia?",
+    "options": [
+      "Ohrid",
+      "Skopje",
+      "Bitola",
+      "Tetovo"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_046",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which ocean is the third largest in the world?",
+    "options": [
+      "Atlantic",
+      "Indian",
+      "Southern",
+      "Arctic"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_047",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the capital of Madagascar?",
+    "options": [
+      "Toamasina",
+      "Antananarivo",
+      "Mahajanga",
+      "Fianarantsoa"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_048",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which country is bordered by the most other nations in South America?",
+    "options": [
+      "Argentina",
+      "Brazil",
+      "Peru",
+      "Colombia"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_049",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which desert is located in southern Africa?",
+    "options": [
+      "Sahara",
+      "Namib",
+      "Atacama",
+      "Sonoran"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_050",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the capital of Armenia?",
+    "options": [
+      "Baku",
+      "Tbilisi",
+      "Yerevan",
+      "Gyumri"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_051",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In what year did the Berlin Wall fall?",
+    "options": [
+      "1987",
+      "1989",
+      "1991",
+      "1993"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_052",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which empire built the citadel of Machu Picchu?",
+    "options": [
+      "Maya",
+      "Aztec",
+      "Inca",
+      "Olmec"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_053",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who was the first female Prime Minister of the United Kingdom?",
+    "options": [
+      "Theresa May",
+      "Margaret Thatcher",
+      "Indira Gandhi",
+      "Golda Meir"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_054",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which ancient wonder was located in the city of Alexandria?",
+    "options": [
+      "Colossus",
+      "Hanging Gardens",
+      "Lighthouse (Pharos)",
+      "Temple of Artemis"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_055",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In what year did World War I begin?",
+    "options": [
+      "1912",
+      "1914",
+      "1916",
+      "1918"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_056",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which explorer led the first expedition to successfully circumnavigate the globe?",
+    "options": [
+      "Vasco da Gama",
+      "Ferdinand Magellan",
+      "James Cook",
+      "Christopher Columbus"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_057",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who was the last Tsar of Russia?",
+    "options": [
+      "Alexander III",
+      "Nicholas II",
+      "Peter the Great",
+      "Ivan IV"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_058",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which treaty ended World War I in 1919?",
+    "options": [
+      "Treaty of Tordesillas",
+      "Treaty of Versailles",
+      "Treaty of Westphalia",
+      "Treaty of Ghent"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_059",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which ancient civilization invented cuneiform writing?",
+    "options": [
+      "Egyptians",
+      "Sumerians",
+      "Phoenicians",
+      "Greeks"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_060",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In which city was the Magna Carta sealed in 1215?",
+    "options": [
+      "London",
+      "Runnymede",
+      "Oxford",
+      "Canterbury"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_061",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who founded the Mongol Empire?",
+    "options": [
+      "Kublai Khan",
+      "Genghis Khan",
+      "Tamerlane",
+      "Attila"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_062",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which Roman emperor made Christianity the state religion of the empire?",
+    "options": [
+      "Constantine",
+      "Theodosius I",
+      "Augustus",
+      "Nero"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_063",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What was the name of the ship Charles Darwin sailed on during his famous voyage?",
+    "options": [
+      "HMS Victory",
+      "HMS Beagle",
+      "HMS Endeavour",
+      "HMS Bounty"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_064",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In what year did the Titanic sink?",
+    "options": [
+      "1910",
+      "1912",
+      "1914",
+      "1915"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_065",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who was the leader of the Soviet Union during the Cuban Missile Crisis?",
+    "options": [
+      "Joseph Stalin",
+      "Nikita Khrushchev",
+      "Leonid Brezhnev",
+      "Mikhail Gorbachev"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_066",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which empire was ruled by Suleiman the Magnificent?",
+    "options": [
+      "Byzantine Empire",
+      "Ottoman Empire",
+      "Persian Empire",
+      "Mughal Empire"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_067",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In which century did the Renaissance begin in Italy?",
+    "options": [
+      "12th",
+      "14th",
+      "16th",
+      "17th"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_068",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who was the Egyptian queen who allied with Julius Caesar and Mark Antony?",
+    "options": [
+      "Nefertiti",
+      "Hatshepsut",
+      "Cleopatra VII",
+      "Sobekneferu"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_069",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which battle in 1815 marked the final defeat of Napoleon Bonaparte?",
+    "options": [
+      "Austerlitz",
+      "Trafalgar",
+      "Waterloo",
+      "Borodino"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_070",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What was the ancient name of Istanbul?",
+    "options": [
+      "Ankara",
+      "Constantinople",
+      "Smyrna",
+      "Ephesus"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_071",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which American president delivered the Gettysburg Address?",
+    "options": [
+      "George Washington",
+      "Abraham Lincoln",
+      "Thomas Jefferson",
+      "Theodore Roosevelt"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_072",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which country was the first to grant women the right to vote in 1893?",
+    "options": [
+      "United Kingdom",
+      "New Zealand",
+      "Sweden",
+      "Australia"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_073",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who invented the movable-type printing press in Europe around 1440?",
+    "options": [
+      "Leonardo da Vinci",
+      "Johannes Gutenberg",
+      "Galileo Galilei",
+      "William Caxton"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_074",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which civilization constructed the city of Teotihuacan in Mexico?",
+    "options": [
+      "Inca",
+      "Aztec",
+      "Pre-Aztec Mesoamericans",
+      "Toltec"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_075",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In what year did India gain independence from British rule?",
+    "options": [
+      "1945",
+      "1947",
+      "1950",
+      "1952"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_076",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which war was fought between the North and South regions of the United States from 1861 to 1865?",
+    "options": [
+      "Revolutionary War",
+      "War of 1812",
+      "American Civil War",
+      "Mexican-American War"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_077",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who was the famous Carthaginian general who crossed the Alps with elephants?",
+    "options": [
+      "Scipio Africanus",
+      "Hannibal Barca",
+      "Hamilcar",
+      "Hasdrubal"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_078",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which dynasty built the Terracotta Army in China?",
+    "options": [
+      "Han",
+      "Qin",
+      "Tang",
+      "Ming"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_079",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In what year did the French Revolution begin?",
+    "options": [
+      "1776",
+      "1789",
+      "1799",
+      "1804"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_080",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who was the South African leader who became president after spending 27 years in prison?",
+    "options": [
+      "Desmond Tutu",
+      "Nelson Mandela",
+      "Thabo Mbeki",
+      "Steve Biko"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_081",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which ancient city was buried by the eruption of Mount Vesuvius in 79 AD?",
+    "options": [
+      "Rome",
+      "Pompeii",
+      "Ostia",
+      "Syracuse"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_082",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What was the name of the first artificial satellite launched into space in 1957?",
+    "options": [
+      "Explorer 1",
+      "Sputnik 1",
+      "Vostok 1",
+      "Luna 1"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_083",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which European country colonized Brazil in 1500?",
+    "options": [
+      "Spain",
+      "Portugal",
+      "France",
+      "Netherlands"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_084",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who wrote the 'Communist Manifesto' along with Friedrich Engels?",
+    "options": [
+      "Vladimir Lenin",
+      "Karl Marx",
+      "Leon Trotsky",
+      "Max Weber"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_085",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which English king is famous for having six wives?",
+    "options": [
+      "Henry IV",
+      "Henry VII",
+      "Henry VIII",
+      "Edward VI"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_086",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In what year did the Chernobyl nuclear disaster occur?",
+    "options": [
+      "1984",
+      "1986",
+      "1988",
+      "1990"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_087",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which trade route connected China with the Mediterranean world?",
+    "options": [
+      "Spice Route",
+      "Silk Road",
+      "Amber Road",
+      "Incense Route"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_088",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who was the first woman to win a Nobel Prize?",
+    "options": [
+      "Rosalind Franklin",
+      "Marie Curie",
+      "Dorothy Hodgkin",
+      "Lise Meitner"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_089",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which empire had Tenochtitlan as its capital?",
+    "options": [
+      "Maya",
+      "Aztec",
+      "Inca",
+      "Zapotec"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_090",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In what year did the Apollo 11 Moon landing take place?",
+    "options": [
+      "1967",
+      "1969",
+      "1971",
+      "1972"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_091",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who was the Greek philosopher who tutored Alexander the Great?",
+    "options": [
+      "Socrates",
+      "Plato",
+      "Aristotle",
+      "Pythagoras"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_092",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which medieval pandemic killed millions across Europe in the 14th century?",
+    "options": [
+      "Spanish Flu",
+      "Black Death",
+      "Smallpox",
+      "Cholera"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_093",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which city was divided by a wall from 1961 to 1989?",
+    "options": [
+      "Vienna",
+      "Berlin",
+      "Prague",
+      "Warsaw"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_094",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who was the founder of modern Turkey?",
+    "options": [
+      "Ismet Inonu",
+      "Mustafa Kemal Ataturk",
+      "Abdulhamid II",
+      "Enver Pasha"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_095",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In what year did World War II end?",
+    "options": [
+      "1943",
+      "1944",
+      "1945",
+      "1946"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_096",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which ancient civilization built the ziggurats?",
+    "options": [
+      "Egyptians",
+      "Mesopotamians",
+      "Indus Valley",
+      "Persians"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_097",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who led the Indian independence movement through nonviolent civil disobedience?",
+    "options": [
+      "Jawaharlal Nehru",
+      "Mahatma Gandhi",
+      "Subhas Chandra Bose",
+      "B.R. Ambedkar"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_098",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which ship brought the Pilgrims to North America in 1620?",
+    "options": [
+      "Santa Maria",
+      "Mayflower",
+      "Endeavour",
+      "Speedwell"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_099",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In what year did the Roman Empire fall in the West?",
+    "options": [
+      "410 AD",
+      "455 AD",
+      "476 AD",
+      "500 AD"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_100",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who was the famous nurse known as 'The Lady with the Lamp'?",
+    "options": [
+      "Clara Barton",
+      "Florence Nightingale",
+      "Mary Seacole",
+      "Edith Cavell"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_101",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the chemical symbol for Tungsten?",
+    "options": [
+      "Tu",
+      "Tg",
+      "W",
+      "Tn"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_102",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which part of the cell is known as its 'powerhouse'?",
+    "options": [
+      "Nucleus",
+      "Ribosome",
+      "Mitochondrion",
+      "Golgi apparatus"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_103",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the approximate speed of light in a vacuum?",
+    "options": [
+      "150,000 km/s",
+      "300,000 km/s",
+      "450,000 km/s",
+      "600,000 km/s"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_104",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which planet has the most moons confirmed in our solar system (alongside Jupiter)?",
+    "options": [
+      "Mars",
+      "Saturn",
+      "Uranus",
+      "Neptune"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_105",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the SI unit of electrical resistance?",
+    "options": [
+      "Volt",
+      "Ampere",
+      "Ohm",
+      "Watt"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_106",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which blood type is known as the universal recipient?",
+    "options": [
+      "O-",
+      "A+",
+      "B-",
+      "AB+"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "med_107",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the hardest mineral on the Mohs scale?",
+    "options": [
+      "Corundum",
+      "Topaz",
+      "Diamond",
+      "Quartz"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_108",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which scientist formulated the three laws of motion?",
+    "options": [
+      "Albert Einstein",
+      "Isaac Newton",
+      "Johannes Kepler",
+      "Galileo Galilei"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_109",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the most abundant metal in Earth's crust?",
+    "options": [
+      "Iron",
+      "Copper",
+      "Aluminum",
+      "Magnesium"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_110",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which vitamin is essential for blood clotting?",
+    "options": [
+      "Vitamin A",
+      "Vitamin C",
+      "Vitamin D",
+      "Vitamin K"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "med_111",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the chemical formula for table salt?",
+    "options": [
+      "KCl",
+      "NaCl",
+      "CaCO3",
+      "NaHCO3"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_112",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which planet rotates on its side relative to its orbit?",
+    "options": [
+      "Neptune",
+      "Uranus",
+      "Venus",
+      "Mercury"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_113",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the largest bone in the human body?",
+    "options": [
+      "Tibia",
+      "Humerus",
+      "Femur",
+      "Pelvis"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_114",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which gas is primarily responsible for the greenhouse effect on Earth?",
+    "options": [
+      "Oxygen",
+      "Nitrogen",
+      "Carbon Dioxide",
+      "Argon"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_115",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the atomic number of carbon?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "12"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_116",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which branch of biology studies fungi?",
+    "options": [
+      "Botany",
+      "Zoology",
+      "Mycology",
+      "Virology"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_117",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What type of star is our Sun?",
+    "options": [
+      "Red Dwarf",
+      "Yellow Dwarf (G-type)",
+      "Blue Giant",
+      "White Dwarf"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_118",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which scientist proposed the theory of evolution by natural selection?",
+    "options": [
+      "Gregor Mendel",
+      "Charles Darwin",
+      "Louis Pasteur",
+      "Alfred Wegener"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_119",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the chemical symbol for lead?",
+    "options": [
+      "Ld",
+      "Le",
+      "Pb",
+      "Pd"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_120",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "How many chambers does the human heart have?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_121",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which subatomic particle has a negative electric charge?",
+    "options": [
+      "Proton",
+      "Neutron",
+      "Electron",
+      "Positron"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_122",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the process by which a solid turns directly into a gas?",
+    "options": [
+      "Evaporation",
+      "Condensation",
+      "Sublimation",
+      "Deposition"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_123",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which element is liquid at room temperature besides mercury?",
+    "options": [
+      "Gallium",
+      "Bromine",
+      "Cesium",
+      "Iodine"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_124",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the name of the galaxy closest to the Milky Way?",
+    "options": [
+      "Triangulum",
+      "Andromeda",
+      "Whirlpool",
+      "Sombrero"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_125",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which organ filters waste from the blood to produce urine?",
+    "options": [
+      "Liver",
+      "Spleen",
+      "Kidneys",
+      "Pancreas"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_126",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the SI unit of force?",
+    "options": [
+      "Joule",
+      "Newton",
+      "Pascal",
+      "Watt"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_127",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which scientist is known as the father of modern genetics?",
+    "options": [
+      "Charles Darwin",
+      "Gregor Mendel",
+      "James Watson",
+      "Rosalind Franklin"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_128",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the chemical symbol for tin?",
+    "options": [
+      "Ti",
+      "Tn",
+      "Sn",
+      "Si"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_129",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which planet has the highest surface temperature in our solar system?",
+    "options": [
+      "Mercury",
+      "Venus",
+      "Mars",
+      "Jupiter"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_130",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the pH of pure water at 25°C?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_131",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which part of the human brain controls balance and coordination?",
+    "options": [
+      "Cerebrum",
+      "Cerebellum",
+      "Medulla",
+      "Hippocampus"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_132",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What does 'HTTP' stand for in web addresses?",
+    "options": [
+      "HyperText Transfer Protocol",
+      "HighText Transmission Process",
+      "HyperTransfer Text Program",
+      "Home Tool Transfer Protocol"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "med_133",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which element is the lightest in the periodic table?",
+    "options": [
+      "Helium",
+      "Hydrogen",
+      "Lithium",
+      "Beryllium"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_134",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the unit used to measure the intensity of sound?",
+    "options": [
+      "Hertz",
+      "Decibel",
+      "Volt",
+      "Watt"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_135",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which blood cells are responsible for fighting infections?",
+    "options": [
+      "Red blood cells",
+      "White blood cells",
+      "Platelets",
+      "Plasma"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_136",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the name of the force that keeps planets in orbit around the Sun?",
+    "options": [
+      "Magnetism",
+      "Friction",
+      "Gravity",
+      "Centrifugal force"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_137",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who invented the World Wide Web in 1989?",
+    "options": [
+      "Bill Gates",
+      "Steve Jobs",
+      "Tim Berners-Lee",
+      "Vint Cerf"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_138",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which noble gas is commonly used to fill bright glowing signs?",
+    "options": [
+      "Argon",
+      "Neon",
+      "Xenon",
+      "Krypton"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_139",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the average normal human body temperature in Celsius?",
+    "options": [
+      "35.5°C",
+      "36.0°C",
+      "37.0°C",
+      "38.0°C"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_140",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which layer of Earth's atmosphere contains the ozone layer?",
+    "options": [
+      "Troposphere",
+      "Stratosphere",
+      "Mesosphere",
+      "Thermosphere"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_141",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the chemical symbol for silver?",
+    "options": [
+      "Si",
+      "Sr",
+      "Ag",
+      "Au"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_142",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which scientist discovered radioactivity?",
+    "options": [
+      "Albert Einstein",
+      "Henri Becquerel",
+      "Niels Bohr",
+      "Max Planck"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_143",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the study of earthquakes called?",
+    "options": [
+      "Volcanology",
+      "Seismology",
+      "Meteorology",
+      "Geology"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_144",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which animal has the longest gestation period among land mammals?",
+    "options": [
+      "Giraffe",
+      "Rhinoceros",
+      "Elephant",
+      "Hippopotamus"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_145",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the programming language most commonly used for Android app development alongside Kotlin?",
+    "options": [
+      "Swift",
+      "Java",
+      "Ruby",
+      "PHP"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_146",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which bone protects the human brain?",
+    "options": [
+      "Sternum",
+      "Clavicle",
+      "Cranium (Skull)",
+      "Scapula"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_147",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the boiling point of liquid nitrogen at sea level?",
+    "options": [
+      "-78°C",
+      "-196°C",
+      "-273°C",
+      "-100°C"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_148",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which organelle contains a cell's genetic material (DNA)?",
+    "options": [
+      "Ribosome",
+      "Lysosome",
+      "Nucleus",
+      "Vacuole"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_149",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the SI unit of frequency?",
+    "options": [
+      "Watt",
+      "Hertz",
+      "Joule",
+      "Coulomb"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_150",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which metal has the highest electrical conductivity?",
+    "options": [
+      "Copper",
+      "Gold",
+      "Silver",
+      "Aluminum"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_151",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who wrote 'Crime and Punishment'?",
+    "options": [
+      "Leo Tolstoy",
+      "Fyodor Dostoevsky",
+      "Anton Chekhov",
+      "Nikolai Gogol"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_152",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which artist painted 'The Persistence of Memory' featuring melting clocks?",
+    "options": [
+      "Pablo Picasso",
+      "Salvador Dali",
+      "Rene Magritte",
+      "Joan Miro"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_153",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who composed the 'Moonlight Sonata'?",
+    "options": [
+      "Wolfgang Amadeus Mozart",
+      "Ludwig van Beethoven",
+      "Johann Sebastian Bach",
+      "Frederic Chopin"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_154",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which novel begins with the line 'Call me Ishmael'?",
+    "options": [
+      "The Old Man and the Sea",
+      "Moby-Dick",
+      "Treasure Island",
+      "20,000 Leagues Under the Sea"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_155",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who painted the ceiling of the Sistine Chapel?",
+    "options": [
+      "Raphael",
+      "Leonardo da Vinci",
+      "Michelangelo",
+      "Donatello"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_156",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who wrote 'Pride and Prejudice'?",
+    "options": [
+      "Emily Bronte",
+      "Charlotte Bronte",
+      "Jane Austen",
+      "Mary Shelley"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_157",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which Spanish painter co-founded the Cubist movement?",
+    "options": [
+      "Salvador Dali",
+      "Pablo Picasso",
+      "Francisco Goya",
+      "Diego Velazquez"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_158",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "How many symphonies did Ludwig van Beethoven complete?",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_159",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who wrote the epic poem 'The Divine Comedy'?",
+    "options": [
+      "Virgil",
+      "Dante Alighieri",
+      "Petrarch",
+      "Boccaccio"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_160",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which Norwegian artist painted 'The Scream'?",
+    "options": [
+      "Edvard Munch",
+      "Henrik Ibsen",
+      "Gustav Klimt",
+      "Paul Cezanne"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "med_161",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who is the author of '1984' and 'Animal Farm'?",
+    "options": [
+      "Aldous Huxley",
+      "George Orwell",
+      "Ray Bradbury",
+      "H.G. Wells"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_162",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which composer wrote 'The Four Seasons'?",
+    "options": [
+      "Johann Sebastian Bach",
+      "Antonio Vivaldi",
+      "George Frideric Handel",
+      "Joseph Haydn"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_163",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who wrote 'War and Peace'?",
+    "options": [
+      "Fyodor Dostoevsky",
+      "Leo Tolstoy",
+      "Ivan Turgenev",
+      "Maxim Gorky"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_164",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which Dutch master painted 'Girl with a Pearl Earring'?",
+    "options": [
+      "Rembrandt",
+      "Johannes Vermeer",
+      "Frans Hals",
+      "Jan Steen"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_165",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who wrote 'The Great Gatsby'?",
+    "options": [
+      "Ernest Hemingway",
+      "F. Scott Fitzgerald",
+      "John Steinbeck",
+      "William Faulkner"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_166",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which musical instrument is Yo-Yo Ma famous for playing?",
+    "options": [
+      "Violin",
+      "Cello",
+      "Piano",
+      "Clarinet"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_167",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who wrote 'Frankenstein'?",
+    "options": [
+      "Bram Stoker",
+      "Mary Shelley",
+      "Edgar Allan Poe",
+      "Nathaniel Hawthorne"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_168",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which French Impressionist painted 'Water Lilies'?",
+    "options": [
+      "Pierre-Auguste Renoir",
+      "Claude Monet",
+      "Edgar Degas",
+      "Paul Gauguin"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_169",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who composed the opera 'The Magic Flute'?",
+    "options": [
+      "Giuseppe Verdi",
+      "Wolfgang Amadeus Mozart",
+      "Richard Wagner",
+      "Giacomo Puccini"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_170",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who wrote 'Don Quixote'?",
+    "options": [
+      "Lope de Vega",
+      "Miguel de Cervantes",
+      "Gabriel Garcia Marquez",
+      "Jorge Luis Borges"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_171",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which Greek sculptor is credited with the statue of Zeus at Olympia?",
+    "options": [
+      "Praxiteles",
+      "Phidias",
+      "Myron",
+      "Polyclitus"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_172",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who wrote 'One Hundred Years of Solitude'?",
+    "options": [
+      "Pablo Neruda",
+      "Gabriel Garcia Marquez",
+      "Mario Vargas Llosa",
+      "Isabel Allende"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_173",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which Austrian artist painted 'The Kiss'?",
+    "options": [
+      "Egon Schiele",
+      "Gustav Klimt",
+      "Oskar Kokoschka",
+      "Wassily Kandinsky"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_174",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who wrote the detective novel 'Murder on the Orient Express'?",
+    "options": [
+      "Arthur Conan Doyle",
+      "Agatha Christie",
+      "Dorothy L. Sayers",
+      "Raymond Chandler"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_175",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which composer is known as the 'Waltz King'?",
+    "options": [
+      "Franz Schubert",
+      "Johann Strauss II",
+      "Johannes Brahms",
+      "Gustav Mahler"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_176",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who wrote 'The Count of Monte Cristo'?",
+    "options": [
+      "Victor Hugo",
+      "Alexandre Dumas",
+      "Jules Verne",
+      "Honore de Balzac"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_177",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which museum houses 'The Night Watch' by Rembrandt?",
+    "options": [
+      "Louvre",
+      "Rijksmuseum",
+      "Prado",
+      "Uffizi"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_178",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who wrote 'Brave New World'?",
+    "options": [
+      "George Orwell",
+      "Aldous Huxley",
+      "Kurt Vonnegut",
+      "Arthur C. Clarke"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_179",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which ballet by Tchaikovsky features the Sugar Plum Fairy?",
+    "options": [
+      "Swan Lake",
+      "The Nutcracker",
+      "Sleeping Beauty",
+      "Giselle"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_180",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who wrote 'The Old Man and the Sea'?",
+    "options": [
+      "John Steinbeck",
+      "Ernest Hemingway",
+      "Jack London",
+      "Mark Twain"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_181",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which Italian Renaissance painter created 'The Birth of Venus'?",
+    "options": [
+      "Titian",
+      "Sandro Botticelli",
+      "Caravaggio",
+      "Tintoretto"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_182",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who composed 'Bolero'?",
+    "options": [
+      "Claude Debussy",
+      "Maurice Ravel",
+      "Erik Satie",
+      "Camille Saint-Saens"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_183",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who wrote 'Les Miserables'?",
+    "options": [
+      "Alexandre Dumas",
+      "Victor Hugo",
+      "Emile Zola",
+      "Gustave Flaubert"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_184",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which poet wrote 'The Raven'?",
+    "options": [
+      "Walt Whitman",
+      "Edgar Allan Poe",
+      "Robert Frost",
+      "Emily Dickinson"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_185",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who sculpted 'The Thinker'?",
+    "options": [
+      "Antonio Canova",
+      "Auguste Rodin",
+      "Gian Lorenzo Bernini",
+      "Donatello"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_186",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which band released the album 'The Dark Side of the Moon'?",
+    "options": [
+      "Led Zeppelin",
+      "Pink Floyd",
+      "The Rolling Stones",
+      "Queen"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_187",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who wrote 'Dracula'?",
+    "options": [
+      "Mary Shelley",
+      "Bram Stoker",
+      "Oscar Wilde",
+      "Robert Louis Stevenson"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_188",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which Italian painter is known for his dramatic use of chiaroscuro (light and dark)?",
+    "options": [
+      "Botticelli",
+      "Caravaggio",
+      "Raphael",
+      "Giotto"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_189",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who wrote 'The Little Prince'?",
+    "options": [
+      "Jules Verne",
+      "Antoine de Saint-Exupery",
+      "Albert Camus",
+      "Jean-Paul Sartre"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_190",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which classical composer became deaf later in life?",
+    "options": [
+      "Mozart",
+      "Beethoven",
+      "Bach",
+      "Vivaldi"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_191",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who wrote 'To Kill a Mockingbird'?",
+    "options": [
+      "Harper Lee",
+      "Truman Capote",
+      "Toni Morrison",
+      "Maya Angelou"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "med_192",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which painting by Leonardo da Vinci shows Jesus and his twelve apostles?",
+    "options": [
+      "Mona Lisa",
+      "The Last Supper",
+      "Virgin of the Rocks",
+      "Salvator Mundi"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_193",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who wrote 'The Metamorphosis'?",
+    "options": [
+      "Hermann Hesse",
+      "Franz Kafka",
+      "Thomas Mann",
+      "Stefan Zweig"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_194",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which Russian composer wrote 'The Rite of Spring'?",
+    "options": [
+      "Tchaikovsky",
+      "Igor Stravinsky",
+      "Sergei Rachmaninoff",
+      "Dmitri Shostakovich"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_195",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who wrote 'The Three Musketeers'?",
+    "options": [
+      "Victor Hugo",
+      "Alexandre Dumas",
+      "Jules Verne",
+      "Gustave Flaubert"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_196",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which artist is famous for painting Campbell's Soup Cans?",
+    "options": [
+      "Roy Lichtenstein",
+      "Andy Warhol",
+      "Jackson Pollock",
+      "Keith Haring"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_197",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who wrote 'Madonna in a Fur Coat' (Kürk Mantolu Madonna)?",
+    "options": [
+      "Orhan Pamuk",
+      "Sabahattin Ali",
+      "Yasar Kemal",
+      "Resat Nuri Guntekin"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_198",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which Shakespeare play features the character Iago?",
+    "options": [
+      "Hamlet",
+      "Macbeth",
+      "Othello",
+      "King Lear"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_199",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who composed 'Clair de Lune'?",
+    "options": [
+      "Maurice Ravel",
+      "Claude Debussy",
+      "Frederic Chopin",
+      "Franz Liszt"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_200",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who wrote 'The Brothers Karamazov'?",
+    "options": [
+      "Leo Tolstoy",
+      "Fyodor Dostoevsky",
+      "Ivan Turgenev",
+      "Nikolai Gogol"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_201",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which country won the first FIFA World Cup in 1930?",
+    "options": [
+      "Brazil",
+      "Argentina",
+      "Uruguay",
+      "Italy"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_202",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "How many Grand Slam tennis tournaments are held each year?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_203",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In basketball, how many points is a shot made from beyond the arc worth?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_204",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which athlete has won the most Olympic gold medals of all time?",
+    "options": [
+      "Usain Bolt",
+      "Michael Phelps",
+      "Carl Lewis",
+      "Larisa Latynina"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_205",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In chess, which piece can move in an 'L' shape?",
+    "options": [
+      "Bishop",
+      "Rook",
+      "Knight",
+      "Queen"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_206",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which city hosted the 2024 Summer Olympics?",
+    "options": [
+      "Tokyo",
+      "Los Angeles",
+      "Paris",
+      "London"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_207",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "How long is a standard marathon in kilometers?",
+    "options": [
+      "40.195 km",
+      "42.195 km",
+      "44.195 km",
+      "45.000 km"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_208",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which country has won the most FIFA World Cup titles?",
+    "options": [
+      "Germany",
+      "Italy",
+      "Brazil",
+      "Argentina"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_209",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In which sport is the term 'birdie' used?",
+    "options": [
+      "Badminton",
+      "Golf",
+      "Tennis",
+      "Cricket"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_210",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who holds the men's 100m sprint world record (9.58s)?",
+    "options": [
+      "Tyson Gay",
+      "Yohan Blake",
+      "Usain Bolt",
+      "Carl Lewis"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_211",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "How many players are on a standard rugby union team on the field?",
+    "options": [
+      "11",
+      "13",
+      "15",
+      "16"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_212",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which football club has won the most UEFA Champions League titles?",
+    "options": [
+      "AC Milan",
+      "Bayern Munich",
+      "Real Madrid",
+      "Liverpool"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_213",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In volleyball, how many points are normally needed to win a set (sets 1-4)?",
+    "options": [
+      "21",
+      "25",
+      "30",
+      "15"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_214",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which Grand Slam tournament is played on clay courts?",
+    "options": [
+      "Wimbledon",
+      "US Open",
+      "French Open (Roland Garros)",
+      "Australian Open"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_215",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the maximum break possible in a standard game of snooker?",
+    "options": [
+      "127",
+      "147",
+      "155",
+      "180"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_216",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which country hosted the 2022 FIFA World Cup?",
+    "options": [
+      "UAE",
+      "Qatar",
+      "Saudi Arabia",
+      "Russia"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_217",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In baseball, how many innings are in a standard regulation game?",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_218",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who was the first footballer to win five Ballon d'Or awards?",
+    "options": [
+      "Cristiano Ronaldo",
+      "Lionel Messi",
+      "Michel Platini",
+      "Johan Cruyff"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_219",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which sport is featured in the Tour de France?",
+    "options": [
+      "Running",
+      "Cycling",
+      "Rowing",
+      "Swimming"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_220",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In chess, what is the only piece that cannot move backward?",
+    "options": [
+      "King",
+      "Pawn",
+      "Knight",
+      "Rook"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_221",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which NBA team did Michael Jordan win six championships with?",
+    "options": [
+      "Los Angeles Lakers",
+      "Boston Celtics",
+      "Chicago Bulls",
+      "Miami Heat"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_222",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the diameter of a standard basketball hoop in inches?",
+    "options": [
+      "16",
+      "18",
+      "20",
+      "22"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_223",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which country invented table tennis (ping pong)?",
+    "options": [
+      "China",
+      "Japan",
+      "England",
+      "Germany"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_224",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "How many squares are on a standard chessboard?",
+    "options": [
+      "48",
+      "56",
+      "64",
+      "72"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_225",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In Formula 1, what color flag indicates the end of a race?",
+    "options": [
+      "Red",
+      "Yellow",
+      "Checkered (black & white)",
+      "Green"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_226",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which Turkish women's volleyball team won the 2023 CEV EuroVolley?",
+    "options": [
+      "Brazil",
+      "Italy",
+      "Turkey",
+      "Serbia"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_227",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In boxing, how many minutes does a standard professional round last?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_228",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which tennis player has won the most men's singles Grand Slam titles (as of 2024)?",
+    "options": [
+      "Roger Federer",
+      "Rafael Nadal",
+      "Novak Djokovic",
+      "Pete Sampras"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_229",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In soccer, what is it called when a player scores three goals in a single match?",
+    "options": [
+      "Double",
+      "Hat-trick",
+      "Clean sheet",
+      "Brace"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_230",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which city hosted the 2020 Summer Olympics (held in 2021)?",
+    "options": [
+      "Rio de Janeiro",
+      "Tokyo",
+      "London",
+      "Beijing"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_231",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the governing body of world football?",
+    "options": [
+      "UEFA",
+      "FIFA",
+      "IOC",
+      "FIBA"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_232",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In golf, what is a score of one stroke under par called?",
+    "options": [
+      "Eagle",
+      "Birdie",
+      "Bogey",
+      "Albatross"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_233",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which country is famous for the 'Haka' war dance performed before rugby matches?",
+    "options": [
+      "Australia",
+      "Fiji",
+      "New Zealand",
+      "Samoa"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_234",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "How many periods are in a standard ice hockey game?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_235",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which swimmer was nicknamed 'The Baltimore Bullet'?",
+    "options": [
+      "Ian Thorpe",
+      "Michael Phelps",
+      "Ryan Lochte",
+      "Caeleb Dressel"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_236",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In bowling, what is it called when you knock down all ten pins on the first roll?",
+    "options": [
+      "Spare",
+      "Strike",
+      "Split",
+      "Turkey"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_237",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which Formula 1 driver has won the most World Championships (tied with Lewis Hamilton at 7)?",
+    "options": [
+      "Ayrton Senna",
+      "Alain Prost",
+      "Michael Schumacher",
+      "Sebastian Vettel"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_238",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In athletics, what is the 'decathlon' composed of?",
+    "options": [
+      "5 events",
+      "7 events",
+      "10 events",
+      "12 events"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_239",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which country has won the most Olympic medals in women's volleyball historically?",
+    "options": [
+      "China",
+      "Soviet Union / Russia",
+      "Brazil",
+      "USA"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_240",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In darts, what is the highest score possible with a single dart?",
+    "options": [
+      "50",
+      "60",
+      "100",
+      "20"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_241",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which sport uses the terms 'love', 'deuce', and 'advantage'?",
+    "options": [
+      "Badminton",
+      "Tennis",
+      "Squash",
+      "Table Tennis"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_242",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the nationality of football star Cristiano Ronaldo?",
+    "options": [
+      "Spain",
+      "Brazil",
+      "Portugal",
+      "Argentina"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_243",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In archery, what color is the bullseye (10-point ring) on a standard target?",
+    "options": [
+      "Red",
+      "Yellow (Gold)",
+      "Blue",
+      "Black"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_244",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which country won the 2022 FIBA EuroBasket?",
+    "options": [
+      "France",
+      "Spain",
+      "Germany",
+      "Slovenia"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_245",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In football, how many yellow cards result in a red card?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_246",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which sport is played with stones and brooms on ice?",
+    "options": [
+      "Bobsleigh",
+      "Curling",
+      "Luge",
+      "Skeleton"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_247",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who is the all-time top scorer in UEFA Champions League history?",
+    "options": [
+      "Lionel Messi",
+      "Cristiano Ronaldo",
+      "Robert Lewandowski",
+      "Karim Benzema"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_248",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In cricket, how many players are on each team on the field?",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_249",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which Olympic sport combines cross-country skiing and rifle shooting?",
+    "options": [
+      "Nordic combined",
+      "Biathlon",
+      "Triathlon",
+      "Pentathlon"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_250",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In American football, how many points is a touchdown worth?",
+    "options": [
+      "3",
+      "6",
+      "7",
+      "2"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_251",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which Greek god is the ruler of the sea?",
+    "options": [
+      "Zeus",
+      "Hades",
+      "Poseidon",
+      "Apollo"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_252",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who directed the 1993 film 'Schindler's List'?",
+    "options": [
+      "Martin Scorsese",
+      "Steven Spielberg",
+      "Francis Ford Coppola",
+      "Ridley Scott"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_253",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the main ingredient in traditional Japanese miso soup?",
+    "options": [
+      "Tofu",
+      "Fermented soybean paste",
+      "Seaweed",
+      "Rice"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_254",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In Norse mythology, what is the name of Thor's hammer?",
+    "options": [
+      "Gungnir",
+      "Mjolnir",
+      "Stormbreaker",
+      "Gram"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_255",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which film won the Academy Award for Best Picture in 2020 (first non-English winner)?",
+    "options": [
+      "1917",
+      "Joker",
+      "Parasite",
+      "Roma"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_256",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the currency of South Korea?",
+    "options": [
+      "Yen",
+      "Yuan",
+      "Won",
+      "Baht"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_257",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which Roman goddess is equivalent to the Greek goddess Aphrodite?",
+    "options": [
+      "Juno",
+      "Minerva",
+      "Venus",
+      "Diana"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_258",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who directed 'The Godfather' trilogy?",
+    "options": [
+      "Steven Spielberg",
+      "Martin Scorsese",
+      "Francis Ford Coppola",
+      "Brian De Palma"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_259",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which country is the origin of the dish 'Paella'?",
+    "options": [
+      "Italy",
+      "Portugal",
+      "Spain",
+      "Mexico"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_260",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In Greek mythology, who flew too close to the sun with wax wings?",
+    "options": [
+      "Perseus",
+      "Icarus",
+      "Theseus",
+      "Orpheus"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_261",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which spice is the most expensive by weight in the world?",
+    "options": [
+      "Vanilla",
+      "Cardamom",
+      "Saffron",
+      "Cinnamon"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_262",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the name of the famous film festival held annually on the French Riviera?",
+    "options": [
+      "Venice",
+      "Berlin",
+      "Cannes",
+      "Sundance"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_263",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who played Maximus in the 2000 film 'Gladiator'?",
+    "options": [
+      "Brad Pitt",
+      "Russell Crowe",
+      "Joaquin Phoenix",
+      "Mel Gibson"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_264",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which country invented the croissant?",
+    "options": [
+      "France",
+      "Austria",
+      "Belgium",
+      "Switzerland"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_265",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In Egyptian mythology, which god has the head of a jackal?",
+    "options": [
+      "Horus",
+      "Ra",
+      "Anubis",
+      "Osiris"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_266",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which currency is used in Switzerland?",
+    "options": [
+      "Euro",
+      "Swiss Franc",
+      "Mark",
+      "Krona"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_267",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who directed 'Pulp Fiction'?",
+    "options": [
+      "Guy Ritchie",
+      "Quentin Tarantino",
+      "Christopher Nolan",
+      "David Fincher"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_268",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the primary ingredient in traditional hummus?",
+    "options": [
+      "Lentils",
+      "Chickpeas",
+      "Black beans",
+      "Fava beans"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_269",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In Greek mythology, what is the three-headed dog that guards the Underworld?",
+    "options": [
+      "Chimera",
+      "Cerberus",
+      "Hydra",
+      "Minotaur"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_270",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which coffee drink is made with espresso and steamed milk foam?",
+    "options": [
+      "Americano",
+      "Cappuccino",
+      "Ristretto",
+      "Cold Brew"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_271",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who composed the famous film score for 'The Good, the Bad and the Ugly'?",
+    "options": [
+      "John Williams",
+      "Hans Zimmer",
+      "Ennio Morricone",
+      "Howard Shore"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_272",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the traditional Turkish yogurt drink called?",
+    "options": [
+      "Kefir",
+      "Ayran",
+      "Salgam",
+      "Boza"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_273",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In Roman mythology, who is the god of war?",
+    "options": [
+      "Apollo",
+      "Mars",
+      "Mercury",
+      "Vulcan"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_274",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which airline is the national flag carrier of Germany?",
+    "options": [
+      "KLM",
+      "Lufthansa",
+      "Air France",
+      "Iberia"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_275",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who directed 'Inception' and 'Oppenheimer'?",
+    "options": [
+      "Denis Villeneuve",
+      "Christopher Nolan",
+      "James Cameron",
+      "Ridley Scott"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_276",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which country is known for the dish 'Pho'?",
+    "options": [
+      "Thailand",
+      "Vietnam",
+      "China",
+      "Korea"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_277",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In Greek mythology, who was the winged horse?",
+    "options": [
+      "Griffin",
+      "Pegasus",
+      "Centaur",
+      "Phoenix"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_278",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the name of the Oscar statuette's official title?",
+    "options": [
+      "Golden Actor",
+      "Academy Award of Merit",
+      "Hollywood Trophy",
+      "Silver Screen Star"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_279",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which tea is famous for being flavored with bergamot oil?",
+    "options": [
+      "Oolong",
+      "Earl Grey",
+      "Matcha",
+      "Chamomile"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_280",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which city is famous for the Bolshoi Theatre?",
+    "options": [
+      "Saint Petersburg",
+      "Moscow",
+      "Vienna",
+      "Milan"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_281",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In Norse mythology, what is the hall where slain warriors go?",
+    "options": [
+      "Asgard",
+      "Valhalla",
+      "Midgard",
+      "Helheim"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_282",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which cheese is traditionally used in Greek salad?",
+    "options": [
+      "Mozzarella",
+      "Feta",
+      "Cheddar",
+      "Brie"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_283",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who directed '2001: A Space Odyssey'?",
+    "options": [
+      "George Lucas",
+      "Stanley Kubrick",
+      "Steven Spielberg",
+      "Ridley Scott"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_284",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the currency of Poland?",
+    "options": [
+      "Euro",
+      "Zloty",
+      "Forint",
+      "Koruna"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_285",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In Greek mythology, who had snakes for hair and turned people to stone?",
+    "options": [
+      "Medusa",
+      "Circe",
+      "Scylla",
+      "Athena"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "med_286",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which country is the largest producer of coffee in the world?",
+    "options": [
+      "Colombia",
+      "Ethiopia",
+      "Brazil",
+      "Vietnam"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_287",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What does the 'IMF' stand for in global economics?",
+    "options": [
+      "International Money Fund",
+      "International Monetary Fund",
+      "Internal Market Federation",
+      "Industrial Monetary Forum"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_288",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who directed the 1981 adventure film 'Raiders of the Lost Ark'?",
+    "options": [
+      "George Lucas",
+      "Steven Spielberg",
+      "James Cameron",
+      "Robert Zemeckis"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_289",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the main ingredient in chocolate?",
+    "options": [
+      "Coffee beans",
+      "Cacao beans",
+      "Vanilla pods",
+      "Carob"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_290",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In Greek mythology, who was the king of the gods?",
+    "options": [
+      "Poseidon",
+      "Hades",
+      "Zeus",
+      "Ares"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_291",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which currency is used in Sweden?",
+    "options": [
+      "Euro",
+      "Swedish Krona",
+      "Norwegian Krone",
+      "Pound"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_292",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who directed the classic 1957 film 'The Bridge on the River Kwai'?",
+    "options": [
+      "John Ford",
+      "David Lean",
+      "Billy Wilder",
+      "Alfred Hitchcock"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_293",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which Italian dessert is made with ladyfingers, espresso, and mascarpone?",
+    "options": [
+      "Panna Cotta",
+      "Tiramisu",
+      "Cannoli",
+      "Gelato"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_294",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the NATO headquarters city?",
+    "options": [
+      "Paris",
+      "Brussels",
+      "Geneva",
+      "Vienna"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_295",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In Roman mythology, which month is named after the two-faced god of beginnings?",
+    "options": [
+      "March",
+      "January",
+      "June",
+      "July"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_296",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which country is famous for the traditional dish 'Goulash'?",
+    "options": [
+      "Poland",
+      "Hungary",
+      "Austria",
+      "Czech Republic"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_297",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Who composed the soundtrack for 'Schindler's List' and 'Indiana Jones'?",
+    "options": [
+      "Hans Zimmer",
+      "John Williams",
+      "Ennio Morricone",
+      "Jerry Goldsmith"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_298",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "Which nut is used to make traditional marzipan?",
+    "options": [
+      "Hazelnut",
+      "Walnut",
+      "Almond",
+      "Pistachio"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "med_299",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "In Greek mythology, what is the labyrinth creature that is half man, half bull?",
+    "options": [
+      "Centaur",
+      "Minotaur",
+      "Satyr",
+      "Cyclops"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "med_300",
+    "tier": 2,
+    "durationSec": 40,
+    "layerIndex": 4,
+    "layerName": "Layers 4-6 (Medium)",
+    "question": "What is the currency of India?",
+    "options": [
+      "Riyal",
+      "Rupee",
+      "Ringgit",
+      "Rupiah"
+    ],
+    "correctIndex": 1
+  }
+]
