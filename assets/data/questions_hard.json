@@ -1,0 +1,4502 @@
+[
+  {
+    "id": "hard_001",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which treaty ended the War of the Spanish Succession in 1713?",
+    "options": [
+      "Treaty of Westphalia",
+      "Treaty of Utrecht",
+      "Treaty of Tordesillas",
+      "Treaty of Amiens"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_002",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which Byzantine Emperor codified Roman law in the Corpus Juris Civilis?",
+    "options": [
+      "Constantine I",
+      "Justinian I",
+      "Heraclius",
+      "Basil II"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_003",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "In which year did the Meiji Restoration begin in Japan?",
+    "options": [
+      "1853",
+      "1868",
+      "1877",
+      "1894"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_004",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who commanded the Carthaginian army at the Battle of Cannae in 216 BCE?",
+    "options": [
+      "Hamilcar Barca",
+      "Hasdrubal",
+      "Hannibal Barca",
+      "Scipio Africanus"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_005",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which medieval empire built the stone city of Great Zimbabwe?",
+    "options": [
+      "Mali Empire",
+      "Shona Kingdom",
+      "Aksumite Empire",
+      "Songhai Empire"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_006",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which 1919 treaty formally ended the state of war between Germany and the Allied Powers?",
+    "options": [
+      "Treaty of Saint-Germain",
+      "Treaty of Trianon",
+      "Treaty of Versailles",
+      "Treaty of Sèvres"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_007",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which treaty ended the Thirty Years' War in 1648?",
+    "options": [
+      "Treaty of Utrecht",
+      "Peace of Westphalia",
+      "Treaty of Ryswick",
+      "Treaty of Nijmegen"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_008",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who was the first Emperor of the Maurya Dynasty in ancient India?",
+    "options": [
+      "Ashoka",
+      "Chandragupta Maurya",
+      "Bindusara",
+      "Samudragupta"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_009",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which ancient city served as the capital of the Kingdom of Lydia?",
+    "options": [
+      "Ephesus",
+      "Pergamon",
+      "Sardis",
+      "Miletus"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_010",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What was the name of the secret treaty in 1916 dividing the Ottoman Middle East between Britain and France?",
+    "options": [
+      "Balfour Declaration",
+      "Sykes-Picot Agreement",
+      "Treaty of Sèvres",
+      "San Remo Resolution"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_011",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which Roman general defeated Cleopatra and Mark Antony at the Battle of Actium in 31 BCE?",
+    "options": [
+      "Pompey",
+      "Julius Caesar",
+      "Octavian (Augustus)",
+      "Tiberius"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_012",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "In what year did the Fall of Constantinople to the Ottoman Empire occur?",
+    "options": [
+      "1435",
+      "1453",
+      "1478",
+      "1492"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_013",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which dynasty ruled China during the construction of the Forbidden City in Beijing?",
+    "options": [
+      "Yuan",
+      "Ming",
+      "Qing",
+      "Tang"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_014",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who led the Bolshevik Revolution in Russia in October 1917?",
+    "options": [
+      "Joseph Stalin",
+      "Vladimir Lenin",
+      "Leon Trotsky",
+      "Alexander Kerensky"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_015",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which African empire reached its peak under Mansa Musa in the 14th century?",
+    "options": [
+      "Ghana Empire",
+      "Mali Empire",
+      "Songhai Empire",
+      "Kanem-Bornu"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_016",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What was the name of the naval battle in 1571 where the Holy League defeated the Ottoman fleet?",
+    "options": [
+      "Battle of Preveza",
+      "Battle of Lepanto",
+      "Battle of Djerba",
+      "Battle of Navarino"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_017",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which treaty ended the Russo-Japanese War in 1905?",
+    "options": [
+      "Treaty of Shimonoseki",
+      "Treaty of Portsmouth",
+      "Treaty of San Stefano",
+      "Treaty of Nanking"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_018",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who was the last Inca emperor captured and executed by Francisco Pizarro?",
+    "options": [
+      "Huayna Capac",
+      "Atahualpa",
+      "Huascar",
+      "Manco Inca"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_019",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which ancient Persian king founded the Achaemenid Empire?",
+    "options": [
+      "Darius I",
+      "Xerxes I",
+      "Cyrus the Great",
+      "Cambyses II"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_020",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "In which year was the Peace of Augsburg signed in the Holy Roman Empire?",
+    "options": [
+      "1521",
+      "1555",
+      "1598",
+      "1618"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_021",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which Egyptian Pharaoh signed the world's earliest known peace treaty with the Hittites after Kadesh?",
+    "options": [
+      "Tutankhamun",
+      "Akhenaten",
+      "Ramesses II",
+      "Thutmose III"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_022",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who was the medieval traveler from Morocco who authored the 'Rihla'?",
+    "options": [
+      "Ibn Khaldun",
+      "Ibn Battuta",
+      "Al-Biruni",
+      "Zheng He"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_023",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which battle in 1066 led to the Norman conquest of England?",
+    "options": [
+      "Battle of Stamford Bridge",
+      "Battle of Hastings",
+      "Battle of Agincourt",
+      "Battle of Bosworth"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_024",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which French king revoked the Edict of Nantes in 1685?",
+    "options": [
+      "Louis XIII",
+      "Louis XIV",
+      "Louis XV",
+      "Francis I"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_025",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What was the primary language of administration in the Mughal Empire?",
+    "options": [
+      "Arabic",
+      "Persian",
+      "Sanskrit",
+      "Urdu"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_026",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which empire's capital was Tenochtitlan?",
+    "options": [
+      "Maya",
+      "Inca",
+      "Aztec",
+      "Olmec"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_027",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who was the first female ruler to hold the title of Pharaoh with full royal regalia?",
+    "options": [
+      "Nefertiti",
+      "Hatshepsut",
+      "Cleopatra VII",
+      "Sobekneferu"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_028",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which treaty ended the Crimean War in 1856?",
+    "options": [
+      "Treaty of Berlin",
+      "Treaty of Paris",
+      "Treaty of Vienna",
+      "Treaty of Adrianople"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_029",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "In what year did the Congress of Vienna conclude after Napoleon's defeat?",
+    "options": [
+      "1812",
+      "1815",
+      "1820",
+      "1830"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_030",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which Byzantine general reconquered much of Italy and North Africa for Justinian I?",
+    "options": [
+      "Narses",
+      "Belisarius",
+      "Aetius",
+      "Stilicho"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_031",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which ancient Greek city-state defeated Sparta at the Battle of Leuctra in 371 BCE?",
+    "options": [
+      "Athens",
+      "Corinth",
+      "Thebes",
+      "Argos"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_032",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who was the founder of the Timurid Empire in Central Asia?",
+    "options": [
+      "Genghis Khan",
+      "Tamerlane (Timur)",
+      "Babur",
+      "Ulugh Beg"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_033",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which event in 1204 resulted in the sacking of Constantinople by Western Crusaders?",
+    "options": [
+      "First Crusade",
+      "Third Crusade",
+      "Fourth Crusade",
+      "Children's Crusade"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_034",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which British Prime Minister announced the policy of 'appeasement' at the 1938 Munich Conference?",
+    "options": [
+      "Stanley Baldwin",
+      "Neville Chamberlain",
+      "Winston Churchill",
+      "Clement Attlee"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_035",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "In which year did the Treaty of Tordesillas divide the New World between Spain and Portugal?",
+    "options": [
+      "1492",
+      "1494",
+      "1500",
+      "1519"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_036",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who was the Polish astronomer who proposed the heliocentric model in 'De revolutionibus' (1543)?",
+    "options": [
+      "Tycho Brahe",
+      "Johannes Kepler",
+      "Nicolaus Copernicus",
+      "Galileo Galilei"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_037",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which battle in 1415 saw English longbowmen defeat a much larger French army?",
+    "options": [
+      "Crécy",
+      "Poitiers",
+      "Agincourt",
+      "Castillon"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_038",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which dynasty established the first unified imperial state in China in 221 BCE?",
+    "options": [
+      "Zhou",
+      "Qin",
+      "Han",
+      "Shang"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_039",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who was the last ruler of the Ptolemaic Kingdom of Egypt?",
+    "options": [
+      "Ptolemy XIII",
+      "Cleopatra VII",
+      "Berenice IV",
+      "Arsinoe IV"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_040",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which treaty formally ended the Ottoman Empire's involvement in World War I in 1920 (later replaced by Lausanne)?",
+    "options": [
+      "Treaty of Brest-Litovsk",
+      "Treaty of Sèvres",
+      "Treaty of Neuilly",
+      "Treaty of Trianon"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_041",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which English document of 1689 established the supremacy of Parliament over the Crown?",
+    "options": [
+      "Magna Carta",
+      "Petition of Right",
+      "Bill of Rights",
+      "Act of Settlement"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_042",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who was the leader of the Haitian Revolution who became Governor-General of Saint-Domingue?",
+    "options": [
+      "Jean-Jacques Dessalines",
+      "Toussaint Louverture",
+      "Henri Christophe",
+      "Alexandre Pétion"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_043",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "In which year did the Opium Wars conclude with the Treaty of Nanking?",
+    "options": [
+      "1839",
+      "1842",
+      "1856",
+      "1860"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_044",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which Mesopotamian king is credited with one of the earliest written law codes?",
+    "options": [
+      "Sargon of Akkad",
+      "Hammurabi",
+      "Nebuchadnezzar II",
+      "Ashurbanipal"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_045",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who was the leader of the 'Red Shirts' during the unification of Italy?",
+    "options": [
+      "Camillo Cavour",
+      "Giuseppe Garibaldi",
+      "Giuseppe Mazzini",
+      "Victor Emmanuel II"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_046",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which battle in 1805 ended Napoleon's plans to invade Great Britain?",
+    "options": [
+      "Austerlitz",
+      "Trafalgar",
+      "Jena",
+      "Wagram"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_047",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which medieval Islamic scholar wrote 'The Canon of Medicine'?",
+    "options": [
+      "Al-Razi",
+      "Avicenna (Ibn Sina)",
+      "Averroes",
+      "Al-Kindi"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_048",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "In what year did the Berlin Conference regulate European colonization of Africa?",
+    "options": [
+      "1878",
+      "1884–1885",
+      "1898",
+      "1904"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_049",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who was the Prussian statesman known as the 'Iron Chancellor'?",
+    "options": [
+      "Klemens von Metternich",
+      "Otto von Bismarck",
+      "Helmuth von Moltke",
+      "Wilhelm I"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_050",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which ancient wonder stood in the city of Halicarnassus (modern Bodrum, Turkey)?",
+    "options": [
+      "Temple of Artemis",
+      "Mausoleum at Halicarnassus",
+      "Colossus of Rhodes",
+      "Statue of Zeus"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_051",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the capital city of Bhutan?",
+    "options": [
+      "Paro",
+      "Punakha",
+      "Thimphu",
+      "Jakar"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_052",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which river flows through the capital city of Mongolia, Ulaanbaatar?",
+    "options": [
+      "Orkhon River",
+      "Selenga River",
+      "Tuul River",
+      "Kherlen River"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_053",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the name of the deepest point in the Atlantic Ocean?",
+    "options": [
+      "Romanche Trench",
+      "Milwaukee Deep",
+      "South Sandwich Trench",
+      "Cayman Trough"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_054",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which strait separates Tasmania from mainland Australia?",
+    "options": [
+      "Torres Strait",
+      "Bass Strait",
+      "Cook Strait",
+      "Sunda Strait"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_055",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the capital city of Eritrea?",
+    "options": [
+      "Massawa",
+      "Asmara",
+      "Djibouti City",
+      "Keren"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_056",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which country contains the largest number of natural lakes in the world?",
+    "options": [
+      "Russia",
+      "Finland",
+      "Canada",
+      "Sweden"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_057",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the only country in the world that has a non-rectangular national flag?",
+    "options": [
+      "Switzerland",
+      "Vatican City",
+      "Nepal",
+      "Bhutan"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_058",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Besides Liechtenstein, which other country in the world is doubly landlocked?",
+    "options": [
+      "Mongolia",
+      "Uzbekistan",
+      "Nepal",
+      "Laos"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_059",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the capital of Suriname?",
+    "options": [
+      "Georgetown",
+      "Cayenne",
+      "Paramaribo",
+      "Belmopan"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_060",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which desert is the oldest in the world, located along the coast of Namibia and Angola?",
+    "options": [
+      "Kalahari",
+      "Atacama",
+      "Namib",
+      "Taklamakan"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_061",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which river forms most of the border between Zambia and Zimbabwe?",
+    "options": [
+      "Limpopo",
+      "Zambezi",
+      "Okavango",
+      "Congo"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_062",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the highest mountain peak in Western Europe outside the Caucasus?",
+    "options": [
+      "Matterhorn",
+      "Mont Blanc",
+      "Monte Rosa",
+      "Dufourspitze"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_063",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which strait connects the Persian Gulf with the Gulf of Oman?",
+    "options": [
+      "Bab-el-Mandeb",
+      "Strait of Hormuz",
+      "Strait of Malacca",
+      "Kerch Strait"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_064",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the capital city of Turkmenistan?",
+    "options": [
+      "Ashgabat",
+      "Dushanbe",
+      "Tashkent",
+      "Bishkek"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "hard_065",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which island is the largest in the Mediterranean Sea?",
+    "options": [
+      "Sardinia",
+      "Sicily",
+      "Cyprus",
+      "Crete"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_066",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which country shares the longest land border with France?",
+    "options": [
+      "Spain",
+      "Belgium",
+      "Brazil",
+      "Germany"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_067",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the name of the narrow waterway separating the North and South Islands of New Zealand?",
+    "options": [
+      "Bass Strait",
+      "Cook Strait",
+      "Foveaux Strait",
+      "Torres Strait"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_068",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which African nation's capital is Lilongwe?",
+    "options": [
+      "Zambia",
+      "Malawi",
+      "Mozambique",
+      "Zimbabwe"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_069",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which sea separates the Arabian Peninsula from northeastern Africa?",
+    "options": [
+      "Arabian Sea",
+      "Red Sea",
+      "Mediterranean Sea",
+      "Caspian Sea"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_070",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the capital of Timor-Leste (East Timor)?",
+    "options": [
+      "Dili",
+      "Baucau",
+      "Kupang",
+      "Suai"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "hard_071",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which mountain range separates the European and Asian parts of Russia?",
+    "options": [
+      "Caucasus",
+      "Ural Mountains",
+      "Altai Mountains",
+      "Carpathians"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_072",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which country is home to the Atacama Desert, one of the driest non-polar places on Earth?",
+    "options": [
+      "Peru",
+      "Chile",
+      "Bolivia",
+      "Argentina"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_073",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the capital city of Tajikistan?",
+    "options": [
+      "Ashgabat",
+      "Dushanbe",
+      "Khujand",
+      "Astana"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_074",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which river flows into the Dead Sea?",
+    "options": [
+      "Euphrates",
+      "Jordan River",
+      "Tigris",
+      "Orontes"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_075",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which city is the administrative capital of Bolivia (alongside constitutional Sucre)?",
+    "options": [
+      "Santa Cruz",
+      "La Paz",
+      "Cochabamba",
+      "Oruro"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_076",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which country has the world's highest number of active volcanoes?",
+    "options": [
+      "Japan",
+      "Indonesia",
+      "Iceland",
+      "Chile"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_077",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the capital of Benin?",
+    "options": [
+      "Cotonou",
+      "Porto-Novo",
+      "Lomé",
+      "Niamey"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_078",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which strait separates Russia's Chukchi Peninsula from Alaska?",
+    "options": [
+      "Davis Strait",
+      "Bering Strait",
+      "Denmark Strait",
+      "Magellan Strait"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_079",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which lake in Tanzania and Kenya is known for its alkaline waters and flamingos?",
+    "options": [
+      "Lake Tanganyika",
+      "Lake Natron",
+      "Lake Malawi",
+      "Lake Turkana"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_080",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the capital of Gabon?",
+    "options": [
+      "Libreville",
+      "Yaoundé",
+      "Malabo",
+      "Brazzaville"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "hard_081",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which river passes through the most countries in the world?",
+    "options": [
+      "Nile",
+      "Danube",
+      "Amazon",
+      "Rhine"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_082",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which archipelago belongs to Ecuador and inspired Darwin's theory of evolution?",
+    "options": [
+      "Azores",
+      "Galápagos Islands",
+      "Canary Islands",
+      "Balearic Islands"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_083",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the capital of Kyrgyzstan?",
+    "options": [
+      "Astana",
+      "Bishkek",
+      "Osh",
+      "Tashkent"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_084",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which European country has the city of Dubrovnik on the Adriatic coast?",
+    "options": [
+      "Montenegro",
+      "Croatia",
+      "Slovenia",
+      "Albania"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_085",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the lowest point on land on Earth's surface?",
+    "options": [
+      "Death Valley",
+      "Dead Sea shoreline",
+      "Lake Assal",
+      "Qattara Depression"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_086",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which river is the longest in South America?",
+    "options": [
+      "Paraná",
+      "Orinoco",
+      "Amazon",
+      "São Francisco"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_087",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the capital of Palau?",
+    "options": [
+      "Koror",
+      "Ngerulmud",
+      "Majuro",
+      "Yaren"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_088",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which African country has two capitals: Yamoussoukro (political) and Abidjan (economic)?",
+    "options": [
+      "Ghana",
+      "Côte d'Ivoire",
+      "Senegal",
+      "Cameroon"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_089",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which strait lies between the Malay Peninsula and the Indonesian island of Sumatra?",
+    "options": [
+      "Sunda Strait",
+      "Strait of Malacca",
+      "Makassar Strait",
+      "Lombok Strait"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_090",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the capital of North Korea?",
+    "options": [
+      "Seoul",
+      "Pyongyang",
+      "Kaesong",
+      "Wonsan"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_091",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which lake is the deepest and oldest freshwater lake in the world?",
+    "options": [
+      "Lake Superior",
+      "Lake Baikal",
+      "Lake Tanganyika",
+      "Lake Vostok"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_092",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which country is home to the Okavango Delta?",
+    "options": [
+      "Namibia",
+      "Botswana",
+      "Zambia",
+      "Angola"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_093",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the capital of Liechtenstein?",
+    "options": [
+      "Bern",
+      "Vaduz",
+      "Zurich",
+      "Geneva"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_094",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which mountain is the highest peak in Africa?",
+    "options": [
+      "Mount Kenya",
+      "Mount Kilimanjaro",
+      "Mount Stanley",
+      "Ras Dashen"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_095",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which country is separated from Spain by the Strait of Gibraltar?",
+    "options": [
+      "Algeria",
+      "Morocco",
+      "Tunisia",
+      "Mauritania"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_096",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the capital of Brunei?",
+    "options": [
+      "Kuala Lumpur",
+      "Bandar Seri Begawan",
+      "Jakarta",
+      "Manila"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_097",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which river runs through the Grand Canyon in Arizona?",
+    "options": [
+      "Missouri",
+      "Rio Grande",
+      "Colorado River",
+      "Columbia"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_098",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which European capital is located on the Spree River?",
+    "options": [
+      "Hamburg",
+      "Munich",
+      "Berlin",
+      "Cologne"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_099",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the capital of Mauritania?",
+    "options": [
+      "Dakar",
+      "Nouakchott",
+      "Bamako",
+      "Niamey"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_100",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which country is known as the 'Land of the Thunder Dragon'?",
+    "options": [
+      "Nepal",
+      "Tibet",
+      "Bhutan",
+      "Laos"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_101",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the SI unit of magnetic flux?",
+    "options": [
+      "Tesla",
+      "Henry",
+      "Weber",
+      "Gauss"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_102",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which chemical element has the highest melting point of all pure metals?",
+    "options": [
+      "Titanium",
+      "Osmium",
+      "Tungsten",
+      "Tantalum"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_103",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the Chandrasekhar limit, above which a white dwarf collapses?",
+    "options": [
+      "1.44 solar masses",
+      "2.15 solar masses",
+      "3.00 solar masses",
+      "0.85 solar masses"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "hard_104",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which physicist formulated the exclusion principle for fermions?",
+    "options": [
+      "Werner Heisenberg",
+      "Erwin Schrödinger",
+      "Wolfgang Pauli",
+      "Paul Dirac"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_105",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which constellation contains the bright red supergiant star Betelgeuse?",
+    "options": [
+      "Scorpius",
+      "Orion",
+      "Cassiopeia",
+      "Taurus"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_106",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which metal is liquid at standard room temperature?",
+    "options": [
+      "Gallium",
+      "Cesium",
+      "Mercury",
+      "Bromine"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_107",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the approximate value of Avogadro's constant?",
+    "options": [
+      "6.022 × 10²³",
+      "3.141 × 10²²",
+      "9.806 × 10²³",
+      "1.602 × 10¹⁹"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "hard_108",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which subatomic particle mediates the electromagnetic force?",
+    "options": [
+      "Gluon",
+      "Photon",
+      "W Boson",
+      "Graviton"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_109",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the chemical symbol for Antimony?",
+    "options": [
+      "At",
+      "Am",
+      "Sb",
+      "An"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_110",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which phenomenon explains the bending of light around the edges of an obstacle?",
+    "options": [
+      "Refraction",
+      "Diffraction",
+      "Polarization",
+      "Dispersion"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_111",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the SI unit of electrical capacitance?",
+    "options": [
+      "Ohm",
+      "Farad",
+      "Henry",
+      "Coulomb"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_112",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which planet has the shortest day (fastest rotation) in our solar system?",
+    "options": [
+      "Mercury",
+      "Mars",
+      "Jupiter",
+      "Saturn"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_113",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the most electronegative element on the periodic table?",
+    "options": [
+      "Oxygen",
+      "Chlorine",
+      "Fluorine",
+      "Nitrogen"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_114",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which scientist discovered the neutron in 1932?",
+    "options": [
+      "Ernest Rutherford",
+      "James Chadwick",
+      "J.J. Thomson",
+      "Niels Bohr"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_115",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the name of Saturn's largest moon, which has a dense atmosphere?",
+    "options": [
+      "Europa",
+      "Enceladus",
+      "Titan",
+      "Ganymede"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_116",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which law states that the pressure of a gas is inversely proportional to its volume at constant temperature?",
+    "options": [
+      "Charles's Law",
+      "Boyle's Law",
+      "Gay-Lussac's Law",
+      "Avogadro's Law"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_117",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the SI unit of luminous intensity?",
+    "options": [
+      "Lumen",
+      "Lux",
+      "Candela",
+      "Watt"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_118",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which element has the atomic number 79?",
+    "options": [
+      "Silver",
+      "Platinum",
+      "Gold",
+      "Mercury"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_119",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the boundary around a black hole beyond which not even light can escape?",
+    "options": [
+      "Photon Sphere",
+      "Event Horizon",
+      "Ergosphere",
+      "Roche Limit"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_120",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which gas is used in the Haber-Bosch process along with hydrogen to synthesize ammonia?",
+    "options": [
+      "Oxygen",
+      "Nitrogen",
+      "Carbon Dioxide",
+      "Argon"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_121",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the chemical formula of sulfuric acid?",
+    "options": [
+      "HCl",
+      "HNO₃",
+      "H₂SO₄",
+      "H₃PO₄"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_122",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which scientist formulated the equations that unified electricity and magnetism?",
+    "options": [
+      "Michael Faraday",
+      "James Clerk Maxwell",
+      "André-Marie Ampère",
+      "Heinrich Hertz"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_123",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the closest star system to Earth after the Sun?",
+    "options": [
+      "Sirius",
+      "Alpha Centauri",
+      "Barnard's Star",
+      "Betelgeuse"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_124",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which alloy is primarily composed of copper and tin?",
+    "options": [
+      "Brass",
+      "Bronze",
+      "Pewter",
+      "Steel"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_125",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the SI unit of inductance?",
+    "options": [
+      "Farad",
+      "Weber",
+      "Henry",
+      "Tesla"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_126",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which element is named after the Greek word for 'lazy' or 'inactive'?",
+    "options": [
+      "Neon",
+      "Argon",
+      "Krypton",
+      "Xenon"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_127",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the name of the effect where the frequency of a wave changes for an observer moving relative to its source?",
+    "options": [
+      "Photoelectric Effect",
+      "Doppler Effect",
+      "Compton Effect",
+      "Hall Effect"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_128",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which moon of Jupiter is the most volcanically active body in the solar system?",
+    "options": [
+      "Europa",
+      "Callisto",
+      "Io",
+      "Ganymede"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_129",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the pH of a neutral aqueous solution at 25°C?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_130",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which particle is made up of two up quarks and one down quark?",
+    "options": [
+      "Neutron",
+      "Proton",
+      "Electron",
+      "Muon"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_131",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the chemical symbol for Molybdenum?",
+    "options": [
+      "Md",
+      "Mn",
+      "Mo",
+      "Mb"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_132",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which galaxy is the nearest major spiral galaxy to the Milky Way?",
+    "options": [
+      "Triangulum",
+      "Andromeda",
+      "Sombrero",
+      "Whirlpool"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_133",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the temperature at which Celsius and Fahrenheit scales are equal?",
+    "options": [
+      "-32°",
+      "-40°",
+      "0°",
+      "-273°"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_134",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which scientist introduced the concept of energy quanta in 1900?",
+    "options": [
+      "Albert Einstein",
+      "Max Planck",
+      "Niels Bohr",
+      "Louis de Broglie"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_135",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the hardest naturally occurring mineral on the Mohs scale?",
+    "options": [
+      "Corundum",
+      "Topaz",
+      "Diamond",
+      "Quartz"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_136",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which noble gas is radioactive and often accumulates in basements?",
+    "options": [
+      "Xenon",
+      "Radon",
+      "Krypton",
+      "Argon"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_137",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the SI unit of radioactive activity?",
+    "options": [
+      "Sievert",
+      "Gray",
+      "Becquerel",
+      "Roentgen"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_138",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which planet in our solar system rotates on its side with an axial tilt of about 98 degrees?",
+    "options": [
+      "Neptune",
+      "Uranus",
+      "Venus",
+      "Mars"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_139",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the process of splitting a heavy atomic nucleus into lighter nuclei?",
+    "options": [
+      "Fusion",
+      "Fission",
+      "Sublimation",
+      "Ionization"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_140",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which element has the symbol 'K' on the periodic table?",
+    "options": [
+      "Krypton",
+      "Potassium",
+      "Calcium",
+      "Cobalt"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_141",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the name of the belt of icy bodies beyond the orbit of Neptune?",
+    "options": [
+      "Asteroid Belt",
+      "Kuiper Belt",
+      "Van Allen Belt",
+      "Main Belt"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_142",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which thermodynamic law defines absolute zero as unattainable in a finite number of steps?",
+    "options": [
+      "Zeroth Law",
+      "First Law",
+      "Second Law",
+      "Third Law"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "hard_143",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which scientist discovered X-rays in 1895?",
+    "options": [
+      "Henri Becquerel",
+      "Wilhelm Röntgen",
+      "Marie Curie",
+      "Max von Laue"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_144",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the chemical symbol for Silver?",
+    "options": [
+      "Si",
+      "Sr",
+      "Ag",
+      "Au"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_145",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which type of electromagnetic radiation has the shortest wavelength?",
+    "options": [
+      "X-rays",
+      "Ultraviolet",
+      "Gamma rays",
+      "Infrared"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_146",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the approximate escape velocity from Earth's surface?",
+    "options": [
+      "7.9 km/s",
+      "11.2 km/s",
+      "16.5 km/s",
+      "25.0 km/s"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_147",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which compound gives diamonds their blue color when present as a trace impurity?",
+    "options": [
+      "Nitrogen",
+      "Boron",
+      "Iron",
+      "Aluminum"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_148",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the SI unit of pressure?",
+    "options": [
+      "Newton",
+      "Joule",
+      "Pascal",
+      "Bar"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_149",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which scientist developed the Schrödinger wave equation?",
+    "options": [
+      "Werner Heisenberg",
+      "Erwin Schrödinger",
+      "Paul Dirac",
+      "Niels Bohr"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_150",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the main component of natural gas?",
+    "options": [
+      "Ethane",
+      "Methane",
+      "Propane",
+      "Butane"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_151",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the smallest bone in the human body?",
+    "options": [
+      "Malleus",
+      "Incus",
+      "Stapes",
+      "Hyoid"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_152",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which vitamin is chemically known as cyanocobalamin?",
+    "options": [
+      "Vitamin B6",
+      "Vitamin B9",
+      "Vitamin B12",
+      "Vitamin K"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_153",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which organelle modifies, sorts, and packages proteins for secretion?",
+    "options": [
+      "Lysosome",
+      "Golgi apparatus",
+      "Peroxisome",
+      "Ribosome"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_154",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who discovered the double-helix structure of DNA alongside James Watson?",
+    "options": [
+      "Linus Pauling",
+      "Francis Crick",
+      "Maurice Wilkins",
+      "Erwin Chargaff"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_155",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which enzyme breaks down starch into maltose in human saliva?",
+    "options": [
+      "Pepsin",
+      "Amylase",
+      "Lipase",
+      "Trypsin"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_156",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the longest nerve in the human body?",
+    "options": [
+      "Vagus nerve",
+      "Sciatic nerve",
+      "Optic nerve",
+      "Radial nerve"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_157",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which part of the human brain regulates circadian rhythms and secretes melatonin?",
+    "options": [
+      "Pituitary gland",
+      "Pineal gland",
+      "Amygdala",
+      "Hippocampus"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_158",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the powerhouse organelle responsible for ATP production via cellular respiration?",
+    "options": [
+      "Ribosome",
+      "Mitochondrion",
+      "Lysosome",
+      "Chloroplast"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_159",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which blood type is known as the universal red blood cell donor?",
+    "options": [
+      "AB+",
+      "O-",
+      "O+",
+      "A-"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_160",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which cranial nerve is responsible for the sense of smell?",
+    "options": [
+      "Optic (II)",
+      "Olfactory (I)",
+      "Trigeminal (V)",
+      "Vagus (X)"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_161",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the medical term for the collarbone?",
+    "options": [
+      "Scapula",
+      "Clavicle",
+      "Sternum",
+      "Humerus"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_162",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which hormone is produced by the beta cells of the pancreas to lower blood glucose?",
+    "options": [
+      "Glucagon",
+      "Insulin",
+      "Cortisol",
+      "Adrenaline"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_163",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "How many pairs of ribs does a typical adult human have?",
+    "options": [
+      "10",
+      "12",
+      "14",
+      "16"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_164",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which protein in red blood cells binds and transports oxygen?",
+    "options": [
+      "Albumin",
+      "Hemoglobin",
+      "Fibrinogen",
+      "Myosin"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_165",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the outer protective layer of the human brain called (outermost meninx)?",
+    "options": [
+      "Pia mater",
+      "Arachnoid mater",
+      "Dura mater",
+      "Cortex"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_166",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which scientist pioneered the vaccine for smallpox in 1796?",
+    "options": [
+      "Louis Pasteur",
+      "Edward Jenner",
+      "Robert Koch",
+      "Jonas Salk"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_167",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the scientific name for the kneecap?",
+    "options": [
+      "Tibia",
+      "Patella",
+      "Fibula",
+      "Femur"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_168",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which process divides a somatic cell into two genetically identical daughter cells?",
+    "options": [
+      "Meiosis",
+      "Mitosis",
+      "Binary fission",
+      "Cytokinesis"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_169",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which organ produces bile to help digest fats?",
+    "options": [
+      "Pancreas",
+      "Liver",
+      "Gallbladder",
+      "Spleen"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_170",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the functional filtering unit of the human kidney?",
+    "options": [
+      "Neuron",
+      "Nephron",
+      "Alveolus",
+      "Hepatocyte"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_171",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which deficiency causes the disease scurvy?",
+    "options": [
+      "Vitamin A",
+      "Vitamin C",
+      "Vitamin D",
+      "Iron"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_172",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "How many chromosomes are present in a typical human diploid somatic cell?",
+    "options": [
+      "23",
+      "46",
+      "48",
+      "92"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_173",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which part of the eye controls the amount of light entering the pupil?",
+    "options": [
+      "Cornea",
+      "Iris",
+      "Retina",
+      "Lens"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_174",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who discovered penicillin in 1928?",
+    "options": [
+      "Louis Pasteur",
+      "Alexander Fleming",
+      "Howard Florey",
+      "Robert Koch"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_175",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which muscle is the primary muscle used in human respiration?",
+    "options": [
+      "Intercostal",
+      "Diaphragm",
+      "Pectoralis",
+      "Trapezius"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_176",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the hardest substance in the human body?",
+    "options": [
+      "Bone",
+      "Tooth enamel",
+      "Cartilage",
+      "Dentin"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_177",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which neurotransmitter is primarily associated with the brain's reward pathway?",
+    "options": [
+      "Serotonin",
+      "Dopamine",
+      "GABA",
+      "Acetylcholine"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_178",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the liquid component of blood that makes up about 55% of its volume?",
+    "options": [
+      "Platelets",
+      "Plasma",
+      "Leukocytes",
+      "Serum"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_179",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which disease is caused by a deficiency of Vitamin D in children?",
+    "options": [
+      "Scurvy",
+      "Rickets",
+      "Beriberi",
+      "Pellagra"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_180",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which chamber of the human heart pumps oxygenated blood into the aorta?",
+    "options": [
+      "Right atrium",
+      "Left ventricle",
+      "Right ventricle",
+      "Left atrium"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_181",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the term for programmed cell death?",
+    "options": [
+      "Necrosis",
+      "Apoptosis",
+      "Autophagy",
+      "Osmosis"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_182",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which gland in the neck regulates metabolism via T3 and T4 hormones?",
+    "options": [
+      "Parathyroid",
+      "Thyroid",
+      "Adrenal",
+      "Thymus"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_183",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which scientist discovered the ABO blood group system in 1901?",
+    "options": [
+      "Karl Landsteiner",
+      "William Harvey",
+      "Gregor Mendel",
+      "Paul Ehrlich"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "hard_184",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the largest artery in the human body?",
+    "options": [
+      "Carotid artery",
+      "Aorta",
+      "Pulmonary artery",
+      "Femoral artery"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_185",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which cellular structure synthesizes proteins by translating mRNA?",
+    "options": [
+      "Golgi apparatus",
+      "Ribosome",
+      "Peroxisome",
+      "Centriole"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_186",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which type of white blood cell produces antibodies?",
+    "options": [
+      "Neutrophil",
+      "B lymphocyte",
+      "Basophil",
+      "Monocyte"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_187",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the name of the pigment that gives human skin and hair their color?",
+    "options": [
+      "Keratin",
+      "Melanin",
+      "Collagen",
+      "Elastin"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_188",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which bone is the only one in the human body not connected to any other bone?",
+    "options": [
+      "Stapes",
+      "Hyoid",
+      "Coccyx",
+      "Patella"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_189",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the medical term for high blood pressure?",
+    "options": [
+      "Hypotension",
+      "Hypertension",
+      "Tachycardia",
+      "Arrhythmia"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_190",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which vitamin is essential for blood clotting?",
+    "options": [
+      "Vitamin A",
+      "Vitamin C",
+      "Vitamin E",
+      "Vitamin K"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "hard_191",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which organelle contains hydrolytic enzymes for intracellular digestion?",
+    "options": [
+      "Ribosome",
+      "Lysosome",
+      "Mitochondrion",
+      "Nucleolus"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_192",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which scientist developed the first successful polio vaccine in the 1950s?",
+    "options": [
+      "Albert Sabin",
+      "Jonas Salk",
+      "Edward Jenner",
+      "Louis Pasteur"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_193",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the medical name for the voice box?",
+    "options": [
+      "Pharynx",
+      "Larynx",
+      "Trachea",
+      "Epiglottis"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_194",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which nitrogenous base is found in RNA instead of thymine?",
+    "options": [
+      "Cytosine",
+      "Uracil",
+      "Guanine",
+      "Adenine"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_195",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which organ stores and concentrates bile?",
+    "options": [
+      "Liver",
+      "Gallbladder",
+      "Pancreas",
+      "Duodenum"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_196",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the approximate normal resting heart rate for an adult human (beats per minute)?",
+    "options": [
+      "40–50",
+      "60–100",
+      "110–130",
+      "140–160"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_197",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which part of the brain is primarily responsible for forming new long-term memories?",
+    "options": [
+      "Cerebellum",
+      "Hippocampus",
+      "Thalamus",
+      "Pons"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_198",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the study of fungi called?",
+    "options": [
+      "Botany",
+      "Mycology",
+      "Bryology",
+      "Virology"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_199",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which element is at the center of the chlorophyll molecule?",
+    "options": [
+      "Iron",
+      "Magnesium",
+      "Copper",
+      "Zinc"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_200",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which type of bond joins amino acids together in a protein chain?",
+    "options": [
+      "Hydrogen bond",
+      "Peptide bond",
+      "Ionic bond",
+      "Glycosidic bond"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_201",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who wrote the 1922 modernist novel 'Ulysses'?",
+    "options": [
+      "Virginia Woolf",
+      "James Joyce",
+      "T.S. Eliot",
+      "Ezra Pound"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_202",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which composer wrote the opera 'The Magic Flute'?",
+    "options": [
+      "Ludwig van Beethoven",
+      "Wolfgang Amadeus Mozart",
+      "Franz Schubert",
+      "Richard Wagner"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_203",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who painted 'The Garden of Earthly Delights'?",
+    "options": [
+      "Pieter Bruegel the Elder",
+      "Hieronymus Bosch",
+      "Jan van Eyck",
+      "Albrecht Dürer"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_204",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "In which language was 'The Epic of Gilgamesh' originally written?",
+    "options": [
+      "Old Egyptian",
+      "Akkadian",
+      "Hittite",
+      "Sanskrit"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_205",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who authored 'One Hundred Years of Solitude'?",
+    "options": [
+      "Jorge Luis Borges",
+      "Mario Vargas Llosa",
+      "Gabriel García Márquez",
+      "Julio Cortázar"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_206",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which Russian composer wrote 'The Rite of Spring'?",
+    "options": [
+      "Sergei Prokofiev",
+      "Dmitri Shostakovich",
+      "Igor Stravinsky",
+      "Pyotr Ilyich Tchaikovsky"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "hard_207",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who wrote the epic poem 'The Divine Comedy'?",
+    "options": [
+      "Virgil",
+      "Dante Alighieri",
+      "Petrarch",
+      "Giovanni Boccaccio"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_208",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which Dutch master painted 'The Night Watch'?",
+    "options": [
+      "Johannes Vermeer",
+      "Rembrandt van Rijn",
+      "Frans Hals",
+      "Jan Steen"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_209",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who wrote 'The Brothers Karamazov'?",
+    "options": [
+      "Leo Tolstoy",
+      "Fyodor Dostoevsky",
+      "Ivan Turgenev",
+      "Nikolai Gogol"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_210",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which philosopher wrote 'Critique of Pure Reason' (1781)?",
+    "options": [
+      "Georg Wilhelm Friedrich Hegel",
+      "Immanuel Kant",
+      "Arthur Schopenhauer",
+      "Friedrich Nietzsche"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_211",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who painted 'Guernica' (1937) depicting the bombing of a Basque town?",
+    "options": [
+      "Salvador Dalí",
+      "Pablo Picasso",
+      "Joan Miró",
+      "Francisco Goya"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_212",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which architect designed the dome of Florence Cathedral (Duomo)?",
+    "options": [
+      "Michelangelo",
+      "Filippo Brunelleschi",
+      "Leon Battista Alberti",
+      "Donato Bramante"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_213",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who wrote 'In Search of Lost Time' (À la recherche du temps perdu)?",
+    "options": [
+      "Gustave Flaubert",
+      "Marcel Proust",
+      "Émile Zola",
+      "Honoré de Balzac"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_214",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which German philosopher wrote 'Thus Spoke Zarathustra'?",
+    "options": [
+      "Immanuel Kant",
+      "Friedrich Nietzsche",
+      "Martin Heidegger",
+      "Karl Marx"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_215",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who composed the 'Brandenburg Concertos'?",
+    "options": [
+      "George Frideric Handel",
+      "Johann Sebastian Bach",
+      "Antonio Vivaldi",
+      "Joseph Haydn"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_216",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which Austrian artist painted 'The Kiss' (1907–1908)?",
+    "options": [
+      "Egon Schiele",
+      "Gustav Klimt",
+      "Oskar Kokoschka",
+      "Wassily Kandinsky"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_217",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who wrote the tragic play 'Medea' in ancient Greece?",
+    "options": [
+      "Sophocles",
+      "Euripides",
+      "Aeschylus",
+      "Aristophanes"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_218",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which Italian Renaissance painter created 'The School of Athens' in the Vatican?",
+    "options": [
+      "Leonardo da Vinci",
+      "Raphael",
+      "Michelangelo",
+      "Titian"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_219",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who wrote the novel 'The Trial' (Der Prozess)?",
+    "options": [
+      "Hermann Hesse",
+      "Franz Kafka",
+      "Thomas Mann",
+      "Stefan Zweig"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_220",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which composer wrote the four-opera cycle 'Der Ring des Nibelungen'?",
+    "options": [
+      "Giuseppe Verdi",
+      "Richard Wagner",
+      "Giacomo Puccini",
+      "Johannes Brahms"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_221",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who painted 'The Raft of the Medusa'?",
+    "options": [
+      "Eugène Delacroix",
+      "Théodore Géricault",
+      "Jacques-Louis David",
+      "Jean-Auguste-Dominique Ingres"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_222",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which Japanese author wrote 'Norwegian Wood' and 'Kafka on the Shore'?",
+    "options": [
+      "Yukio Mishima",
+      "Haruki Murakami",
+      "Kenzaburō Ōe",
+      "Yasunari Kawabata"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_223",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who wrote 'The Wealth of Nations' (1776)?",
+    "options": [
+      "David Ricardo",
+      "Adam Smith",
+      "John Maynard Keynes",
+      "Thomas Malthus"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_224",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which French sculptor created 'The Thinker'?",
+    "options": [
+      "Antoine Bourdelle",
+      "Auguste Rodin",
+      "Camille Claudel",
+      "Constantin Brâncuși"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_225",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who wrote the epic poem 'Paradise Lost'?",
+    "options": [
+      "William Shakespeare",
+      "John Milton",
+      "Edmund Spenser",
+      "Alexander Pope"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_226",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which Baroque artist painted 'Las Meninas' (1656)?",
+    "options": [
+      "Francisco Goya",
+      "Diego Velázquez",
+      "El Greco",
+      "Bartolomé Esteban Murillo"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_227",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who composed the ballet 'Swan Lake'?",
+    "options": [
+      "Sergei Rachmaninoff",
+      "Pyotr Ilyich Tchaikovsky",
+      "Modest Mussorgsky",
+      "Nikolai Rimsky-Korsakov"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_228",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which Greek philosopher wrote 'The Republic'?",
+    "options": [
+      "Socrates",
+      "Plato",
+      "Aristotle",
+      "Epicurus"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_229",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who wrote the novel 'Crime and Punishment'?",
+    "options": [
+      "Leo Tolstoy",
+      "Fyodor Dostoevsky",
+      "Anton Chekhov",
+      "Maxim Gorky"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_230",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which architect designed the Sagrada Família in Barcelona?",
+    "options": [
+      "Santiago Calatrava",
+      "Antoni Gaudí",
+      "Le Corbusier",
+      "Frank Lloyd Wright"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_231",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who painted 'The Scream' (1893)?",
+    "options": [
+      "Vincent van Gogh",
+      "Edvard Munch",
+      "Paul Gauguin",
+      "Henri Matisse"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_232",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which author wrote 'Brave New World' (1932)?",
+    "options": [
+      "George Orwell",
+      "Aldous Huxley",
+      "Ray Bradbury",
+      "H.G. Wells"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_233",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who composed 'Boléro' (1928)?",
+    "options": [
+      "Claude Debussy",
+      "Maurice Ravel",
+      "Erik Satie",
+      "Camille Saint-Saëns"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_234",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which English author wrote 'Middlemarch'?",
+    "options": [
+      "Jane Austen",
+      "George Eliot",
+      "Emily Brontë",
+      "Virginia Woolf"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_235",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who painted 'The Birth of Venus'?",
+    "options": [
+      "Leonardo da Vinci",
+      "Sandro Botticelli",
+      "Fra Angelico",
+      "Caravaggio"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_236",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which French existentialist wrote 'The Stranger' (L'Étranger)?",
+    "options": [
+      "Jean-Paul Sartre",
+      "Albert Camus",
+      "Simone de Beauvoir",
+      "Samuel Beckett"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_237",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who composed the '9th Symphony' featuring the 'Ode to Joy'?",
+    "options": [
+      "Wolfgang Amadeus Mozart",
+      "Ludwig van Beethoven",
+      "Franz Schubert",
+      "Johannes Brahms"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_238",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which painter is considered a pioneer of abstract art with works like 'Composition VIII'?",
+    "options": [
+      "Piet Mondrian",
+      "Wassily Kandinsky",
+      "Kazimir Malevich",
+      "Paul Klee"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_239",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who wrote 'Madame Bovary'?",
+    "options": [
+      "Victor Hugo",
+      "Gustave Flaubert",
+      "Alexandre Dumas",
+      "Stendhal"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_240",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which ancient Roman architect wrote the treatise 'De architectura'?",
+    "options": [
+      "Pliny the Elder",
+      "Vitruvius",
+      "Apollodorus",
+      "Seneca"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_241",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who wrote the novella 'Chess Story' (Schachnovelle)?",
+    "options": [
+      "Hermann Hesse",
+      "Stefan Zweig",
+      "Arthur Schnitzler",
+      "Robert Musil"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_242",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which artist painted 'Impression, Sunrise', giving the Impressionist movement its name?",
+    "options": [
+      "Pierre-Auguste Renoir",
+      "Claude Monet",
+      "Édouard Manet",
+      "Edgar Degas"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_243",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who composed the 'Moonlight Sonata' (Piano Sonata No. 14)?",
+    "options": [
+      "Frédéric Chopin",
+      "Ludwig van Beethoven",
+      "Franz Liszt",
+      "Robert Schumann"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_244",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which Turkish author wrote 'Madonna in a Fur Coat' (Kürk Mantolu Madonna)?",
+    "options": [
+      "Orhan Pamuk",
+      "Sabahattin Ali",
+      "Yaşar Kemal",
+      "Ahmet Hamdi Tanpınar"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_245",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who wrote the political treatise 'The Prince' (Il Principe)?",
+    "options": [
+      "Thomas More",
+      "Niccolò Machiavelli",
+      "Erasmus",
+      "Thomas Hobbes"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_246",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which architect designed Fallingwater in Pennsylvania?",
+    "options": [
+      "Mies van der Rohe",
+      "Frank Lloyd Wright",
+      "Walter Gropius",
+      "I.M. Pei"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_247",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who painted 'The Persistence of Memory' (1931)?",
+    "options": [
+      "René Magritte",
+      "Salvador Dalí",
+      "Max Ernst",
+      "Joan Miró"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_248",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who wrote 'War and Peace'?",
+    "options": [
+      "Fyodor Dostoevsky",
+      "Leo Tolstoy",
+      "Ivan Turgenev",
+      "Nikolai Leskov"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_249",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which composer wrote 'The Four Seasons'?",
+    "options": [
+      "Johann Sebastian Bach",
+      "Antonio Vivaldi",
+      "Arcangelo Corelli",
+      "Domenico Scarlatti"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_250",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who wrote 'Don Quixote'?",
+    "options": [
+      "Lope de Vega",
+      "Miguel de Cervantes",
+      "Pedro Calderón de la Barca",
+      "Francisco de Quevedo"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_251",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the time complexity of binary search on a sorted array of n elements?",
+    "options": [
+      "O(n)",
+      "O(log n)",
+      "O(n log n)",
+      "O(1)"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_252",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who is widely considered the father of theoretical computer science and AI for his 1936 machine model?",
+    "options": [
+      "John von Neumann",
+      "Alan Turing",
+      "Claude Shannon",
+      "Alonzo Church"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_253",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "In Greek mythology, who was the Titan condemned to hold up the celestial heavens for eternity?",
+    "options": [
+      "Prometheus",
+      "Atlas",
+      "Cronus",
+      "Hyperion"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_254",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which economic curve illustrates the inverse relationship between unemployment and inflation?",
+    "options": [
+      "Laffer Curve",
+      "Phillips Curve",
+      "Lorenz Curve",
+      "Kuznets Curve"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_255",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What does the 'ACID' acronym stand for in database transactions?",
+    "options": [
+      "Atomicity, Consistency, Isolation, Durability",
+      "Availability, Consistency, Integrity, Data",
+      "Atomic, Concurrent, Independent, Distributed",
+      "Access, Control, Indexing, Delivery"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "hard_256",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "In Norse mythology, what is the name of the giant ash tree that connects the Nine Worlds?",
+    "options": [
+      "Bifrost",
+      "Yggdrasil",
+      "Mimir",
+      "Sleipnir"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_257",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who introduced the concept of 'information entropy' in 1948?",
+    "options": [
+      "Alan Turing",
+      "Claude Shannon",
+      "Norbert Wiener",
+      "John Nash"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_258",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which international organization is headquartered in Geneva and oversees global trade rules?",
+    "options": [
+      "IMF",
+      "WTO",
+      "World Bank",
+      "OECD"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_259",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "In Greek mythology, what was the name of the ferryman who carried souls across the river Styx?",
+    "options": [
+      "Cerberus",
+      "Charon",
+      "Thanatos",
+      "Hypnos"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_260",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which sorting algorithm has a worst-case time complexity of O(n log n) and is stable?",
+    "options": [
+      "Quick Sort",
+      "Merge Sort",
+      "Bubble Sort",
+      "Selection Sort"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_261",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the Gini coefficient used to measure in economics?",
+    "options": [
+      "Inflation rate",
+      "Income or wealth inequality",
+      "Gross domestic product",
+      "Unemployment"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_262",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "In Egyptian mythology, who was the god of the dead and mummification, depicted with a jackal head?",
+    "options": [
+      "Horus",
+      "Anubis",
+      "Thoth",
+      "Set"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_263",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which programming paradigm treats computation as the evaluation of mathematical functions?",
+    "options": [
+      "Imperative",
+      "Functional",
+      "Procedural",
+      "Object-oriented"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_264",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Who formulated the concept of 'creative destruction' in capitalism?",
+    "options": [
+      "John Maynard Keynes",
+      "Joseph Schumpeter",
+      "Milton Friedman",
+      "Friedrich Hayek"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_265",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "In Roman mythology, who was the two-faced god of beginnings, gates, and transitions?",
+    "options": [
+      "Mars",
+      "Janus",
+      "Saturn",
+      "Mercury"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_266",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which network protocol operates at the Transport Layer and provides reliable, ordered delivery?",
+    "options": [
+      "UDP",
+      "TCP",
+      "IP",
+      "ARP"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_267",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the name of the theorem in game theory for which John Nash won the Nobel Memorial Prize?",
+    "options": [
+      "Minimax Theorem",
+      "Nash Equilibrium",
+      "Arrow's Impossibility Theorem",
+      "Coase Theorem"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_268",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "In Greek mythology, who solved the riddle of the Sphinx outside Thebes?",
+    "options": [
+      "Theseus",
+      "Oedipus",
+      "Perseus",
+      "Odysseus"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_269",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which data structure operates on a Last-In, First-Out (LIFO) principle?",
+    "options": [
+      "Queue",
+      "Stack",
+      "Heap",
+      "Graph"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_270",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the term for a situation where a single seller dominates an entire market?",
+    "options": [
+      "Oligopoly",
+      "Monopoly",
+      "Monopsony",
+      "Cartel"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_271",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "In Norse mythology, who is the god of thunder who wields the hammer Mjölnir?",
+    "options": [
+      "Odin",
+      "Thor",
+      "Loki",
+      "Freyr"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_272",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which algorithm is commonly used to find the shortest path between nodes in a weighted graph with non-negative edges?",
+    "options": [
+      "DFS",
+      "Dijkstra's Algorithm",
+      "Kruskal's Algorithm",
+      "Floyd-Warshall"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_273",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which economist authored 'The General Theory of Employment, Interest and Money' (1936)?",
+    "options": [
+      "Adam Smith",
+      "John Maynard Keynes",
+      "Milton Friedman",
+      "David Ricardo"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_274",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "In Greek mythology, who crafted the Labyrinth of Crete to contain the Minotaur?",
+    "options": [
+      "Hephaestus",
+      "Daedalus",
+      "Icarus",
+      "Minos"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_275",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the default port number for HTTPS traffic?",
+    "options": [
+      "80",
+      "443",
+      "22",
+      "8080"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_276",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What does 'CPI' stand for in macroeconomics?",
+    "options": [
+      "Central Price Index",
+      "Consumer Price Index",
+      "Capital Profit Indicator",
+      "Currency Parity Index"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_277",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "In Japanese mythology, who is the sun goddess from whom the imperial family claims descent?",
+    "options": [
+      "Tsukuyomi",
+      "Amaterasu",
+      "Susanoo",
+      "Izanami"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_278",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which public-key cryptosystem is named after Rivest, Shamir, and Adleman?",
+    "options": [
+      "AES",
+      "RSA",
+      "DES",
+      "ECC"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_279",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is 'stagflation' in economics?",
+    "options": [
+      "High growth with low inflation",
+      "High inflation combined with stagnant growth and high unemployment",
+      "Deflation with zero interest rates",
+      "Rapid currency appreciation"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_280",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "In Greek mythology, which hero completed Twelve Labors as penance?",
+    "options": [
+      "Perseus",
+      "Heracles (Hercules)",
+      "Achilles",
+      "Jason"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_281",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which HTTP status code indicates '404 Not Found'?",
+    "options": [
+      "200",
+      "404",
+      "500",
+      "301"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_282",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the term for the cost of the next best alternative foregone when making a decision?",
+    "options": [
+      "Sunk cost",
+      "Opportunity cost",
+      "Marginal cost",
+      "Fixed cost"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_283",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "In Norse mythology, what is the name of Odin's eight-legged horse?",
+    "options": [
+      "Fenrir",
+      "Sleipnir",
+      "Jörmungandr",
+      "Huginn"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_284",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which tree data structure keeps data sorted and allows searches, insertions, and deletions in O(log n) time?",
+    "options": [
+      "Linked List",
+      "Balanced Binary Search Tree",
+      "Hash Table",
+      "Trie"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_285",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the name of the economic theory that advocates minimal government intervention in markets?",
+    "options": [
+      "Keynesianism",
+      "Laissez-faire",
+      "Mercantilism",
+      "Protectionism"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_286",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "In Greek mythology, who was the winged horse born from the blood of Medusa?",
+    "options": [
+      "Chiron",
+      "Pegasus",
+      "Cerberus",
+      "Griffin"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_287",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which command in Git downloads changes from a remote repository and immediately merges them?",
+    "options": [
+      "git push",
+      "git pull",
+      "git clone",
+      "git init"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_288",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What does 'GDP' stand for?",
+    "options": [
+      "Gross Domestic Product",
+      "Global Development Plan",
+      "General Debt Percentage",
+      "Government Domestic Profit"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "hard_289",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "In Roman mythology, who is the messenger of the gods, equivalent to Greek Hermes?",
+    "options": [
+      "Apollo",
+      "Mercury",
+      "Vulcan",
+      "Neptune"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_290",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which design pattern ensures a class has only one instance and provides a global point of access to it?",
+    "options": [
+      "Factory",
+      "Singleton",
+      "Observer",
+      "Adapter"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_291",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the central bank of the Eurozone called?",
+    "options": [
+      "Bank of Europe",
+      "European Central Bank (ECB)",
+      "Eurobank",
+      "Bundesbank"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_292",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "In Greek mythology, who opened a box (jar) releasing all the evils of the world?",
+    "options": [
+      "Helen",
+      "Pandora",
+      "Medea",
+      "Circe"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_293",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which protocol translates human-readable domain names into IP addresses?",
+    "options": [
+      "DHCP",
+      "DNS",
+      "FTP",
+      "SMTP"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_294",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is a 'bear market' in finance?",
+    "options": [
+      "A period of rising prices",
+      "A period of declining prices (typically 20%+)",
+      "A sideways market",
+      "A bond auction"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_295",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "In Hindu mythology, who is the god known as the 'Preserver' of the universe in the Trimurti?",
+    "options": [
+      "Brahma",
+      "Vishnu",
+      "Shiva",
+      "Indra"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_296",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the hexadecimal representation of the decimal number 255?",
+    "options": [
+      "FE",
+      "FF",
+      "100",
+      "EE"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_297",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the term for a tax imposed on imported goods?",
+    "options": [
+      "Subsidy",
+      "Tariff",
+      "Quota",
+      "Dividend"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_298",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "In Greek mythology, who was the goddess of wisdom and strategic warfare?",
+    "options": [
+      "Hera",
+      "Athena",
+      "Artemis",
+      "Demeter"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_299",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "Which software license is known for its 'copyleft' requirement that derivative works be shared under the same license?",
+    "options": [
+      "MIT",
+      "GNU GPL",
+      "Apache 2.0",
+      "BSD"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "hard_300",
+    "tier": 3,
+    "durationSec": 50,
+    "layerIndex": 7,
+    "layerName": "Layers 7-9 (Hard)",
+    "question": "What is the currency of Japan?",
+    "options": [
+      "Won",
+      "Yen",
+      "Yuan",
+      "Baht"
+    ],
+    "correctIndex": 1
+  }
+]
