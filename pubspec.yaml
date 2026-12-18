@@ -21,6 +21,9 @@ flutter:
   uses-material-design: true
   assets:
     - assets/data/
+    - assets/data/questions_easy.json
+    - assets/data/questions_medium.json
+    - assets/data/questions_hard.json
     - assets/puzzles/
     - assets/think_ding_dong_logo.png
 
