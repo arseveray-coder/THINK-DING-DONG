@@ -87,6 +87,7 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
   bool _isLoading = true;
   bool _isResolvingTurn = false;
   bool _roundCompleted = false;
+  bool _isBoardTransitioning = false;
   String? _errorText;
   String _statusBanner = 'Answer questions to reveal puzzle pieces!';
   Timer? _timer;
@@ -200,15 +201,33 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
     }
   }
 
-  void _startNewPuzzleRound({required String banner}) {
+  Future<void> _startNewPuzzleRound({required String banner}) async {
     _timer?.cancel();
+    // 1. Önce perdeyi indir ve tüm kutuları anında kapat
     setState(() {
-      _currentPuzzle = _puzzles[_random.nextInt(_puzzles.length)];
+      _isBoardTransitioning = true;
       _revealedTiles = List<bool>.filled(_gridCount, false);
       _roundCompleted = false;
       _selectedOption = null;
       _isResolvingTurn = false;
       _statusBanner = banner;
+    });
+
+    // 2. Kapalı tahtanın çizilmesi için kısa bir kare bekle
+    await Future.delayed(const Duration(milliseconds: 50));
+    if (!mounted) return;
+
+    // 3. Yeni görseli kapalı kutuların arkasında seç ve önbelleğe al
+    final nextPuzzle = _puzzles[_random.nextInt(_puzzles.length)];
+    try {
+      await precacheImage(AssetImage(nextPuzzle.assetPath), context);
+    } catch (_) {}
+    if (!mounted) return;
+
+    // 4. Yeni puzzle'ı yerleştir ve perdeyi kaldır
+    setState(() {
+      _currentPuzzle = nextPuzzle;
+      _isBoardTransitioning = false;
     });
     _pickNextQuestion();
   }
@@ -807,26 +826,29 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
     return Stack(
       fit: StackFit.expand,
       children: [
-        Image.asset(
-          _currentPuzzle.assetPath,
-          fit: BoxFit.cover,
-          errorBuilder: (context, error, stackTrace) {
-            return Container(
-              color: const Color(0xFF231829),
-              alignment: Alignment.center,
-              padding: const EdgeInsets.all(14),
-              child: Text(
-                'Asset Error:\n${_currentPuzzle.assetPath}\n$error',
-                textAlign: TextAlign.center,
-                style: const TextStyle(
-                  color: Colors.amberAccent,
-                  fontSize: 12,
-                  fontWeight: FontWeight.w600,
-                ),
+        _isBoardTransitioning
+            ? Container(color: const Color(0xFF1A2236))
+            : Image.asset(
+                _currentPuzzle.assetPath,
+                key: ValueKey(_currentPuzzle.assetPath),
+                fit: BoxFit.cover,
+                errorBuilder: (context, error, stackTrace) {
+                  return Container(
+                    color: const Color(0xFF231829),
+                    alignment: Alignment.center,
+                    padding: const EdgeInsets.all(14),
+                    child: Text(
+                      'Asset Error:\n${_currentPuzzle.assetPath}\n$error',
+                      textAlign: TextAlign.center,
+                      style: const TextStyle(
+                        color: Colors.amberAccent,
+                        fontSize: 12,
+                        fontWeight: FontWeight.w600,
+                      ),
+                    ),
+                  );
+                },
               ),
-            );
-          },
-        ),
         GridView.builder(
           shrinkWrap: true,
           physics: const NeverScrollableScrollPhysics(),
@@ -836,9 +858,11 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
           ),
           itemCount: _gridCount,
           itemBuilder: (context, index) {
-            final isOpen = _revealedTiles[index];
+            final isOpen = !_isBoardTransitioning && _revealedTiles[index];
             return AnimatedContainer(
-              duration: const Duration(milliseconds: 300),
+              duration: (_isBoardTransitioning || !isOpen)
+                  ? Duration.zero
+                  : const Duration(milliseconds: 300),
               decoration: BoxDecoration(
                 color: isOpen ? Colors.transparent : const Color(0xFF1A2236),
                 border: Border.all(
