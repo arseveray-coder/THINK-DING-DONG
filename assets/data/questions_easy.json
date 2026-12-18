@@ -1,0 +1,4502 @@
+[
+  {
+    "id": "easy_001",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital city of France?",
+    "options": [
+      "London",
+      "Berlin",
+      "Paris",
+      "Madrid"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_002",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which planet is known as the Red Planet?",
+    "options": [
+      "Venus",
+      "Mars",
+      "Jupiter",
+      "Saturn"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_003",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many continents are there on Earth?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_004",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the chemical symbol for water?",
+    "options": [
+      "O2",
+      "CO2",
+      "H2O",
+      "NaCl"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_005",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which ocean is the largest on Earth?",
+    "options": [
+      "Atlantic",
+      "Indian",
+      "Arctic",
+      "Pacific"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "easy_006",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Who painted the Mona Lisa?",
+    "options": [
+      "Vincent van Gogh",
+      "Leonardo da Vinci",
+      "Pablo Picasso",
+      "Michelangelo"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_007",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Japan?",
+    "options": [
+      "Beijing",
+      "Seoul",
+      "Tokyo",
+      "Bangkok"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_008",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many days are in a standard leap year?",
+    "options": [
+      "364",
+      "365",
+      "366",
+      "367"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_009",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which gas do plants absorb from the atmosphere?",
+    "options": [
+      "Oxygen",
+      "Nitrogen",
+      "Carbon Dioxide",
+      "Hydrogen"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_010",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the tallest mountain in the world?",
+    "options": [
+      "K2",
+      "Mount Kilimanjaro",
+      "Mount Everest",
+      "Mont Blanc"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_011",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Who wrote 'Romeo and Juliet'?",
+    "options": [
+      "Charles Dickens",
+      "William Shakespeare",
+      "Mark Twain",
+      "Jane Austen"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_012",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the currency of the United Kingdom?",
+    "options": [
+      "Euro",
+      "Dollar",
+      "Pound Sterling",
+      "Franc"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_013",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which animal is known as the King of the Jungle?",
+    "options": [
+      "Tiger",
+      "Elephant",
+      "Lion",
+      "Cheetah"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_014",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many players are on a standard soccer team on the field?",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_015",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the largest desert in the world?",
+    "options": [
+      "Sahara",
+      "Gobi",
+      "Arabian",
+      "Antarctic"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "easy_016",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which element has the chemical symbol 'O'?",
+    "options": [
+      "Gold",
+      "Oxygen",
+      "Osmium",
+      "Silver"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_017",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Italy?",
+    "options": [
+      "Venice",
+      "Milan",
+      "Rome",
+      "Florence"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_018",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which organ pumps blood through the human body?",
+    "options": [
+      "Lungs",
+      "Brain",
+      "Heart",
+      "Liver"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_019",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the boiling point of water in Celsius at sea level?",
+    "options": [
+      "50°C",
+      "90°C",
+      "100°C",
+      "120°C"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_020",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which country is famous for the Eiffel Tower?",
+    "options": [
+      "Spain",
+      "Italy",
+      "France",
+      "Germany"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_021",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many legs does a spider have?",
+    "options": [
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_022",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Germany?",
+    "options": [
+      "Munich",
+      "Hamburg",
+      "Berlin",
+      "Frankfurt"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_023",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which planet is closest to the Sun?",
+    "options": [
+      "Venus",
+      "Earth",
+      "Mercury",
+      "Mars"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_024",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the hardest natural substance on Earth?",
+    "options": [
+      "Gold",
+      "Iron",
+      "Diamond",
+      "Quartz"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_025",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which continent is Egypt located in?",
+    "options": [
+      "Asia",
+      "Africa",
+      "Europe",
+      "South America"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_026",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Who was the first President of the United States?",
+    "options": [
+      "Abraham Lincoln",
+      "Thomas Jefferson",
+      "George Washington",
+      "John Adams"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_027",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Spain?",
+    "options": [
+      "Barcelona",
+      "Seville",
+      "Madrid",
+      "Valencia"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_028",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many hours are in one day?",
+    "options": [
+      "12",
+      "20",
+      "24",
+      "36"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_029",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which sense is associated with the nose?",
+    "options": [
+      "Sight",
+      "Hearing",
+      "Smell",
+      "Taste"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_030",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the main language spoken in Brazil?",
+    "options": [
+      "Spanish",
+      "Portuguese",
+      "French",
+      "English"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_031",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which fruit is known for keeping the doctor away if eaten daily?",
+    "options": [
+      "Banana",
+      "Apple",
+      "Orange",
+      "Grape"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_032",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Canada?",
+    "options": [
+      "Toronto",
+      "Vancouver",
+      "Ottawa",
+      "Montreal"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_033",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which bird is a universal symbol of peace?",
+    "options": [
+      "Eagle",
+      "Dove",
+      "Crow",
+      "Owl"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_034",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many colors are in a rainbow?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_035",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the largest mammal on Earth?",
+    "options": [
+      "African Elephant",
+      "Blue Whale",
+      "Giraffe",
+      "Hippopotamus"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_036",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which country gifted the Statue of Liberty to the USA?",
+    "options": [
+      "United Kingdom",
+      "Spain",
+      "France",
+      "Italy"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_037",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Australia?",
+    "options": [
+      "Sydney",
+      "Melbourne",
+      "Canberra",
+      "Perth"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_038",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many minutes are in one hour?",
+    "options": [
+      "30",
+      "45",
+      "60",
+      "90"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_039",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which planet is famous for its rings?",
+    "options": [
+      "Mars",
+      "Saturn",
+      "Mercury",
+      "Venus"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_040",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the freezing point of water in Celsius?",
+    "options": [
+      "-10°C",
+      "0°C",
+      "10°C",
+      "32°C"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_041",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which instrument has black and white keys?",
+    "options": [
+      "Guitar",
+      "Violin",
+      "Piano",
+      "Drums"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_042",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Russia?",
+    "options": [
+      "Saint Petersburg",
+      "Kazan",
+      "Moscow",
+      "Novosibirsk"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_043",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which sport uses a shuttlecock?",
+    "options": [
+      "Tennis",
+      "Badminton",
+      "Squash",
+      "Table Tennis"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_044",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many sides does a triangle have?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_045",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the name of the galaxy we live in?",
+    "options": [
+      "Andromeda",
+      "Milky Way",
+      "Whirlpool",
+      "Sombrero"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_046",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which animal produces honey?",
+    "options": [
+      "Ant",
+      "Bee",
+      "Butterfly",
+      "Wasp"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_047",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Greece?",
+    "options": [
+      "Thessaloniki",
+      "Athens",
+      "Crete",
+      "Sparta"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_048",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which month is the shortest in the calendar?",
+    "options": [
+      "January",
+      "February",
+      "April",
+      "June"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_049",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the chemical symbol for gold?",
+    "options": [
+      "Gd",
+      "Go",
+      "Au",
+      "Ag"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_050",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which famous ship sank in 1912?",
+    "options": [
+      "Lusitania",
+      "Titanic",
+      "Queen Mary",
+      "Britannic"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_051",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Egypt?",
+    "options": [
+      "Alexandria",
+      "Cairo",
+      "Luxor",
+      "Giza"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_052",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many strings does a standard acoustic guitar have?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_053",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which continent is the smallest by land area?",
+    "options": [
+      "Europe",
+      "Australia",
+      "Antarctica",
+      "South America"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_054",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What do caterpillars turn into?",
+    "options": [
+      "Bees",
+      "Butterflies",
+      "Beetles",
+      "Flies"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_055",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which metal is liquid at room temperature?",
+    "options": [
+      "Iron",
+      "Copper",
+      "Mercury",
+      "Aluminum"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_056",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Portugal?",
+    "options": [
+      "Porto",
+      "Lisbon",
+      "Faro",
+      "Braga"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_057",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many bones are in the adult human body?",
+    "options": [
+      "156",
+      "186",
+      "206",
+      "226"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_058",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which country is home to the Great Wall?",
+    "options": [
+      "Japan",
+      "India",
+      "China",
+      "Mongolia"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_059",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the primary ingredient in guacamole?",
+    "options": [
+      "Tomato",
+      "Avocado",
+      "Cucumber",
+      "Pepper"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_060",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which planet is the largest in our solar system?",
+    "options": [
+      "Earth",
+      "Saturn",
+      "Jupiter",
+      "Neptune"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_061",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Turkey?",
+    "options": [
+      "Istanbul",
+      "Izmir",
+      "Ankara",
+      "Bursa"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_062",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many zeros are in one million?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_063",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which mammal can fly?",
+    "options": [
+      "Squirrel",
+      "Bat",
+      "Penguin",
+      "Ostrich"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_064",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the national sport of Japan?",
+    "options": [
+      "Judo",
+      "Karate",
+      "Sumo",
+      "Kendo"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_065",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which city is known as the Big Apple?",
+    "options": [
+      "Los Angeles",
+      "Chicago",
+      "New York City",
+      "Miami"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_066",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the chemical symbol for silver?",
+    "options": [
+      "Si",
+      "Sv",
+      "Ag",
+      "Au"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_067",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many continents border the Mediterranean Sea?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_068",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which season comes after spring?",
+    "options": [
+      "Winter",
+      "Autumn",
+      "Summer",
+      "Monsoon"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_069",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of South Korea?",
+    "options": [
+      "Busan",
+      "Incheon",
+      "Seoul",
+      "Daegu"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_070",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which tree produces acorns?",
+    "options": [
+      "Pine",
+      "Oak",
+      "Maple",
+      "Birch"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_071",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many degrees are in a right angle?",
+    "options": [
+      "45",
+      "60",
+      "90",
+      "180"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_072",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which famous scientist developed the theory of relativity?",
+    "options": [
+      "Isaac Newton",
+      "Albert Einstein",
+      "Nikola Tesla",
+      "Galileo"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_073",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Argentina?",
+    "options": [
+      "Santiago",
+      "Lima",
+      "Buenos Aires",
+      "Montevideo"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_074",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which animal is known for having a very long neck?",
+    "options": [
+      "Elephant",
+      "Zebra",
+      "Giraffe",
+      "Camel"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_075",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the most widely consumed beverage in the world after water?",
+    "options": [
+      "Coffee",
+      "Tea",
+      "Milk",
+      "Juice"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_076",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which country is shaped like a boot?",
+    "options": [
+      "Spain",
+      "Greece",
+      "Italy",
+      "Portugal"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_077",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many teeth does a typical adult human have?",
+    "options": [
+      "24",
+      "28",
+      "32",
+      "36"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_078",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Netherlands?",
+    "options": [
+      "Rotterdam",
+      "The Hague",
+      "Amsterdam",
+      "Utrecht"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_079",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which gas makes up most of Earth's atmosphere?",
+    "options": [
+      "Oxygen",
+      "Nitrogen",
+      "Carbon Dioxide",
+      "Argon"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_080",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which sport is played at Wimbledon?",
+    "options": [
+      "Golf",
+      "Tennis",
+      "Cricket",
+      "Rugby"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_081",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Mexico?",
+    "options": [
+      "Cancun",
+      "Guadalajara",
+      "Mexico City",
+      "Monterrey"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_082",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many seconds are in one minute?",
+    "options": [
+      "30",
+      "60",
+      "90",
+      "120"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_083",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which large cat has spots and is the fastest land animal?",
+    "options": [
+      "Leopard",
+      "Jaguar",
+      "Cheetah",
+      "Puma"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_084",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Sweden?",
+    "options": [
+      "Oslo",
+      "Helsinki",
+      "Stockholm",
+      "Copenhagen"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_085",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which vitamin do we primarily get from sunlight?",
+    "options": [
+      "Vitamin A",
+      "Vitamin B",
+      "Vitamin C",
+      "Vitamin D"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "easy_086",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the longest river in South America?",
+    "options": [
+      "Nile",
+      "Amazon",
+      "Parana",
+      "Orinoco"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_087",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which country invented pizza?",
+    "options": [
+      "France",
+      "USA",
+      "Italy",
+      "Greece"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_088",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many weeks are in one year?",
+    "options": [
+      "48",
+      "50",
+      "52",
+      "54"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_089",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of India?",
+    "options": [
+      "Mumbai",
+      "Kolkata",
+      "New Delhi",
+      "Bangalore"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_090",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which bird cannot fly and lives in Antarctica?",
+    "options": [
+      "Eagle",
+      "Penguin",
+      "Flamingo",
+      "Parrot"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_091",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the square root of 64?",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_092",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which famous museum is located in Paris?",
+    "options": [
+      "Prado",
+      "Louvre",
+      "Uffizi",
+      "British Museum"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_093",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Norway?",
+    "options": [
+      "Stockholm",
+      "Oslo",
+      "Helsinki",
+      "Bergen"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_094",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which part of a plant conducts photosynthesis?",
+    "options": [
+      "Roots",
+      "Stem",
+      "Leaves",
+      "Flowers"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_095",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many rings are on the Olympic flag?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_096",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Thailand?",
+    "options": [
+      "Phuket",
+      "Chiang Mai",
+      "Bangkok",
+      "Pattaya"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_097",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which animal is known as man's best friend?",
+    "options": [
+      "Cat",
+      "Horse",
+      "Dog",
+      "Rabbit"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_098",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the currency of Japan?",
+    "options": [
+      "Yuan",
+      "Won",
+      "Yen",
+      "Ringgit"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_099",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which color is formed by mixing blue and yellow?",
+    "options": [
+      "Purple",
+      "Orange",
+      "Green",
+      "Brown"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_100",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Poland?",
+    "options": [
+      "Krakow",
+      "Warsaw",
+      "Gdansk",
+      "Wroclaw"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_101",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which ocean lies between Europe and North America?",
+    "options": [
+      "Pacific",
+      "Atlantic",
+      "Indian",
+      "Arctic"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_102",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many players are on a standard basketball team on the court?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_103",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Austria?",
+    "options": [
+      "Salzburg",
+      "Vienna",
+      "Innsbruck",
+      "Graz"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_104",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which element has the chemical symbol 'Fe'?",
+    "options": [
+      "Gold",
+      "Iron",
+      "Fluorine",
+      "Lead"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_105",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the largest island in the world?",
+    "options": [
+      "Madagascar",
+      "Borneo",
+      "Greenland",
+      "Iceland"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_106",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Who wrote 'The Odyssey'?",
+    "options": [
+      "Virgil",
+      "Homer",
+      "Sophocles",
+      "Ovid"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_107",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Switzerland?",
+    "options": [
+      "Zurich",
+      "Geneva",
+      "Bern",
+      "Basel"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_108",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which planet is known as the Morning Star?",
+    "options": [
+      "Mars",
+      "Venus",
+      "Mercury",
+      "Jupiter"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_109",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many sides does a hexagon have?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_110",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the fastest bird in the world?",
+    "options": [
+      "Golden Eagle",
+      "Peregrine Falcon",
+      "Ostrich",
+      "Albatross"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_111",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which country is famous for maple syrup?",
+    "options": [
+      "USA",
+      "Canada",
+      "Norway",
+      "Finland"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_112",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Belgium?",
+    "options": [
+      "Antwerp",
+      "Ghent",
+      "Brussels",
+      "Bruges"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_113",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which blood type is known as the universal donor?",
+    "options": [
+      "A+",
+      "B+",
+      "AB+",
+      "O-"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "easy_114",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the name of the largest rainforest in the world?",
+    "options": [
+      "Congo",
+      "Amazon",
+      "Daintree",
+      "Tongass"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_115",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Who invented the telephone?",
+    "options": [
+      "Thomas Edison",
+      "Alexander Graham Bell",
+      "Nikola Tesla",
+      "Guglielmo Marconi"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_116",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Denmark?",
+    "options": [
+      "Oslo",
+      "Copenhagen",
+      "Aarhus",
+      "Malmo"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_117",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many cards are in a standard deck without jokers?",
+    "options": [
+      "48",
+      "50",
+      "52",
+      "54"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_118",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which animal has black and white stripes?",
+    "options": [
+      "Tiger",
+      "Zebra",
+      "Panda",
+      "Skunk"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_119",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the currency of the United States?",
+    "options": [
+      "Euro",
+      "Peso",
+      "Dollar",
+      "Pound"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_120",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which city is famous for the Colosseum?",
+    "options": [
+      "Athens",
+      "Rome",
+      "Paris",
+      "Istanbul"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_121",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Finland?",
+    "options": [
+      "Oslo",
+      "Stockholm",
+      "Helsinki",
+      "Tallinn"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_122",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which vegetable is orange and often associated with rabbits?",
+    "options": [
+      "Potato",
+      "Carrot",
+      "Turnip",
+      "Beet"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_123",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many strings does a standard violin have?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_124",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which mountain range separates Europe and Asia?",
+    "options": [
+      "Alps",
+      "Andes",
+      "Ural Mountains",
+      "Rockies"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_125",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Ireland?",
+    "options": [
+      "Belfast",
+      "Cork",
+      "Dublin",
+      "Galway"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_126",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which organ in the human body produces insulin?",
+    "options": [
+      "Liver",
+      "Kidney",
+      "Pancreas",
+      "Stomach"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_127",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the largest land animal on Earth?",
+    "options": [
+      "Rhinoceros",
+      "Hippopotamus",
+      "African Elephant",
+      "Giraffe"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_128",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which country is home to kangaroos and koalas?",
+    "options": [
+      "New Zealand",
+      "Australia",
+      "South Africa",
+      "Indonesia"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_129",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Hungary?",
+    "options": [
+      "Prague",
+      "Vienna",
+      "Budapest",
+      "Bucharest"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_130",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many letters are in the English alphabet?",
+    "options": [
+      "24",
+      "25",
+      "26",
+      "27"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_131",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which sea is the saltiest body of water?",
+    "options": [
+      "Red Sea",
+      "Black Sea",
+      "Dead Sea",
+      "Caspian Sea"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_132",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Who painted 'The Starry Night'?",
+    "options": [
+      "Claude Monet",
+      "Vincent van Gogh",
+      "Salvador Dali",
+      "Pablo Picasso"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_133",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Czech Republic?",
+    "options": [
+      "Warsaw",
+      "Prague",
+      "Bratislava",
+      "Vienna"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_134",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which insect is known for carrying many times its body weight?",
+    "options": [
+      "Bee",
+      "Ant",
+      "Ladybug",
+      "Dragonfly"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_135",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the main gas found in the Sun?",
+    "options": [
+      "Oxygen",
+      "Carbon",
+      "Hydrogen",
+      "Nitrogen"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_136",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which city is known as the City of Light?",
+    "options": [
+      "London",
+      "Rome",
+      "Paris",
+      "New York"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_137",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Romania?",
+    "options": [
+      "Sofia",
+      "Belgrade",
+      "Bucharest",
+      "Budapest"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_138",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many sides does an octagon have?",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_139",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which sport is known as the 'king of sports'?",
+    "options": [
+      "Basketball",
+      "Soccer",
+      "Tennis",
+      "Cricket"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_140",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the chemical symbol for sodium?",
+    "options": [
+      "So",
+      "Sd",
+      "Na",
+      "Ni"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_141",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which country is famous for the Taj Mahal?",
+    "options": [
+      "Pakistan",
+      "India",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_142",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Bulgaria?",
+    "options": [
+      "Plovdiv",
+      "Varna",
+      "Sofia",
+      "Burgas"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_143",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which animal is famous for changing its skin color?",
+    "options": [
+      "Gecko",
+      "Chameleon",
+      "Iguana",
+      "Frog"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_144",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the sum of the interior angles of a triangle?",
+    "options": [
+      "90°",
+      "180°",
+      "270°",
+      "360°"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_145",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which river runs through London?",
+    "options": [
+      "Seine",
+      "Thames",
+      "Danube",
+      "Rhine"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_146",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Croatia?",
+    "options": [
+      "Split",
+      "Dubrovnik",
+      "Zagreb",
+      "Rijeka"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_147",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many months in a year have 31 days?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_148",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which vitamin is abundant in oranges and lemons?",
+    "options": [
+      "Vitamin A",
+      "Vitamin B",
+      "Vitamin C",
+      "Vitamin D"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_149",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Who wrote 'Harry Potter'?",
+    "options": [
+      "J.R.R. Tolkien",
+      "J.K. Rowling",
+      "C.S. Lewis",
+      "Stephen King"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_150",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Serbia?",
+    "options": [
+      "Novi Sad",
+      "Belgrade",
+      "Nis",
+      "Sarajevo"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_151",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which large bird is the fastest running bird?",
+    "options": [
+      "Emu",
+      "Ostrich",
+      "Kiwi",
+      "Cassowary"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_152",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the chemical symbol for potassium?",
+    "options": [
+      "Po",
+      "Pt",
+      "K",
+      "P"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_153",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which city is famous for its canals and gondolas?",
+    "options": [
+      "Milan",
+      "Venice",
+      "Florence",
+      "Naples"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_154",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Ukraine?",
+    "options": [
+      "Lviv",
+      "Odessa",
+      "Kyiv",
+      "Kharkiv"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_155",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many planets are in our solar system?",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_156",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which animal is known for storing water in its humps?",
+    "options": [
+      "Llama",
+      "Camel",
+      "Bison",
+      "Yak"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_157",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the currency of Europe's Eurozone?",
+    "options": [
+      "Dollar",
+      "Pound",
+      "Euro",
+      "Krona"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_158",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which country is known as the Land of the Rising Sun?",
+    "options": [
+      "China",
+      "South Korea",
+      "Japan",
+      "Thailand"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_159",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Morocco?",
+    "options": [
+      "Casablanca",
+      "Marrakesh",
+      "Rabat",
+      "Fes"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_160",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many bits are in one byte?",
+    "options": [
+      "4",
+      "8",
+      "16",
+      "32"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_161",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which tree is a symbol of Canada?",
+    "options": [
+      "Oak",
+      "Pine",
+      "Maple",
+      "Cedar"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_162",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the boiling point of water in Fahrenheit?",
+    "options": [
+      "100°F",
+      "180°F",
+      "212°F",
+      "250°F"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_163",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which continent has no permanent human population?",
+    "options": [
+      "Arctic",
+      "Antarctica",
+      "Australia",
+      "Greenland"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_164",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of South Africa's administrative branch?",
+    "options": [
+      "Cape Town",
+      "Pretoria",
+      "Bloemfontein",
+      "Johannesburg"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_165",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which animal is the tallest living land animal?",
+    "options": [
+      "Elephant",
+      "Giraffe",
+      "Camel",
+      "Moose"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_166",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Who discovered penicillin?",
+    "options": [
+      "Louis Pasteur",
+      "Alexander Fleming",
+      "Marie Curie",
+      "Robert Koch"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_167",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Chile?",
+    "options": [
+      "Lima",
+      "Santiago",
+      "Bogota",
+      "Quito"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_168",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which primary color is NOT in the flag of the USA?",
+    "options": [
+      "Red",
+      "White",
+      "Blue",
+      "Yellow"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "easy_169",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many faces does a standard cube have?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "12"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_170",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which ocean is the coldest?",
+    "options": [
+      "Atlantic",
+      "Indian",
+      "Pacific",
+      "Arctic"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "easy_171",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Colombia?",
+    "options": [
+      "Medellin",
+      "Cali",
+      "Bogota",
+      "Cartagena"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_172",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which musical instrument is played by blowing air into it?",
+    "options": [
+      "Cello",
+      "Flute",
+      "Harp",
+      "Drums"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_173",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the largest country in the world by land area?",
+    "options": [
+      "Canada",
+      "China",
+      "USA",
+      "Russia"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "easy_174",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which fruit is yellow and curved?",
+    "options": [
+      "Apple",
+      "Banana",
+      "Mango",
+      "Pear"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_175",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Peru?",
+    "options": [
+      "Cusco",
+      "Lima",
+      "Arequipa",
+      "Trujillo"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_176",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many years are in a century?",
+    "options": [
+      "10",
+      "50",
+      "100",
+      "1000"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_177",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which animal barks?",
+    "options": [
+      "Cat",
+      "Dog",
+      "Cow",
+      "Sheep"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_178",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the smallest country in the world?",
+    "options": [
+      "Monaco",
+      "San Marino",
+      "Vatican City",
+      "Liechtenstein"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_179",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which organ is responsible for breathing?",
+    "options": [
+      "Heart",
+      "Lungs",
+      "Liver",
+      "Brain"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_180",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Vietnam?",
+    "options": [
+      "Ho Chi Minh City",
+      "Hanoi",
+      "Da Nang",
+      "Hue"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_181",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many days are in September?",
+    "options": [
+      "28",
+      "29",
+      "30",
+      "31"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_182",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which metal is commonly used to make electrical wires?",
+    "options": [
+      "Iron",
+      "Copper",
+      "Lead",
+      "Zinc"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_183",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Indonesia?",
+    "options": [
+      "Bali",
+      "Jakarta",
+      "Surabaya",
+      "Bandung"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_184",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which animal is known for building dams?",
+    "options": [
+      "Otter",
+      "Beaver",
+      "Badger",
+      "Muskrat"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_185",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is 15 multiplied by 4?",
+    "options": [
+      "45",
+      "50",
+      "60",
+      "75"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_186",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which city is famous for the Acropolis?",
+    "options": [
+      "Rome",
+      "Athens",
+      "Cairo",
+      "Istanbul"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_187",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Philippines?",
+    "options": [
+      "Cebu",
+      "Davao",
+      "Manila",
+      "Quezon City"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_188",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which season has the shortest days in the Northern Hemisphere?",
+    "options": [
+      "Spring",
+      "Summer",
+      "Autumn",
+      "Winter"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "easy_189",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the chemical symbol for helium?",
+    "options": [
+      "H",
+      "He",
+      "Hl",
+      "Hm"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_190",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which country is known for tulips and windmills?",
+    "options": [
+      "Belgium",
+      "Netherlands",
+      "Denmark",
+      "Germany"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_191",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Malaysia?",
+    "options": [
+      "Penang",
+      "Kuala Lumpur",
+      "Malacca",
+      "Ipoh"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_192",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many teeth does a shark lose in its lifetime?",
+    "options": [
+      "Hundreds",
+      "Thousands",
+      "Ten",
+      "None"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_193",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which shape has four equal sides and four right angles?",
+    "options": [
+      "Rectangle",
+      "Square",
+      "Triangle",
+      "Pentagon"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_194",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Saudi Arabia?",
+    "options": [
+      "Jeddah",
+      "Mecca",
+      "Riyadh",
+      "Medina"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_195",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which animal meows?",
+    "options": [
+      "Dog",
+      "Cat",
+      "Duck",
+      "Goat"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_196",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the hardest part of the human body?",
+    "options": [
+      "Skull",
+      "Femur",
+      "Tooth enamel",
+      "Kneecap"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_197",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which continent is India located in?",
+    "options": [
+      "Africa",
+      "Europe",
+      "Asia",
+      "Oceania"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_198",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Israel?",
+    "options": [
+      "Tel Aviv",
+      "Haifa",
+      "Jerusalem",
+      "Eilat"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_199",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many years are in a decade?",
+    "options": [
+      "5",
+      "10",
+      "20",
+      "100"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_200",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which planet is farthest from the Sun?",
+    "options": [
+      "Saturn",
+      "Uranus",
+      "Neptune",
+      "Mars"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_201",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of New Zealand?",
+    "options": [
+      "Auckland",
+      "Wellington",
+      "Christchurch",
+      "Queenstown"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_202",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which animal is known as the ship of the desert?",
+    "options": [
+      "Horse",
+      "Camel",
+      "Donkey",
+      "Llama"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_203",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many minutes are in half an hour?",
+    "options": [
+      "15",
+      "20",
+      "30",
+      "45"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_204",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which gas do humans need to breathe to survive?",
+    "options": [
+      "Nitrogen",
+      "Oxygen",
+      "Carbon Dioxide",
+      "Helium"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_205",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Pakistan?",
+    "options": [
+      "Karachi",
+      "Lahore",
+      "Islamabad",
+      "Peshawar"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_206",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which sport is played with a bat and a ball on a diamond?",
+    "options": [
+      "Cricket",
+      "Baseball",
+      "Golf",
+      "Hockey"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_207",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the chemical symbol for carbon?",
+    "options": [
+      "Ca",
+      "Co",
+      "C",
+      "Cr"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_208",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which famous clock tower is in London?",
+    "options": [
+      "Eiffel Tower",
+      "Big Ben",
+      "Leaning Tower",
+      "CN Tower"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_209",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Nigeria?",
+    "options": [
+      "Lagos",
+      "Abuja",
+      "Kano",
+      "Ibadan"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_210",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many eyes does a typical bee have?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "easy_211",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which fruit is dried to make raisins?",
+    "options": [
+      "Plum",
+      "Grape",
+      "Fig",
+      "Apricot"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_212",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Kenya?",
+    "options": [
+      "Mombasa",
+      "Nairobi",
+      "Kisumu",
+      "Nakuru"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_213",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which color represents danger on traffic lights?",
+    "options": [
+      "Green",
+      "Yellow",
+      "Red",
+      "Blue"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_214",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Who was the first man to walk on the Moon?",
+    "options": [
+      "Buzz Aldrin",
+      "Yuri Gagarin",
+      "Neil Armstrong",
+      "John Glenn"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_215",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Iceland?",
+    "options": [
+      "Akureyri",
+      "Reykjavik",
+      "Keflavik",
+      "Kopavogur"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_216",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many legs does an insect have?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_217",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which sea separates Europe from Africa?",
+    "options": [
+      "Red Sea",
+      "Black Sea",
+      "Mediterranean Sea",
+      "North Sea"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_218",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Cuba?",
+    "options": [
+      "Santiago",
+      "Havana",
+      "Varadero",
+      "Camaguey"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_219",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which nut is used to make peanut butter?",
+    "options": [
+      "Almond",
+      "Walnut",
+      "Peanut",
+      "Cashew"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_220",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many sides does a pentagon have?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_221",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which country is famous for the pyramids of Giza?",
+    "options": [
+      "Sudan",
+      "Egypt",
+      "Iraq",
+      "Iran"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_222",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Slovakia?",
+    "options": [
+      "Kosice",
+      "Bratislava",
+      "Presov",
+      "Nitra"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_223",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which animal lays eggs and gives milk?",
+    "options": [
+      "Kangaroo",
+      "Platypus",
+      "Bat",
+      "Whale"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_224",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is 100 divided by 4?",
+    "options": [
+      "20",
+      "25",
+      "30",
+      "40"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_225",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which famous canal connects the Atlantic and Pacific Oceans?",
+    "options": [
+      "Suez Canal",
+      "Panama Canal",
+      "Kiel Canal",
+      "Erie Canal"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_226",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Slovenia?",
+    "options": [
+      "Maribor",
+      "Ljubljana",
+      "Celje",
+      "Koper"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_227",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which month is the first of the year?",
+    "options": [
+      "December",
+      "January",
+      "February",
+      "March"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_228",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the largest organ on the human body?",
+    "options": [
+      "Liver",
+      "Brain",
+      "Skin",
+      "Heart"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_229",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which country is known for the tango dance?",
+    "options": [
+      "Brazil",
+      "Argentina",
+      "Spain",
+      "Mexico"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_230",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Estonia?",
+    "options": [
+      "Tartu",
+      "Tallinn",
+      "Narva",
+      "Parnu"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_231",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many colors are on a standard chessboard?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_232",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which planet is known for having a Great Red Spot?",
+    "options": [
+      "Mars",
+      "Jupiter",
+      "Saturn",
+      "Venus"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_233",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Latvia?",
+    "options": [
+      "Riga",
+      "Jurmala",
+      "Liepaja",
+      "Daugavpils"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "easy_234",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which animal has a pouch for its baby?",
+    "options": [
+      "Koala",
+      "Kangaroo",
+      "Bear",
+      "Deer"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_235",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the chemical symbol for copper?",
+    "options": [
+      "Co",
+      "Cp",
+      "Cu",
+      "Cr"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_236",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which city is home to the Golden Gate Bridge?",
+    "options": [
+      "Los Angeles",
+      "San Francisco",
+      "Seattle",
+      "Boston"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_237",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Lithuania?",
+    "options": [
+      "Kaunas",
+      "Vilnius",
+      "Klaipeda",
+      "Siauliai"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_238",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many zeros are in one thousand?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_239",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which bird is known for imitating human speech?",
+    "options": [
+      "Sparrow",
+      "Parrot",
+      "Pigeon",
+      "Robin"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_240",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Qatar?",
+    "options": [
+      "Al Wakrah",
+      "Doha",
+      "Al Khor",
+      "Lusail"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_241",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which flower is commonly associated with Valentine's Day?",
+    "options": [
+      "Daisy",
+      "Rose",
+      "Sunflower",
+      "Tulip"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_242",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the largest planet made mostly of rock?",
+    "options": [
+      "Mercury",
+      "Venus",
+      "Earth",
+      "Mars"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_243",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which country is famous for chocolate and watches?",
+    "options": [
+      "Austria",
+      "Switzerland",
+      "Belgium",
+      "France"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_244",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Jordan?",
+    "options": [
+      "Petra",
+      "Aqaba",
+      "Amman",
+      "Zarqa"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_245",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many players are on a standard volleyball team on the court?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_246",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which sense is associated with the ears?",
+    "options": [
+      "Sight",
+      "Hearing",
+      "Touch",
+      "Taste"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_247",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Lebanon?",
+    "options": [
+      "Tripoli",
+      "Sidon",
+      "Beirut",
+      "Byblos"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_248",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which animal is known for its slow movement?",
+    "options": [
+      "Cheetah",
+      "Sloth",
+      "Rabbit",
+      "Deer"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_249",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the sum of 50 and 75?",
+    "options": [
+      "115",
+      "120",
+      "125",
+      "130"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_250",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which city hosted the first modern Olympic Games in 1896?",
+    "options": [
+      "Paris",
+      "London",
+      "Athens",
+      "Rome"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_251",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Oman?",
+    "options": [
+      "Salalah",
+      "Muscat",
+      "Sohar",
+      "Nizwa"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_252",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many sides does a diamond or rhombus have?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_253",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which metal is attracted to a magnet?",
+    "options": [
+      "Gold",
+      "Silver",
+      "Iron",
+      "Aluminum"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_254",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Kuwait?",
+    "options": [
+      "Hawalli",
+      "Kuwait City",
+      "Salmiya",
+      "Jahra"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_255",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which animal is known as the gentle giant of the forest?",
+    "options": [
+      "Wolf",
+      "Bear",
+      "Deer",
+      "Moose"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "easy_256",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the chemical symbol for hydrogen?",
+    "options": [
+      "H",
+      "Hy",
+      "Hd",
+      "He"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "easy_257",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which country is famous for the Leaning Tower of Pisa?",
+    "options": [
+      "France",
+      "Spain",
+      "Italy",
+      "Greece"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_258",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Bahrain?",
+    "options": [
+      "Muharraq",
+      "Manama",
+      "Riffa",
+      "Isa Town"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_259",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many minutes are in two hours?",
+    "options": [
+      "60",
+      "90",
+      "120",
+      "150"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_260",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which fruit is known for its green fuzzy skin?",
+    "options": [
+      "Apple",
+      "Kiwi",
+      "Lime",
+      "Avocado"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_261",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Cyprus?",
+    "options": [
+      "Limassol",
+      "Larnaca",
+      "Nicosia",
+      "Paphos"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_262",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which animal says 'moo'?",
+    "options": [
+      "Sheep",
+      "Goat",
+      "Cow",
+      "Pig"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_263",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Georgia (country)?",
+    "options": [
+      "Batumi",
+      "Tbilisi",
+      "Kutaisi",
+      "Rustavi"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_264",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many degrees are in a full circle?",
+    "options": [
+      "180",
+      "270",
+      "360",
+      "400"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_265",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which natural disaster is measured by the Richter scale?",
+    "options": [
+      "Hurricane",
+      "Tornado",
+      "Earthquake",
+      "Flood"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_266",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Armenia?",
+    "options": [
+      "Gyumri",
+      "Yerevan",
+      "Vanadzor",
+      "Kapan"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_267",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which planet is known as Earth's sister planet?",
+    "options": [
+      "Mars",
+      "Venus",
+      "Mercury",
+      "Jupiter"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_268",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Azerbaijan?",
+    "options": [
+      "Ganja",
+      "Baku",
+      "Sumqayit",
+      "Lankaran"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_269",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many hearts does an octopus have?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_270",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which tool is used to measure temperature?",
+    "options": [
+      "Barometer",
+      "Thermometer",
+      "Speedometer",
+      "Compass"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_271",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Kazakhstan?",
+    "options": [
+      "Almaty",
+      "Astana",
+      "Shymkent",
+      "Aktobe"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_272",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which color is the sky on a clear sunny day?",
+    "options": [
+      "Green",
+      "Blue",
+      "Yellow",
+      "Red"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_273",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Uzbekistan?",
+    "options": [
+      "Samarkand",
+      "Bukhara",
+      "Tashkent",
+      "Khiva"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_274",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many days are in a week?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_275",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which bird is a symbol of wisdom?",
+    "options": [
+      "Duck",
+      "Owl",
+      "Crow",
+      "Goose"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_276",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Mongolia?",
+    "options": [
+      "Erdenet",
+      "Darkhan",
+      "Ulaanbaatar",
+      "Choibalsan"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_277",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which grain is used to make sushi?",
+    "options": [
+      "Wheat",
+      "Corn",
+      "Rice",
+      "Oats"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_278",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Nepal?",
+    "options": [
+      "Pokhara",
+      "Kathmandu",
+      "Lalitpur",
+      "Biratnagar"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_279",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many quarters make one whole?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_280",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which animal is known for having black rings around its tail?",
+    "options": [
+      "Fox",
+      "Raccoon",
+      "Squirrel",
+      "Beaver"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_281",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Sri Lanka (commercial)?",
+    "options": [
+      "Kandy",
+      "Colombo",
+      "Galle",
+      "Jaffna"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_282",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which sport is played on ice with a puck?",
+    "options": [
+      "Curling",
+      "Ice Hockey",
+      "Figure Skating",
+      "Speed Skating"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_283",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Bangladesh?",
+    "options": [
+      "Chittagong",
+      "Dhaka",
+      "Khulna",
+      "Sylhet"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_284",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many thumbs do humans normally have?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_285",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which fruit is red and has tiny seeds on the outside?",
+    "options": [
+      "Cherry",
+      "Strawberry",
+      "Apple",
+      "Plum"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_286",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Singapore?",
+    "options": [
+      "Singapore",
+      "Johor",
+      "Sentosa",
+      "Jurong"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "easy_287",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which direction does the Sun rise from?",
+    "options": [
+      "North",
+      "South",
+      "East",
+      "West"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_288",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Ecuador?",
+    "options": [
+      "Guayaquil",
+      "Quito",
+      "Cuenca",
+      "Manta"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_289",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many players are on a standard doubles tennis team?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_290",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which element has the chemical symbol 'Ag'?",
+    "options": [
+      "Gold",
+      "Silver",
+      "Argon",
+      "Aluminum"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_291",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Uruguay?",
+    "options": [
+      "Punta del Este",
+      "Salto",
+      "Montevideo",
+      "Maldonado"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_292",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which large mammal is famous for hibernating during the winter?",
+    "options": [
+      "Eagle",
+      "Bear",
+      "Horse",
+      "Shark"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_293",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Paraguay?",
+    "options": [
+      "Ciudad del Este",
+      "Asuncion",
+      "Encarnacion",
+      "Luque"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_294",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many years are in a millennium?",
+    "options": [
+      "100",
+      "500",
+      "1000",
+      "2000"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_295",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which ocean surrounds Hawaii?",
+    "options": [
+      "Atlantic",
+      "Indian",
+      "Pacific",
+      "Arctic"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_296",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Venezuela?",
+    "options": [
+      "Maracaibo",
+      "Valencia",
+      "Caracas",
+      "Barquisimeto"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_297",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "Which vegetable makes people cry when chopped?",
+    "options": [
+      "Garlic",
+      "Onion",
+      "Pepper",
+      "Carrot"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_298",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Bolivia (seat of government)?",
+    "options": [
+      "Santa Cruz",
+      "La Paz",
+      "Cochabamba",
+      "Sucre"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "easy_299",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "How many continents are named starting with 'A'?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "easy_300",
+    "tier": 1,
+    "durationSec": 30,
+    "layerIndex": 1,
+    "layerName": "Layers 1-3 (Easy)",
+    "question": "What is the capital of Panama?",
+    "options": [
+      "Colon",
+      "David",
+      "Panama City",
+      "Santiago"
+    ],
+    "correctIndex": 2
+  }
+]
