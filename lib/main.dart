@@ -64,10 +64,11 @@ class PuzzleQuizScreen extends StatefulWidget {
 }
 
 class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
-  static const int _gridCount = 9;
+  static const int _gridCount = 16;
+  static const int _gridColumns = 4;
   static const int _pointsPerPiece = 100;
-  static const int _earlyRewardMultiplier = 10;
-  static const int _earlyPenaltyMultiplier = 5;
+  static const int _earlyRewardMultiplier = 6;
+  static const int _earlyPenaltyMultiplier = 3;
   static const int _maxAdSeconds = 30;
 
   final QuestionLoader _loader = QuestionLoader();
@@ -82,7 +83,7 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
   List<bool> _revealedTiles = List<bool>.filled(_gridCount, false);
 
   QuizQuestion? _activeQuestion;
-  int _remainingSec = 30;
+  int _remainingSec = 20;
   int? _selectedOption;
   bool _isLoading = true;
   bool _isResolvingTurn = false;
@@ -100,15 +101,15 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
   int get _currentPieceScore => _revealedCount * _pointsPerPiece;
 
   int _tierForRevealedCount(int revealed) {
-    if (revealed < 3) return 1;
-    if (revealed < 6) return 2;
+    if (revealed < 6) return 1;
+    if (revealed < 11) return 2;
     return 3;
   }
 
   int _durationForTier(int tier) {
-    if (tier == 1) return 30;
-    if (tier == 2) return 40;
-    return 50;
+    if (tier == 1) return 20;
+    if (tier == 2) return 30;
+    return 40;
   }
 
   @override
@@ -150,7 +151,7 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
 
       if (loadedQuestions.isEmpty) {
         setState(() {
-          _errorText = 'No questions found in questions_200.json.';
+          _errorText = 'No questions found in Easy/Medium/Hard JSON files.';
           _isLoading = false;
         });
         return;
@@ -201,9 +202,19 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
     }
   }
 
+  PuzzleItem _pickNextPuzzle() {
+    if (_puzzles.length <= 1) return _puzzles.first;
+    PuzzleItem candidate = _puzzles[_random.nextInt(_puzzles.length)];
+    int guard = 0;
+    while (candidate.assetPath == _currentPuzzle.assetPath && guard < 8) {
+      candidate = _puzzles[_random.nextInt(_puzzles.length)];
+      guard++;
+    }
+    return candidate;
+  }
+
   Future<void> _startNewPuzzleRound({required String banner}) async {
     _timer?.cancel();
-    // 1. Önce perdeyi indir ve tüm kutuları anında kapat
     setState(() {
       _isBoardTransitioning = true;
       _revealedTiles = List<bool>.filled(_gridCount, false);
@@ -213,18 +224,15 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
       _statusBanner = banner;
     });
 
-    // 2. Kapalı tahtanın çizilmesi için kısa bir kare bekle
     await Future.delayed(const Duration(milliseconds: 50));
     if (!mounted) return;
 
-    // 3. Yeni görseli kapalı kutuların arkasında seç ve önbelleğe al
-    final nextPuzzle = _puzzles[_random.nextInt(_puzzles.length)];
+    final nextPuzzle = _pickNextPuzzle();
     try {
       await precacheImage(AssetImage(nextPuzzle.assetPath), context);
     } catch (_) {}
     if (!mounted) return;
 
-    // 4. Yeni puzzle'ı yerleştir ve perdeyi kaldır
     setState(() {
       _currentPuzzle = nextPuzzle;
       _isBoardTransitioning = false;
@@ -331,14 +339,14 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
           _lastRoundDelta = earned;
           _roundCompleted = true;
           _isResolvingTurn = false;
-          _statusBanner = '9/9 Pieces Revealed! +$earned pts';
+          _statusBanner = '$_gridCount/$_gridCount Pieces Revealed! +$earned pts';
         });
       } else {
         await _playSoundSafe(_soundService.playCorrectBong);
         if (!mounted) return;
         setState(() {
           _statusBanner =
-              'Correct! Piece $_revealedCount/9 revealed (+$_pointsPerPiece pts)';
+              'Correct! Piece $_revealedCount/$_gridCount revealed (+$_pointsPerPiece pts)';
         });
         await Future.delayed(const Duration(milliseconds: 550));
         if (!mounted) return;
@@ -368,6 +376,7 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
       barrierDismissible: false,
       builder: (context) => _AdRescueDialog(
         revealedCount: _revealedCount,
+        totalPieces: _gridCount,
         maxAdSeconds: _maxAdSeconds,
       ),
     );
@@ -377,7 +386,8 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
     if (savedByAd == true) {
       setState(() {
         _isResolvingTurn = false;
-        _statusBanner = 'Saved! Continue from $_revealedCount/9 pieces.';
+        _statusBanner =
+            'Saved! Continue from $_revealedCount/$_gridCount pieces.';
       });
       _pickNextQuestion();
     } else {
@@ -423,9 +433,9 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text(
-                'Revealed: $_revealedCount/9 | Hidden: $hidden\n'
-                '• Correct guess: +$potentialBonus pts (10x bonus)\n'
-                '• Wrong guess: -$potentialPenalty pts (5x penalty)',
+                'Revealed: $_revealedCount/$_gridCount | Hidden: $hidden\n'
+                '• Correct guess: +$potentialBonus pts (${_earlyRewardMultiplier}x bonus)\n'
+                '• Wrong guess: -$potentialPenalty pts (${_earlyPenaltyMultiplier}x penalty)',
                 style: const TextStyle(fontSize: 13, color: Colors.white70),
               ),
               const SizedBox(height: 14),
@@ -721,7 +731,7 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
                   ),
                   child: ClipRRect(
                     borderRadius: BorderRadius.circular(12),
-                    child: _build3x3PuzzleBoard(),
+                    child: _buildPuzzleBoard(),
                   ),
                 ),
               ),
@@ -822,7 +832,7 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
     );
   }
 
-  Widget _build3x3PuzzleBoard() {
+  Widget _buildPuzzleBoard() {
     return Stack(
       fit: StackFit.expand,
       children: [
@@ -854,7 +864,7 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
           physics: const NeverScrollableScrollPhysics(),
           padding: EdgeInsets.zero,
           gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
-            crossAxisCount: 3,
+            crossAxisCount: _gridColumns,
           ),
           itemCount: _gridCount,
           itemBuilder: (context, index) {
@@ -878,7 +888,7 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
                         style: TextStyle(
                           color: Colors.white.withOpacity(0.35),
                           fontWeight: FontWeight.bold,
-                          fontSize: 18,
+                          fontSize: 15,
                         ),
                       ),
                     ),
@@ -982,10 +992,12 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
 
 class _AdRescueDialog extends StatefulWidget {
   final int revealedCount;
+  final int totalPieces;
   final int maxAdSeconds;
 
   const _AdRescueDialog({
     required this.revealedCount,
+    required this.totalPieces,
     required this.maxAdSeconds,
   });
 
@@ -1064,7 +1076,7 @@ class _AdRescueDialogState extends State<_AdRescueDialog> {
               ],
             )
           : Text(
-              'You revealed ${widget.revealedCount}/9 pieces. '
+              'You revealed ${widget.revealedCount}/${widget.totalPieces} pieces. '
               'Watch an ad up to ${widget.maxAdSeconds}s to keep your pieces or start over.',
             ),
       actions: _watchingAd
