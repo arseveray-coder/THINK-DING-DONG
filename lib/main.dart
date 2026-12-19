@@ -706,17 +706,17 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-     body: Container(
+      body: Container(
         decoration: const BoxDecoration(
           gradient: LinearGradient(
             begin: Alignment.topCenter,
             end: Alignment.bottomCenter,
             colors: [
               Color(0xFF0E121B),
-              Color(0xFF171E31),
-              Color(0xFF231D22),
+              Color(0xFF182035),
+              Color(0xFF362814),
             ],
-            stops: [0.0, 0.55, 1.0],
+            stops: [0.0, 0.48, 1.0],
           ),
         ),
         child: SafeArea(
@@ -741,7 +741,7 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
     final fastLabel = _fastestSolveSec == null ? '--' : '${_fastestSolveSec}s';
 
     return Padding(
-      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+      padding: const EdgeInsets.fromLTRB(12, 10, 12, 16),
       child: Column(
         children: [
           Row(
@@ -811,10 +811,10 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
               ),
             ],
           ),
-          const SizedBox(height: 8),
+          const SizedBox(height: 11),
           Container(
             width: double.infinity,
-            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
+            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
             decoration: BoxDecoration(
               color: const Color(0xFF151C2B),
               borderRadius: BorderRadius.circular(10),
@@ -855,7 +855,7 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
               ],
             ),
           ),
-          const SizedBox(height: 10),
+          const SizedBox(height: 14),
           Expanded(
             flex: 5,
             child: Center(
@@ -884,10 +884,10 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
               ),
             ),
           ),
-          const SizedBox(height: 10),
+          const SizedBox(height: 14),
           Container(
             width: double.infinity,
-            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 7),
+            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
             decoration: BoxDecoration(
               color: const Color(0xFF161D2E),
               borderRadius: BorderRadius.circular(10),
@@ -905,7 +905,7 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
               ),
             ),
           ),
-          const SizedBox(height: 10),
+          const SizedBox(height: 14),
           Flexible(
             flex: 4,
             fit: FlexFit.loose,
@@ -918,10 +918,10 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
                       children: [
                         Container(
                           width: double.infinity,
-                          constraints: const BoxConstraints(minHeight: 54),
+                          constraints: const BoxConstraints(minHeight: 58),
                           padding: const EdgeInsets.symmetric(
                             horizontal: 12,
-                            vertical: 9,
+                            vertical: 10,
                           ),
                           decoration: BoxDecoration(
                             color: const Color(0xFF151C2C),
@@ -942,25 +942,25 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
                             ),
                           ),
                         ),
-                        const SizedBox(height: 10),
+                        const SizedBox(height: 14),
                         Row(
                           children: [
                             Expanded(
                               child: _buildBellOptionButton(0, labels[0], q),
                             ),
-                            const SizedBox(width: 9),
+                            const SizedBox(width: 10),
                             Expanded(
                               child: _buildBellOptionButton(1, labels[1], q),
                             ),
                           ],
                         ),
-                        const SizedBox(height: 9),
+                        const SizedBox(height: 13),
                         Row(
                           children: [
                             Expanded(
                               child: _buildBellOptionButton(2, labels[2], q),
                             ),
-                            const SizedBox(width: 9),
+                            const SizedBox(width: 10),
                             Expanded(
                               child: _buildBellOptionButton(3, labels[3], q),
                             ),
@@ -1057,7 +1057,7 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
         onTap: _isResolvingTurn ? null : () => _handleAnswer(index),
         borderRadius: BorderRadius.circular(14),
         child: Container(
-          constraints: const BoxConstraints(minHeight: 56, maxHeight: 74),
+          constraints: const BoxConstraints(minHeight: 58, maxHeight: 76),
           padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 6),
           child: Row(
             children: [
