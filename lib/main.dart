@@ -1,8 +1,10 @@
 import 'dart:async';
 import 'dart:convert';
+import 'dart:io';
 import 'dart:math';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:path_provider/path_provider.dart';
 import 'models/question_model.dart';
 import 'services/question_loader.dart';
 import 'services/sound_service.dart';
@@ -69,11 +71,12 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
   static const int _pointsPerPiece = 100;
   static const int _earlyRewardMultiplier = 6;
   static const int _earlyPenaltyMultiplier = 3;
-  static const int _maxAdSeconds = 30;
+  static const int _maxAdSeconds = 5;
 
   final QuestionLoader _loader = QuestionLoader();
   final SoundService _soundService = SoundService();
   final Random _random = Random();
+  final Stopwatch _roundStopwatch = Stopwatch();
 
   final Map<int, List<QuizQuestion>> _tierPools = {1: [], 2: [], 3: []};
   final Map<int, int> _tierCursors = {1: 0, 2: 0, 3: 0};
@@ -94,6 +97,8 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
   Timer? _timer;
 
   int _totalScore = 1000;
+  int _bestScore = 1000;
+  int? _fastestSolveSec;
   int _lastRoundDelta = 0;
 
   int get _revealedCount => _revealedTiles.where((e) => e).length;
@@ -118,6 +123,65 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
     _initQuiz();
   }
 
+  Future<File> _recordsFile() async {
+    final dir = await getApplicationDocumentsDirectory();
+    return File('${dir.path}/think_ding_dong_records.json');
+  }
+
+  Future<void> _loadLocalRecords() async {
+    try {
+      final file = await _recordsFile();
+      if (!await file.exists()) {
+        _bestScore = _totalScore;
+        return;
+      }
+      final raw = await file.readAsString();
+      final decoded = jsonDecode(raw);
+      if (decoded is Map<String, dynamic>) {
+        final savedBest = decoded['bestScore'];
+        final savedFastest = decoded['fastestSolveSec'];
+        if (savedBest is int && savedBest > _bestScore) {
+          _bestScore = savedBest;
+        }
+        if (savedFastest is int && savedFastest > 0) {
+          _fastestSolveSec = savedFastest;
+        }
+      }
+    } catch (_) {}
+  }
+
+  Future<void> _saveLocalRecords() async {
+    try {
+      final file = await _recordsFile();
+      await file.writeAsString(
+        jsonEncode({
+          'bestScore': _bestScore,
+          'fastestSolveSec': _fastestSolveSec,
+        }),
+      );
+    } catch (_) {}
+  }
+
+  Future<void> _updateRecordsOnRoundWin() async {
+    bool changed = false;
+
+    if (_totalScore > _bestScore) {
+      _bestScore = _totalScore;
+      changed = true;
+    }
+
+    _roundStopwatch.stop();
+    final elapsedSec = max(1, _roundStopwatch.elapsed.inSeconds);
+    if (_fastestSolveSec == null || elapsedSec < _fastestSolveSec!) {
+      _fastestSolveSec = elapsedSec;
+      changed = true;
+    }
+
+    if (changed) {
+      await _saveLocalRecords();
+    }
+  }
+
   Future<List<PuzzleItem>> _loadPuzzles() async {
     final rawJson = await rootBundle.loadString('assets/data/puzzles.json');
     final decoded = jsonDecode(rawJson);
@@ -140,6 +204,8 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
 
   Future<void> _initQuiz() async {
     try {
+      await _loadLocalRecords();
+
       final results = await Future.wait([
         _loader.loadQuestions(),
         _loadPuzzles(),
@@ -215,6 +281,10 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
 
   Future<void> _startNewPuzzleRound({required String banner}) async {
     _timer?.cancel();
+    _roundStopwatch
+      ..reset()
+      ..start();
+
     setState(() {
       _isBoardTransitioning = true;
       _revealedTiles = List<bool>.filled(_gridCount, false);
@@ -331,11 +401,12 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
       _revealRandomPiece();
 
       if (_hiddenCount == 0) {
+        final earned = _gridCount * _pointsPerPiece;
+        _totalScore += earned;
+        await _updateRecordsOnRoundWin();
         await _playSoundSafe(_soundService.playWinFanfare);
         if (!mounted) return;
-        final earned = _gridCount * _pointsPerPiece;
         setState(() {
-          _totalScore += earned;
           _lastRoundDelta = earned;
           _roundCompleted = true;
           _isResolvingTurn = false;
@@ -412,6 +483,7 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
   Future<void> _openEarlyGuessDialog() async {
     if (_roundCompleted || _hiddenCount == 0) return;
     _timer?.cancel();
+    _roundStopwatch.stop();
 
     final int hidden = _hiddenCount;
     final int potentialBonus =
@@ -481,22 +553,25 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
     if (!mounted) return;
 
     if (typedGuess == null) {
+      _roundStopwatch.start();
       _startQuestionTimer();
       return;
     }
 
     final cleanGuess = typedGuess.trim();
     if (cleanGuess.isEmpty) {
+      _roundStopwatch.start();
       _startQuestionTimer();
       return;
     }
 
     if (_isMatchingGuess(cleanGuess, _currentPuzzle)) {
+      _totalScore += potentialBonus;
+      await _updateRecordsOnRoundWin();
       await _playSoundSafe(_soundService.playWinFanfare);
       if (!mounted) return;
       setState(() {
         _revealedTiles = List<bool>.filled(_gridCount, true);
-        _totalScore += potentialBonus;
         _lastRoundDelta = potentialBonus;
         _roundCompleted = true;
         _isResolvingTurn = false;
@@ -529,7 +604,7 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
       {'name': 'Kaan_34', 'score': 6400},
       {'name': 'LunaTravel', 'score': 4200},
       {'name': 'GeoMaster', 'score': 2600},
-      {'name': 'YOU (Player)', 'score': _totalScore, 'isPlayer': true},
+      {'name': 'YOU (Best)', 'score': _bestScore, 'isPlayer': true},
       {'name': 'Rookie_01', 'score': 500},
     ];
 
@@ -623,6 +698,7 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
   @override
   void dispose() {
     _timer?.cancel();
+    _roundStopwatch.stop();
     _soundService.dispose();
     super.dispose();
   }
@@ -630,17 +706,31 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: SafeArea(
-        child: _isLoading
-            ? const Center(child: CircularProgressIndicator())
-            : _errorText != null
-                ? Center(
-                    child: Padding(
-                      padding: const EdgeInsets.all(24),
-                      child: Text(_errorText!, textAlign: TextAlign.center),
-                    ),
-                  )
-                : _buildMainScreen(),
+      body: Container(
+        decoration: const BoxDecoration(
+          gradient: LinearGradient(
+            begin: Alignment.topCenter,
+            end: Alignment.bottomCenter,
+            colors: [
+              Color(0xFF0E121B),
+              Color(0xFF111622),
+              Color(0xFF1A1B24),
+            ],
+            stops: [0.0, 0.72, 1.0],
+          ),
+        ),
+        child: SafeArea(
+          child: _isLoading
+              ? const Center(child: CircularProgressIndicator())
+              : _errorText != null
+                  ? Center(
+                      child: Padding(
+                        padding: const EdgeInsets.all(24),
+                        child: Text(_errorText!, textAlign: TextAlign.center),
+                      ),
+                    )
+                  : _buildMainScreen(),
+        ),
       ),
     );
   }
@@ -648,9 +738,10 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
   Widget _buildMainScreen() {
     final q = _activeQuestion!;
     const labels = ['A', 'B', 'C', 'D'];
+    final fastLabel = _fastestSolveSec == null ? '--' : '${_fastestSolveSec}s';
 
     return Padding(
-      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
+      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
       child: Column(
         children: [
           Row(
@@ -720,7 +811,51 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
               ),
             ],
           ),
-          const SizedBox(height: 6),
+          const SizedBox(height: 8),
+          Container(
+            width: double.infinity,
+            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
+            decoration: BoxDecoration(
+              color: const Color(0xFF151C2B),
+              borderRadius: BorderRadius.circular(10),
+              border: Border.all(color: Colors.amber.withOpacity(0.22)),
+            ),
+            child: Row(
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              children: [
+                Row(
+                  children: [
+                    const Icon(Icons.workspace_premium,
+                        color: Colors.amber, size: 15),
+                    const SizedBox(width: 5),
+                    Text(
+                      'Best: $_bestScore',
+                      style: const TextStyle(
+                        fontSize: 12.5,
+                        fontWeight: FontWeight.w700,
+                        color: Colors.white,
+                      ),
+                    ),
+                  ],
+                ),
+                Row(
+                  children: [
+                    const Icon(Icons.bolt, color: Colors.amberAccent, size: 15),
+                    const SizedBox(width: 4),
+                    Text(
+                      'Fast: $fastLabel',
+                      style: const TextStyle(
+                        fontSize: 12.5,
+                        fontWeight: FontWeight.w700,
+                        color: Colors.amberAccent,
+                      ),
+                    ),
+                  ],
+                ),
+              ],
+            ),
+          ),
+          const SizedBox(height: 10),
           Expanded(
             flex: 5,
             child: Center(
@@ -749,10 +884,10 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
               ),
             ),
           ),
-          const SizedBox(height: 6),
+          const SizedBox(height: 10),
           Container(
             width: double.infinity,
-            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
+            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 7),
             decoration: BoxDecoration(
               color: const Color(0xFF161D2E),
               borderRadius: BorderRadius.circular(10),
@@ -770,7 +905,7 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
               ),
             ),
           ),
-          const SizedBox(height: 6),
+          const SizedBox(height: 10),
           Flexible(
             flex: 4,
             fit: FlexFit.loose,
@@ -786,7 +921,7 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
                           constraints: const BoxConstraints(minHeight: 54),
                           padding: const EdgeInsets.symmetric(
                             horizontal: 12,
-                            vertical: 8,
+                            vertical: 9,
                           ),
                           decoration: BoxDecoration(
                             color: const Color(0xFF151C2C),
@@ -807,25 +942,25 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
                             ),
                           ),
                         ),
-                        const SizedBox(height: 7),
+                        const SizedBox(height: 10),
                         Row(
                           children: [
                             Expanded(
                               child: _buildBellOptionButton(0, labels[0], q),
                             ),
-                            const SizedBox(width: 7),
+                            const SizedBox(width: 9),
                             Expanded(
                               child: _buildBellOptionButton(1, labels[1], q),
                             ),
                           ],
                         ),
-                        const SizedBox(height: 7),
+                        const SizedBox(height: 9),
                         Row(
                           children: [
                             Expanded(
                               child: _buildBellOptionButton(2, labels[2], q),
                             ),
-                            const SizedBox(width: 7),
+                            const SizedBox(width: 9),
                             Expanded(
                               child: _buildBellOptionButton(3, labels[3], q),
                             ),
@@ -1038,14 +1173,12 @@ class _BellBadgePainter extends CustomPainter {
       ..strokeWidth = 1.6
       ..strokeJoin = StrokeJoin.round;
 
-    // Çan tepesi / askı halkası
     canvas.drawCircle(
       Offset(w * 0.5, h * 0.14),
       w * 0.08,
       fillPaint,
     );
 
-    // Çan gövdesi
     final Path bell = Path()
       ..moveTo(w * 0.5, h * 0.18)
       ..cubicTo(w * 0.25, h * 0.20, w * 0.20, h * 0.48, w * 0.10, h * 0.72)
@@ -1056,7 +1189,6 @@ class _BellBadgePainter extends CustomPainter {
     canvas.drawPath(bell, fillPaint);
     canvas.drawPath(bell, strokePaint);
 
-    // Çan tokmağı (alt kısım)
     canvas.drawCircle(
       Offset(w * 0.5, h * 0.84),
       w * 0.09,
@@ -1136,7 +1268,7 @@ class _AdRescueDialogState extends State<_AdRescueDialog> {
               mainAxisSize: MainAxisSize.min,
               children: [
                 const Text(
-                  'Sponsor / Ad Break (Up to 30s)',
+                  'Sponsor / Ad Break (Up to 5s)',
                   textAlign: TextAlign.center,
                   style: TextStyle(fontWeight: FontWeight.w600),
                 ),
