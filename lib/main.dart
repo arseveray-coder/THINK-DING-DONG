@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
@@ -129,6 +130,7 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
   }
 
   Future<void> _loadLocalRecords() async {
+    if (kIsWeb) return;
     try {
       final file = await _recordsFile();
       if (!await file.exists()) {
@@ -151,6 +153,7 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
   }
 
   Future<void> _saveLocalRecords() async {
+    if (kIsWeb) return;
     try {
       final file = await _recordsFile();
       await file.writeAsString(
