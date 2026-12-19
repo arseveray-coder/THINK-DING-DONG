@@ -597,7 +597,7 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
 
   Color _optionColor(int index, QuizQuestion q) {
     if (_selectedOption == null) {
-      return const Color(0xFF182032);
+      return const Color(0xFF151D2F);
     }
     if (index == q.correctIndex) {
       return const Color(0xFF1B6B3A);
@@ -605,7 +605,19 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
     if (index == _selectedOption && index != q.correctIndex) {
       return const Color(0xFF8A1F2D);
     }
-    return const Color(0xFF141A29);
+    return const Color(0xFF121826);
+  }
+
+  Color _optionBorderColor(int index, QuizQuestion q) {
+    if (_selectedOption != null && index == q.correctIndex) {
+      return Colors.greenAccent;
+    }
+    if (_selectedOption != null &&
+        index == _selectedOption &&
+        index != q.correctIndex) {
+      return Colors.redAccent;
+    }
+    return Colors.amber.withOpacity(0.45);
   }
 
   @override
@@ -638,7 +650,7 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
     const labels = ['A', 'B', 'C', 'D'];
 
     return Padding(
-      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
+      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
       child: Column(
         children: [
           Row(
@@ -708,7 +720,7 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
               ),
             ],
           ),
-          const SizedBox(height: 8),
+          const SizedBox(height: 6),
           Expanded(
             flex: 5,
             child: Center(
@@ -737,10 +749,10 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
               ),
             ),
           ),
-          const SizedBox(height: 8),
+          const SizedBox(height: 6),
           Container(
             width: double.infinity,
-            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 7),
+            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
             decoration: BoxDecoration(
               color: const Color(0xFF161D2E),
               borderRadius: BorderRadius.circular(10),
@@ -752,79 +764,75 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
               style: const TextStyle(
-                fontSize: 13.5,
+                fontSize: 13,
                 fontWeight: FontWeight.w600,
                 color: Colors.amberAccent,
               ),
             ),
           ),
-          const SizedBox(height: 8),
-          Expanded(
+          const SizedBox(height: 6),
+          Flexible(
             flex: 4,
+            fit: FlexFit.loose,
             child: _roundCompleted
                 ? _buildRoundCompleteCard()
-                : Column(
-                    children: [
-                      Container(
-                        width: double.infinity,
-                        padding: const EdgeInsets.symmetric(
-                          horizontal: 12,
-                          vertical: 10,
-                        ),
-                        decoration: BoxDecoration(
-                          color: const Color(0xFF151C2C),
-                          borderRadius: BorderRadius.circular(12),
-                          border: Border.all(
-                            color: Colors.lightBlueAccent.withOpacity(0.35),
+                : SingleChildScrollView(
+                    physics: const ClampingScrollPhysics(),
+                    child: Column(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        Container(
+                          width: double.infinity,
+                          constraints: const BoxConstraints(minHeight: 54),
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: 12,
+                            vertical: 8,
+                          ),
+                          decoration: BoxDecoration(
+                            color: const Color(0xFF151C2C),
+                            borderRadius: BorderRadius.circular(12),
+                            border: Border.all(
+                              color: Colors.amber.withOpacity(0.35),
+                            ),
+                          ),
+                          child: Text(
+                            q.question,
+                            textAlign: TextAlign.center,
+                            maxLines: 5,
+                            overflow: TextOverflow.ellipsis,
+                            style: const TextStyle(
+                              fontSize: 14.5,
+                              fontWeight: FontWeight.bold,
+                              height: 1.25,
+                            ),
                           ),
                         ),
-                        child: Text(
-                          q.question,
-                          textAlign: TextAlign.center,
-                          maxLines: 3,
-                          overflow: TextOverflow.ellipsis,
-                          style: const TextStyle(
-                            fontSize: 15.5,
-                            fontWeight: FontWeight.bold,
-                            height: 1.25,
-                          ),
-                        ),
-                      ),
-                      const SizedBox(height: 8),
-                      Expanded(
-                        child: Column(
+                        const SizedBox(height: 7),
+                        Row(
                           children: [
                             Expanded(
-                              child: Row(
-                                children: [
-                                  Expanded(
-                                    child: _buildOptionButton(0, labels[0], q),
-                                  ),
-                                  const SizedBox(width: 8),
-                                  Expanded(
-                                    child: _buildOptionButton(1, labels[1], q),
-                                  ),
-                                ],
-                              ),
+                              child: _buildBellOptionButton(0, labels[0], q),
                             ),
-                            const SizedBox(height: 8),
+                            const SizedBox(width: 7),
                             Expanded(
-                              child: Row(
-                                children: [
-                                  Expanded(
-                                    child: _buildOptionButton(2, labels[2], q),
-                                  ),
-                                  const SizedBox(width: 8),
-                                  Expanded(
-                                    child: _buildOptionButton(3, labels[3], q),
-                                  ),
-                                ],
-                              ),
+                              child: _buildBellOptionButton(1, labels[1], q),
                             ),
                           ],
                         ),
-                      ),
-                    ],
+                        const SizedBox(height: 7),
+                        Row(
+                          children: [
+                            Expanded(
+                              child: _buildBellOptionButton(2, labels[2], q),
+                            ),
+                            const SizedBox(width: 7),
+                            Expanded(
+                              child: _buildBellOptionButton(3, labels[3], q),
+                            ),
+                          ],
+                        ),
+                      ],
+                    ),
                   ),
           ),
         ],
@@ -899,44 +907,60 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
     );
   }
 
-  Widget _buildOptionButton(int index, String label, QuizQuestion q) {
+  Widget _buildBellOptionButton(int index, String label, QuizQuestion q) {
+    final bool isLongOption = q.options[index].length > 26;
+    final Color fillColor = _optionColor(index, q);
+    final Color borderColor = _optionBorderColor(index, q);
+
     return Material(
-      color: _optionColor(index, q),
-      shape: BeveledRectangleBorder(
-        borderRadius: BorderRadius.circular(12),
-        side: BorderSide(
-          color: _selectedOption != null && index == q.correctIndex
-              ? Colors.greenAccent
-              : Colors.lightBlueAccent.withOpacity(0.45),
-          width: 1.2,
-        ),
+      color: fillColor,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(14),
+        side: BorderSide(color: borderColor, width: 1.4),
       ),
       child: InkWell(
         onTap: _isResolvingTurn ? null : () => _handleAnswer(index),
-        customBorder: BeveledRectangleBorder(
-          borderRadius: BorderRadius.circular(12),
-        ),
-        child: Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+        borderRadius: BorderRadius.circular(14),
+        child: Container(
+          constraints: const BoxConstraints(minHeight: 56, maxHeight: 74),
+          padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 6),
           child: Row(
             children: [
-              Text(
-                '$label:',
-                style: const TextStyle(
-                  color: Colors.amber,
-                  fontWeight: FontWeight.bold,
-                  fontSize: 14,
+              SizedBox(
+                width: 44,
+                height: 48,
+                child: CustomPaint(
+                  painter: _BellBadgePainter(
+                    fillColor: const Color(0xFFF4B400),
+                    strokeColor: const Color(0xFF3A2600),
+                  ),
+                  child: Center(
+                    child: Padding(
+                      padding: const EdgeInsets.only(top: 3),
+                      child: Text(
+                        label,
+                        style: const TextStyle(
+                          color: Color(0xFF11151E),
+                          fontWeight: FontWeight.w900,
+                          fontSize: 16,
+                          height: 1.0,
+                        ),
+                      ),
+                    ),
+                  ),
                 ),
               ),
-              const SizedBox(width: 6),
+              const SizedBox(width: 7),
               Expanded(
                 child: Text(
                   q.options[index],
-                  maxLines: 2,
+                  maxLines: 3,
                   overflow: TextOverflow.ellipsis,
-                  style: const TextStyle(
-                    fontSize: 14,
+                  style: TextStyle(
+                    fontSize: isLongOption ? 12.2 : 13.5,
                     fontWeight: FontWeight.w600,
+                    height: 1.18,
+                    color: Colors.white,
                   ),
                 ),
               ),
@@ -987,6 +1011,63 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
         ],
       ),
     );
+  }
+}
+
+class _BellBadgePainter extends CustomPainter {
+  final Color fillColor;
+  final Color strokeColor;
+
+  const _BellBadgePainter({
+    required this.fillColor,
+    required this.strokeColor,
+  });
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final double w = size.width;
+    final double h = size.height;
+
+    final Paint fillPaint = Paint()
+      ..color = fillColor
+      ..style = PaintingStyle.fill;
+
+    final Paint strokePaint = Paint()
+      ..color = strokeColor
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = 1.6
+      ..strokeJoin = StrokeJoin.round;
+
+    // Çan tepesi / askı halkası
+    canvas.drawCircle(
+      Offset(w * 0.5, h * 0.14),
+      w * 0.08,
+      fillPaint,
+    );
+
+    // Çan gövdesi
+    final Path bell = Path()
+      ..moveTo(w * 0.5, h * 0.18)
+      ..cubicTo(w * 0.25, h * 0.20, w * 0.20, h * 0.48, w * 0.10, h * 0.72)
+      ..lineTo(w * 0.90, h * 0.72)
+      ..cubicTo(w * 0.80, h * 0.48, w * 0.75, h * 0.20, w * 0.5, h * 0.18)
+      ..close();
+
+    canvas.drawPath(bell, fillPaint);
+    canvas.drawPath(bell, strokePaint);
+
+    // Çan tokmağı (alt kısım)
+    canvas.drawCircle(
+      Offset(w * 0.5, h * 0.84),
+      w * 0.09,
+      fillPaint,
+    );
+  }
+
+  @override
+  bool shouldRepaint(covariant _BellBadgePainter oldDelegate) {
+    return oldDelegate.fillColor != fillColor ||
+        oldDelegate.strokeColor != strokeColor;
   }
 }
 
