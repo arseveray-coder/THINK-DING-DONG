@@ -706,17 +706,17 @@ class _PuzzleQuizScreenState extends State<PuzzleQuizScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: Container(
+     body: Container(
         decoration: const BoxDecoration(
           gradient: LinearGradient(
             begin: Alignment.topCenter,
             end: Alignment.bottomCenter,
             colors: [
               Color(0xFF0E121B),
-              Color(0xFF111622),
-              Color(0xFF1A1B24),
+              Color(0xFF171E31),
+              Color(0xFF231D22),
             ],
-            stops: [0.0, 0.72, 1.0],
+            stops: [0.0, 0.55, 1.0],
           ),
         ),
         child: SafeArea(
